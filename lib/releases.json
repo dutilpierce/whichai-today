@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-11-28T03:57:14Z",
+  "last_checked": "2026-11-28T18:16:14Z",
   "entries": [
     {
       "id": "2026-11-25-inclusionai-ming-image-0-2-design",
@@ -36,6 +36,23 @@
       ],
       "evidence": "Sakana AI announced Sakana Namazu Small, a 30-billion-parameter reasoning model built on NVIDIA's open Nemotron 3 Nano base model and trained further in-house for web research and long documents.",
       "source_url": "https://sakana.ai/namazu-small/"
+    },
+    {
+      "id": "2026-11-24-anthropic-file-transfers-with-connected-apps",
+      "date": "2026-11-24",
+      "added": "2026-11-28",
+      "name": "File transfers with connected apps",
+      "provider": "Anthropic",
+      "kind": "feature",
+      "status": "preview",
+      "summary": "Anthropic launched a beta feature enabling Claude to send files directly to connected applications and save files offered by them.",
+      "features": [
+        "File transfer",
+        "Connectors",
+        "Beta"
+      ],
+      "evidence": "Claude can now send a file to an app you've connected, or save a file that the app offers. File transfers with connectors are rolling out gradually in beta on Pro, Max, and Ultra plans, and on Team and Enterprise plans when an owner turns them on.",
+      "source_url": "https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them"
     },
     {
       "id": "2026-11-24-anthropic-skills-over-mcp",
@@ -143,6 +160,24 @@
       "source_url": "https://developers.openai.com/api/docs/changelog"
     },
     {
+      "id": "2026-11-23-inclusionai-lingsante-3-1-flash",
+      "date": "2026-11-23",
+      "added": "2026-11-28",
+      "name": "LingSante-3.1-flash",
+      "provider": "inclusionAI",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "inclusionAI open-sourced LingSante-3.1-flash, a 560B mixture-of-experts medical model optimized for complex healthcare reasoning and long-horizon workflows.",
+      "features": [
+        "Healthcare",
+        "Open weights",
+        "560B parameters",
+        "1M context"
+      ],
+      "evidence": "LingSante-3.1-flash is an open-weight Mixture-of-Experts model that combines complex medical reasoning, professional healthcare communication... with 560B total parameters, about 25B activated per token, and a 1M-token context window",
+      "source_url": "https://huggingface.co/inclusionAI/LingSante-3.1-flash"
+    },
+    {
       "id": "2026-11-23-memtensor-memt-1-0-pro",
       "date": "2026-11-23",
       "added": "2026-11-28",
@@ -159,6 +194,24 @@
       ],
       "evidence": "MemTensor today released and open-sourced MemT-1.0-Pro, a memory-native model jointly developed with NVIDIA. Built on NVIDIA Nemotron 3 Ultra... 554 billion total parameters, with 59 billion active parameters.",
       "source_url": "https://huggingface.co/MemTensor/MemT-1.0-Pro"
+    },
+    {
+      "id": "2026-11-23-z-ai-glm-5-4",
+      "date": "2026-11-23",
+      "added": "2026-11-28",
+      "name": "GLM-5.4",
+      "provider": "Z.ai",
+      "kind": "model",
+      "status": "available",
+      "summary": "Z.ai released GLM-5.4, a flagship model using a Loop Transformer architecture for deeper reasoning across code and multimodal tasks.",
+      "features": [
+        "Loop Transformer",
+        "1M context",
+        "Generalized coding",
+        "Vision"
+      ],
+      "evidence": "GLM-5.4 is Z.ai's latest flagship model and the first built on the Loop Transformer architecture, reaching intelligence levels comparable to 2T-3T parameter models... GLM-5.4 is now available to all GLM Coding Plan users... Context Length. 1M.",
+      "source_url": "https://z.ai/blog/glm-5.4"
     },
     {
       "id": "2026-11-23-anthropic-claude-ship",
