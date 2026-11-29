@@ -1,12 +1,12 @@
 {
   "pages": {
     "/": {
-      "changed": "2026-11-28",
-      "hash": "3cbcfd78f18a75d8"
+      "changed": "2026-11-29",
+      "hash": "43c661cff0e5c80b"
     },
     "/releases": {
-      "changed": "2026-11-28",
-      "hash": "86335dad515c9a05"
+      "changed": "2026-11-29",
+      "hash": "e29c4ea7abfe1810"
     },
     "/blog/ai-news-week-47-2026": {
       "changed": "2026-11-27",
@@ -223,6 +223,10 @@
     "/releases/2026-11-25-sakana-ai-sakana-namazu-small": {
       "changed": "2026-11-27",
       "hash": "38d44f97948aa643"
+    },
+    "/releases/2026-11-24-baidu-ernie-5-5-flash-preview": {
+      "changed": "2026-11-29",
+      "hash": "6955ff40d32cde0b"
     },
     "/releases/2026-11-24-cognition-swe-2-1": {
       "changed": "2026-11-27",

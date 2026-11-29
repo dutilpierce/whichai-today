@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-11-28T18:16:14Z",
+  "last_checked": "2026-11-29T03:04:20Z",
   "entries": [
     {
       "id": "2026-11-25-inclusionai-ming-image-0-2-design",
@@ -36,6 +36,24 @@
       ],
       "evidence": "Sakana AI announced Sakana Namazu Small, a 30-billion-parameter reasoning model built on NVIDIA's open Nemotron 3 Nano base model and trained further in-house for web research and long documents.",
       "source_url": "https://sakana.ai/namazu-small/"
+    },
+    {
+      "id": "2026-11-24-baidu-ernie-5-5-flash-preview",
+      "date": "2026-11-24",
+      "added": "2026-11-29",
+      "name": "ERNIE 5.5 Flash Preview",
+      "provider": "Baidu",
+      "kind": "open_weights",
+      "status": "preview",
+      "summary": "Baidu released open weights for ERNIE 5.5 Flash Preview, an intermediate MoE checkpoint with a 1M-token context.",
+      "features": [
+        "Open weights",
+        "Reasoning",
+        "1M context",
+        "MoE"
+      ],
+      "evidence": "Total Params 280B | Activated Params per Token 14B | Context Length 1,048,576 | Thinking Always on; reasoning is returned in reasoning_content",
+      "source_url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
     },
     {
       "id": "2026-11-24-anthropic-file-transfers-with-connected-apps",
