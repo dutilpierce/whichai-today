@@ -2,11 +2,11 @@
   "pages": {
     "/": {
       "changed": "2026-11-29",
-      "hash": "43c661cff0e5c80b"
+      "hash": "644b4a6dc9e038be"
     },
     "/releases": {
       "changed": "2026-11-29",
-      "hash": "e29c4ea7abfe1810"
+      "hash": "fdc22380f5bb559c"
     },
     "/blog/ai-news-week-47-2026": {
       "changed": "2026-11-27",
@@ -216,6 +216,42 @@
       "changed": "2026-11-23",
       "hash": "0ccfdd0085d279d5"
     },
+    "/releases/2026-11-27-sber-gigaam-multilingual-v2": {
+      "changed": "2026-11-29",
+      "hash": "55f9bb074efe27d3"
+    },
+    "/releases/2026-11-27-sber-gigaam-v4": {
+      "changed": "2026-11-29",
+      "hash": "340dbc47ba4b12e3"
+    },
+    "/releases/2026-11-27-sber-gigachat-3-5-omni": {
+      "changed": "2026-11-29",
+      "hash": "f333050b5ca1e268"
+    },
+    "/releases/2026-11-26-deepl-aure-v2": {
+      "changed": "2026-11-29",
+      "hash": "b317553de374fe06"
+    },
+    "/releases/2026-11-25-alibaba-cloud-decision-model": {
+      "changed": "2026-11-29",
+      "hash": "eacefc7654c79eb0"
+    },
+    "/releases/2026-11-25-amazon-web-services-amazon-transcribe-turbo": {
+      "changed": "2026-11-29",
+      "hash": "f158a87c0de802c9"
+    },
+    "/releases/2026-11-25-jetbrains-mellum2-1-instruct": {
+      "changed": "2026-11-29",
+      "hash": "5f6bbd8bcc437f04"
+    },
+    "/releases/2026-11-25-kandinsky-lab-kandinsky-imagesr-2-0": {
+      "changed": "2026-11-29",
+      "hash": "77659dfd189aae25"
+    },
+    "/releases/2026-11-25-tripo-tripo-h3-5-preview": {
+      "changed": "2026-11-29",
+      "hash": "205995765c94adc8"
+    },
     "/releases/2026-11-25-inclusionai-ming-image-0-2-design": {
       "changed": "2026-11-27",
       "hash": "4702d292a9b8c8c6"
@@ -228,6 +264,18 @@
       "changed": "2026-11-29",
       "hash": "6955ff40d32cde0b"
     },
+    "/releases/2026-11-24-llamaindex-ocria-1": {
+      "changed": "2026-11-29",
+      "hash": "3e6c33fcc54d0ea6"
+    },
+    "/releases/2026-11-24-midjourney-and-spellbrush-niji-8": {
+      "changed": "2026-11-29",
+      "hash": "33ae6de8a68aabc7"
+    },
+    "/releases/2026-11-24-sand-ai-magi-2": {
+      "changed": "2026-11-29",
+      "hash": "b86bb53220fd1a7c"
+    },
     "/releases/2026-11-24-cognition-swe-2-1": {
       "changed": "2026-11-27",
       "hash": "cc07dc2ee26f4546"
@@ -235,6 +283,22 @@
     "/releases/2026-11-24-prismml-ternary-bonsai-2-5-27b": {
       "changed": "2026-11-27",
       "hash": "f77f72158edb334d"
+    },
+    "/releases/2026-11-23-alibaba-cloud-qwen-audio-3-1-captioner": {
+      "changed": "2026-11-29",
+      "hash": "c1e92092e6300f5d"
+    },
+    "/releases/2026-11-23-alibaba-cloud-qwen-audio-3-1-live": {
+      "changed": "2026-11-29",
+      "hash": "8d5e0897970c6fd4"
+    },
+    "/releases/2026-11-23-llamaindex-ocria-nano-1": {
+      "changed": "2026-11-29",
+      "hash": "02c7c6f968616593"
+    },
+    "/releases/2026-11-23-tencent-wemm-ecom": {
+      "changed": "2026-11-29",
+      "hash": "682a204b94564bff"
     },
     "/releases/2026-11-23-inclusionai-lingsante-3-1-flash": {
       "changed": "2026-11-28",

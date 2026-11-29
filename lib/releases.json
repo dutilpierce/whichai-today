@@ -1,6 +1,193 @@
 {
-  "last_checked": "2026-11-29T03:04:20Z",
+  "last_checked": "2026-11-29T18:43:42Z",
   "entries": [
+    {
+      "id": "2026-11-27-sber-gigaam-multilingual-v2",
+      "date": "2026-11-27",
+      "added": "2026-11-29",
+      "name": "GigaAM Multilingual-v2",
+      "provider": "Sber",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Sber’s multilingual speech model now transcribes 21 languages in real time and can detect the language automatically.",
+      "features": [
+        "21 languages",
+        "Language detection",
+        "Streaming transcription",
+        "Open weights"
+      ],
+      "evidence": "Sber’s open multilingual model supports streaming recognition in 21 languages; users can specify one or more languages or select automatic detection.",
+      "source_url": "https://giga.chat/blog/posts/giga-am-v4"
+    },
+    {
+      "id": "2026-11-27-sber-gigaam-v4",
+      "date": "2026-11-27",
+      "added": "2026-11-29",
+      "name": "GigaAM-v4",
+      "provider": "Sber",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Sber’s speech recognition model now transcribes Russian and English in real time and can produce either raw or formatted text.",
+      "features": [
+        "Streaming transcription",
+        "Russian and English",
+        "Open weights"
+      ],
+      "evidence": "Sber released GigaAM-v4 with streaming recognition for Russian and English; its decoders produce raw text or text with punctuation and formatted numbers.",
+      "source_url": "https://giga.chat/blog/posts/giga-am-v4"
+    },
+    {
+      "id": "2026-11-27-sber-gigachat-3-5-omni",
+      "date": "2026-11-27",
+      "added": "2026-11-29",
+      "name": "GigaChat 3.5 Omni",
+      "provider": "Sber",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "This multimodal version of GigaChat accepts text, images, audio, and video with its soundtrack, then answers in text.",
+      "features": [
+        "Video with audio",
+        "Image understanding",
+        "Open weights"
+      ],
+      "evidence": "The model card describes text responses to mixed media, including video with sound, and provides a downloadable FP8 checkpoint.",
+      "source_url": "https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B"
+    },
+    {
+      "id": "2026-11-26-deepl-aure-v2",
+      "date": "2026-11-26",
+      "added": "2026-11-29",
+      "name": "Aure v2",
+      "provider": "DeepL",
+      "kind": "update",
+      "status": "available",
+      "summary": "DeepL Voice now translates speech directly into speech, halving the median delay versus the previous model in DeepL’s tests.",
+      "features": [
+        "Speech translation",
+        "Lower latency"
+      ],
+      "evidence": "DeepL says its new end-to-end model translates speech directly and measured a 50% lower median translation delay than Aure in internal tests.",
+      "source_url": "https://www.deepl.com/en/press-release/aure-v2"
+    },
+    {
+      "id": "2026-11-25-alibaba-cloud-decision-model",
+      "date": "2026-11-25",
+      "added": "2026-11-29",
+      "name": "decision-model",
+      "provider": "Alibaba Cloud",
+      "kind": "model",
+      "status": "available",
+      "summary": "Alibaba’s new model classifies, scores, or makes yes-or-no decisions from text, images, and business data, returning confidence estimates.",
+      "features": [
+        "Classification",
+        "Image inputs",
+        "Confidence scores"
+      ],
+      "evidence": "Model Studio lists a structured decision model that performs classification, binary judgments, and scoring in parallel and returns probabilities and confidence.",
+      "source_url": "https://docs.bailian.console.aliyun.com/zh/model-studio/newly-released-models"
+    },
+    {
+      "id": "2026-11-25-amazon-web-services-amazon-transcribe-turbo",
+      "date": "2026-11-25",
+      "added": "2026-11-29",
+      "name": "Amazon Transcribe Turbo",
+      "provider": "Amazon Web Services",
+      "kind": "model",
+      "status": "preview",
+      "summary": "Amazon’s new speech recognition model lets streaming voice agents use wording and tone, rather than silence alone, to detect when callers finish speaking.",
+      "features": [
+        "Speech recognition",
+        "Turn detection",
+        "Vocabulary hints"
+      ],
+      "evidence": "The public preview adds English streaming turn detection based on speech content and prosody, plus hints for expected names, menu choices, and other terms.",
+      "source_url": "https://aws.amazon.com/cn/about-aws/whats-new/2026/11/transcribe-turbo-preview/"
+    },
+    {
+      "id": "2026-11-25-cloudflare-search-for-agents",
+      "date": "2026-11-25",
+      "added": "2026-11-29",
+      "name": "Search for Agents",
+      "provider": "Cloudflare",
+      "kind": "feature",
+      "status": "preview",
+      "summary": "Website owners can turn on a search endpoint that AI agents discover automatically and query for relevant passages in Markdown.",
+      "features": [
+        "Agent search",
+        "Automatic indexing",
+        "Markdown results"
+      ],
+      "evidence": "The beta indexes a domain, advertises its search endpoint on the site’s pages, and returns matching content as Markdown rather than generated answers.",
+      "source_url": "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+    },
+    {
+      "id": "2026-11-25-jetbrains-mellum2-1-instruct",
+      "date": "2026-11-25",
+      "added": "2026-11-29",
+      "name": "Mellum2.1 Instruct",
+      "provider": "JetBrains",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "JetBrains released a coding model that answers directly instead of spending tokens on intermediate reasoning, making it suited to quick edits and tool calls.",
+      "features": [
+        "Coding",
+        "Tool use",
+        "Open weights"
+      ],
+      "evidence": "JetBrains offers downloadable Instruct weights and describes the model as a direct-answer alternative to Mellum2.1 Thinking for coding agents.",
+      "source_url": "https://blog.jetbrains.com/ai/2026/11/mellum2-1-instruct-is-out-bringing-faster-answers-for-coding-agents/"
+    },
+    {
+      "id": "2026-11-25-kandinsky-lab-kandinsky-imagesr-2-0",
+      "date": "2026-11-25",
+      "added": "2026-11-29",
+      "name": "Kandinsky ImageSR 2.0",
+      "provider": "Kandinsky Lab",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "A single downloadable model enlarges images by 2× or 4× without requiring a text prompt.",
+      "features": [
+        "Image upscaling",
+        "2× and 4×",
+        "Open weights"
+      ],
+      "evidence": "The model card provides a Diffusers bundle whose shared transformer supports both 2× and 4× enlargement using precomputed conditioning instead of a user prompt.",
+      "source_url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
+    },
+    {
+      "id": "2026-11-25-perplexity-time-machine",
+      "date": "2026-11-25",
+      "added": "2026-11-29",
+      "name": "Time Machine",
+      "provider": "Perplexity",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Developers can give Perplexity’s Search and Context APIs a cutoff date to search historical web results or retrieve a page as it appeared then.",
+      "features": [
+        "Historical web search",
+        "Page snapshots",
+        "API"
+      ],
+      "evidence": "The new snapshot_as_of parameter works with existing API keys and returns search results or stored page content from the requested cutoff.",
+      "source_url": "https://www.perplexity.ai/en-GB/hub/blog/freeze-the-web-with-perplexity-time-machine"
+    },
+    {
+      "id": "2026-11-25-tripo-tripo-h3-5-preview",
+      "date": "2026-11-25",
+      "added": "2026-11-29",
+      "name": "Tripo H3.5 Preview",
+      "provider": "Tripo",
+      "kind": "update",
+      "status": "preview",
+      "summary": "Tripo’s new preview turns text or images into 3D models with up to 5 million triangle faces for printing or game assets.",
+      "features": [
+        "Text to 3D",
+        "Image to 3D",
+        "5M triangle faces"
+      ],
+      "evidence": "Tripo describes text and image inputs, triangle meshes with up to 5 million faces, and intended uses including 3D printing and game assets.",
+      "source_url": "https://www.tripo3d.ai/blog/tripo-h3-5"
+    },
     {
       "id": "2026-11-25-inclusionai-ming-image-0-2-design",
       "date": "2026-11-25",
@@ -54,6 +241,58 @@
       ],
       "evidence": "Total Params 280B | Activated Params per Token 14B | Context Length 1,048,576 | Thinking Always on; reasoning is returned in reasoning_content",
       "source_url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+    },
+    {
+      "id": "2026-11-24-llamaindex-ocria-1",
+      "date": "2026-11-24",
+      "added": "2026-11-29",
+      "name": "OCRia-1",
+      "provider": "LlamaIndex",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "LlamaIndex released downloadable weights for its document parser, which converts page images into Markdown and extracts chart values as tables.",
+      "features": [
+        "Document parsing",
+        "Chart extraction",
+        "Open weights"
+      ],
+      "evidence": "The model card provides the weights under a use-restricted license and describes Markdown output with chart data represented as HTML tables.",
+      "source_url": "https://huggingface.co/llamaindex/OCRia-1"
+    },
+    {
+      "id": "2026-11-24-midjourney-and-spellbrush-niji-8",
+      "date": "2026-11-24",
+      "added": "2026-11-29",
+      "name": "Niji 8",
+      "provider": "Midjourney and Spellbrush",
+      "kind": "update",
+      "status": "available",
+      "summary": "The updated anime image model lets artists change a character’s pose and background while keeping the character’s appearance consistent.",
+      "features": [
+        "Anime images",
+        "Character consistency",
+        "Image editing"
+      ],
+      "evidence": "The launch post describes an edit feature for posing the same character in different backgrounds and gives instructions for selecting Niji 8 on the web or Discord.",
+      "source_url": "https://nijijourney.com/blog/niji-8"
+    },
+    {
+      "id": "2026-11-24-sand-ai-magi-2",
+      "date": "2026-11-24",
+      "added": "2026-11-29",
+      "name": "MAGI-2",
+      "provider": "Sand.ai",
+      "kind": "model",
+      "status": "available",
+      "summary": "Sand.ai’s video model generates up to 30 seconds of 1080p video with synchronized sound and lets creators control when shots change.",
+      "features": [
+        "1080p video",
+        "30-second clips",
+        "Synchronized audio",
+        "Shot control"
+      ],
+      "evidence": "The launch post specifies a 30-second maximum at 1080p, jointly generated audio and video, and precise control over shot cuts on a timeline.",
+      "source_url": "https://sand.ai/blog/magi-2"
     },
     {
       "id": "2026-11-24-anthropic-file-transfers-with-connected-apps",
@@ -176,6 +415,91 @@
       ],
       "evidence": "Healthcare model configurations in the OpenAI API (November 24, 2026)",
       "source_url": "https://developers.openai.com/api/docs/changelog"
+    },
+    {
+      "id": "2026-11-23-alibaba-cloud-qwen-audio-3-1-captioner",
+      "date": "2026-11-23",
+      "added": "2026-11-29",
+      "name": "Qwen-Audio-3.1-Captioner",
+      "provider": "Alibaba Cloud",
+      "kind": "update",
+      "status": "available",
+      "summary": "Qwen’s audio captioning model goes beyond speech transcription to identify speakers, timestamps, music, sound effects, and background noise.",
+      "features": [
+        "Audio captioning",
+        "Speaker separation",
+        "Sound identification"
+      ],
+      "evidence": "The Model Studio release notes describe speaker and background separation, timestamped transcription, and recognition of ambient sounds, effects, and music.",
+      "source_url": "https://docs.bailian.console.aliyun.com/zh/model-studio/newly-released-models"
+    },
+    {
+      "id": "2026-11-23-alibaba-cloud-qwen-audio-3-1-live",
+      "date": "2026-11-23",
+      "added": "2026-11-29",
+      "name": "Qwen-Audio-3.1-Live",
+      "provider": "Alibaba Cloud",
+      "kind": "update",
+      "status": "available",
+      "summary": "Qwen’s real-time voice model can keep talking with a user while another model or application completes a task, then report the result aloud.",
+      "features": [
+        "Real-time voice",
+        "Background tasks"
+      ],
+      "evidence": "Model Studio says the voice model continues the conversation during backend work and speaks the result when the task finishes.",
+      "source_url": "https://docs.bailian.console.aliyun.com/zh/model-studio/newly-released-models"
+    },
+    {
+      "id": "2026-11-23-llamaindex-ocria-nano-1",
+      "date": "2026-11-23",
+      "added": "2026-11-29",
+      "name": "OCRia-nano-1",
+      "provider": "LlamaIndex",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "LlamaIndex released an 8.1-million-parameter document parser that runs locally on CPUs.",
+      "features": [
+        "Document parsing",
+        "CPU inference",
+        "Open weights"
+      ],
+      "evidence": "LlamaIndex published the full weights for its 8.1M-parameter model and describes local CPU parsing as its intended use.",
+      "source_url": "https://www.llamaindex.ai/blog/introducing-ocria-nano-1"
+    },
+    {
+      "id": "2026-11-23-meta-muse-uk-launch",
+      "date": "2026-11-23",
+      "added": "2026-11-29",
+      "name": "Muse UK launch",
+      "provider": "Meta",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Meta launched its personal AI agent in the UK with connections to British retailers and airlines and approval prompts before purchases.",
+      "features": [
+        "Personal agent",
+        "UK launch",
+        "Purchase approvals"
+      ],
+      "evidence": "Meta says Muse is available in the UK, names partners including ASOS and easyJet, and says the agent asks before making a purchase.",
+      "source_url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/"
+    },
+    {
+      "id": "2026-11-23-tencent-wemm-ecom",
+      "date": "2026-11-23",
+      "added": "2026-11-29",
+      "name": "WeMM-Ecom",
+      "provider": "Tencent",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Tencent released Chinese-English vision and language models for retail tasks such as identifying products, searching listings, and reviewing livestream content.",
+      "features": [
+        "Retail search",
+        "Vision",
+        "Chinese and English",
+        "Open weights"
+      ],
+      "evidence": "Tencent lists downloadable checkpoints and describes their use across WeChat product understanding, multimodal search, compliance review, and livestream commerce.",
+      "source_url": "https://github.com/Tencent/WeMM-Ecom"
     },
     {
       "id": "2026-11-23-inclusionai-lingsante-3-1-flash",
