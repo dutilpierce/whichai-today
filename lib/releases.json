@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-11-29T18:43:42Z",
+  "last_checked": "2026-11-30T03:29:07Z",
   "entries": [
     {
       "id": "2026-11-27-sber-gigaam-multilingual-v2",
@@ -415,6 +415,24 @@
       ],
       "evidence": "Healthcare model configurations in the OpenAI API (November 24, 2026)",
       "source_url": "https://developers.openai.com/api/docs/changelog"
+    },
+    {
+      "id": "2026-11-23-nvidia-nemotron-labs-image-30b-a3b",
+      "date": "2026-11-23",
+      "added": "2026-11-30",
+      "name": "Nemotron-Labs-Image-30B-A3B",
+      "provider": "NVIDIA",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "NVIDIA released an open-weights 30-billion-parameter mixture-of-experts model that generates raster images token-by-token using learned discrete visual codes.",
+      "features": [
+        "Text-to-Image",
+        "30B MoE",
+        "Discrete visual tokens",
+        "Open weights"
+      ],
+      "evidence": "Nemotron-Labs-Image-30B-A3B is its raster image-generation component. The initial model release covers the image generator and its bundled visual tokenizer",
+      "source_url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
     },
     {
       "id": "2026-11-23-alibaba-cloud-qwen-audio-3-1-captioner",
