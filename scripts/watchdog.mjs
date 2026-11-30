@@ -28,6 +28,17 @@ export const JOBS = [
 
 const hoursSince = (now, iso) => (iso ? (now - new Date(iso).getTime()) / HOUR : Infinity);
 
+// Vercel starts this watchdog hourly as "Watchdog (vercel)" (app/api/cron/watchdog). If those runs
+// stop, its token has likely expired or been revoked. Nothing to report if it was never set up.
+export const BACKUP_SILENT_HOURS = 24;
+
+/** runs: recent watchdog runs, newest first, as { display_title, created_at }. */
+export function backupAlert(now, runs) {
+  const last = runs.find((run) => /\(vercel\)/.test(run.display_title ?? ""));
+  if (!last || hoursSince(now, last.created_at) <= BACKUP_SILENT_HOURS) return null;
+  return `the Vercel backup timer has not started the watchdog since ${last.created_at.slice(0, 16).replace("T", " ")} UTC; its GITHUB_DISPATCH_TOKEN in Vercel may have expired`;
+}
+
 /**
  * state: { [file]: { lastSuccess, lastAttempt, failures } }, where failures counts failed runs
  * since the last success. busy: a data job is running or queued.
@@ -99,6 +110,15 @@ function selfCheck() {
 
   const never = decide(now, { ...fresh, "weekly-blog.yml": { lastSuccess: null, lastAttempt: null, failures: 0 } }, false);
   assert(never.start === "weekly-blog.yml" && never.alerts[0].includes("never"), "a job that never succeeded is started and reported");
+
+  const run = (title, created_at) => ({ display_title: title, created_at });
+  assert(backupAlert(now, [run("Watchdog (schedule)", "2026-11-26T11:37:00Z")]) === null, "no backup set up, nothing to report");
+  assert(
+    backupAlert(now, [run("Watchdog (schedule)", "2026-11-26T11:37:00Z"), run("Watchdog (vercel)", "2026-11-26T11:07:00Z")]) === null,
+    "a recent Vercel run is fine",
+  );
+  const silent = backupAlert(now, [run("Watchdog (schedule)", "2026-11-26T11:37:00Z"), run("Watchdog (vercel)", "2026-11-25T08:07:00Z")]);
+  assert(silent?.includes("2026-11-25 08:07"), "a Vercel backup silent for over a day is reported");
   console.log("watchdog self-check ok");
 }
 
@@ -146,6 +166,12 @@ async function main() {
 
   const now = Date.now();
   const { start, overdue, alerts } = decide(now, state, busy);
+  const ownRuns = (await github(`/actions/workflows/watchdog.yml/runs?per_page=100`)).workflow_runs ?? [];
+  const backup = backupAlert(now, ownRuns);
+  if (backup) {
+    console.log(`Backup timer: ${backup}`);
+    alerts.push(backup);
+  }
   for (const job of JOBS) {
     const { lastSuccess, failures } = state[job.file];
     console.log(`${job.file}: last success ${lastSuccess ?? "never"}${failures ? `, ${failures} failed since` : ""}`);
@@ -161,7 +187,7 @@ async function main() {
 
   // One alert a day at most, so an outage does not post every hour.
   if (alerts.length && new Date(now).getUTCHours() === 13) {
-    const text = `Some data jobs are behind and the watchdog could not catch them up:\n- ${alerts.join("\n- ")}`;
+    const text = `The data automation needs attention:\n- ${alerts.join("\n- ")}`;
     spawnSync(process.execPath, [fileURLToPath(new URL("./notify-owner.mjs", import.meta.url)), text], { stdio: "inherit" });
   }
 }
