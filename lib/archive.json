@@ -39,6 +39,106 @@
       "free_tier": "Not on the free plan, and not in regular Chat yet. Plus includes it in Work and Codex.",
       "direct_link": "https://chatgpt.com",
       "access": "paid"
+    },
+    {
+      "name": "GPT-6.2 Astra",
+      "provider": "OpenAI",
+      "slug": "gpt-6-2-astra",
+      "where_to_get": "ChatGPT Plus ($20/month), select GPT-6.2 Astra.",
+      "cost": "Plus is $20/month. API is $8 per million input and $40 per million output tokens (up to 272K context).",
+      "free_tier": "Not on the free plan; needs ChatGPT Plus or Pro.",
+      "direct_link": "https://chatgpt.com",
+      "access": "paid"
+    },
+    {
+      "name": "GLM-5.3",
+      "provider": "Z.ai",
+      "slug": "glm-5-3",
+      "where_to_get": "Download model weights from Hugging Face and deploy via vLLM or Ollama.",
+      "cost": "Free to download; hosting costs depend entirely on your GPU infrastructure.",
+      "free_tier": "Yes, fully free and open for local execution on your own hardware.",
+      "direct_link": "https://huggingface.co/zai-org/GLM-5.3",
+      "access": "free_limited"
+    },
+    {
+      "name": "Claude Opus 5.5",
+      "provider": "Anthropic",
+      "slug": "claude-opus-5-5",
+      "where_to_get": "Claude web app, Pro plan, choose Claude Opus 5.5.",
+      "cost": "Pro plan is $20/month.",
+      "free_tier": "Not on the free plan; Opus requires a paid subscription.",
+      "direct_link": "https://claude.ai",
+      "access": "paid"
+    },
+    {
+      "name": "MiMo-V2.6-Pro",
+      "provider": "Xiaomi",
+      "slug": "mimo-v2-6-pro",
+      "where_to_get": "Download model weights via Hugging Face or use Xiaomi AI Studio.",
+      "cost": "Weights are free; hosted API usage varies by platform.",
+      "free_tier": "Free to download and run locally on your own hardware.",
+      "direct_link": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL",
+      "access": "free_limited"
+    },
+    {
+      "name": "DeepSeek V4.1 Flash",
+      "provider": "DeepSeek",
+      "slug": "deepseek-v4-1-flash",
+      "where_to_get": "Hugging Face model hub for weights download, or the DeepSeek chat app on the free plan.",
+      "cost": "Free to host privately; API available at a fraction of a dollar per million tokens.",
+      "free_tier": "Yes. The chat site is free, and the weights are open for local use.",
+      "direct_link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+      "access": "free_limited"
+    },
+    {
+      "name": "GPT-6.2 Sol",
+      "provider": "OpenAI",
+      "slug": "gpt-6-2-sol",
+      "where_to_get": "ChatGPT Plus, available in Work or Codex modes, select GPT-6.2 Sol.",
+      "cost": "ChatGPT Plus is $20/month.",
+      "free_tier": "Not available on the free plan.",
+      "direct_link": "https://chatgpt.com",
+      "access": "paid"
+    },
+    {
+      "name": "Grok Imagine Image 2.0",
+      "provider": "xAI",
+      "slug": "grok-imagine-image-2-0",
+      "where_to_get": "Grok, choose a Premium plan, and select Grok Imagine Image 2.0.",
+      "cost": "Uses a Grok subscription plan, or $0.04 per generated image via API.",
+      "free_tier": "A free plan may allow a limited number of image generations.",
+      "direct_link": "https://grok.com",
+      "access": "paid"
+    },
+    {
+      "name": "Dreamina Seedance 2.0",
+      "provider": "ByteDance",
+      "slug": "dreamina-seedance-2-0",
+      "where_to_get": "Dreamina web interface, select the Seedance 2.0 engine in the generation panel.",
+      "cost": "Operates on a credit-based system, which is part of their paid pro plans.",
+      "free_tier": "Offers a daily allotment of free credits for trial generations.",
+      "direct_link": "https://dreamina.capcut.com",
+      "access": "paid"
+    },
+    {
+      "name": "Wan 2.2 A14B",
+      "provider": "Alibaba",
+      "slug": "wan-2-2-a14b",
+      "where_to_get": "Download from Hugging Face and run on your own hardware or a cloud compute provider.",
+      "cost": "The model is free to use; hardware costs apply if renting cloud GPUs.",
+      "free_tier": "The weights are entirely free to download and use without subscription.",
+      "direct_link": "https://huggingface.co/Wan-AI",
+      "access": "free_limited"
+    },
+    {
+      "name": "GPT-5.6 Sol",
+      "provider": "OpenAI",
+      "slug": "gpt-5-6-sol",
+      "where_to_get": "ChatGPT on a Plus or Pro subscription, selecting GPT-5.6 Sol.",
+      "cost": "$20/month for ChatGPT Plus, or $4 per million input and $20 per million output tokens via API (promotional pricing through Nov 30, 2026).",
+      "free_tier": "Not on the free ChatGPT plan; needs Plus or Pro.",
+      "direct_link": "https://chatgpt.com",
+      "access": "paid"
     }
   ]
 }

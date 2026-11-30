@@ -2,7 +2,7 @@
   "pages": {
     "/": {
       "changed": "2026-11-30",
-      "hash": "7a5b961b3e3273d4"
+      "hash": "548eac86e4163cf4"
     },
     "/releases": {
       "changed": "2026-11-30",
@@ -29,80 +29,68 @@
       "hash": "444cc715f49c088e"
     },
     "/coding": {
-      "changed": "2026-11-26",
-      "hash": "0394d8bfb9ae295d"
+      "changed": "2026-11-30",
+      "hash": "62e2444b78b59ef5"
     },
     "/legal": {
-      "changed": "2026-11-26",
-      "hash": "9ed9735202a0be32"
+      "changed": "2026-11-30",
+      "hash": "550f9be556b7d02c"
     },
     "/writing": {
-      "changed": "2026-11-26",
-      "hash": "dedc34fd81e210b9"
+      "changed": "2026-11-30",
+      "hash": "9bb1aeb7d6616a4b"
     },
     "/reasoning": {
       "changed": "2026-11-23",
       "hash": "8fe78ca681cb67da"
     },
     "/speed": {
-      "changed": "2026-11-26",
-      "hash": "a53c472ae28f07fb"
+      "changed": "2026-11-30",
+      "hash": "7448c9549dda0ebd"
     },
     "/general": {
-      "changed": "2026-11-23",
-      "hash": "c3b1de6ff2ff1b63"
+      "changed": "2026-11-30",
+      "hash": "f7c34b5aae7b6828"
     },
     "/images": {
-      "changed": "2026-11-23",
-      "hash": "a28f19cb3fdfd3eb"
+      "changed": "2026-11-30",
+      "hash": "49be23de3a8aff98"
     },
     "/video": {
-      "changed": "2026-11-23",
-      "hash": "193135130a48b5b3"
+      "changed": "2026-11-30",
+      "hash": "4ebf9f791b0349da"
     },
     "/research": {
-      "changed": "2026-11-26",
-      "hash": "79d5901544cc9bb1"
+      "changed": "2026-11-30",
+      "hash": "7eb1bbc986cfac09"
     },
     "/models/claude-fable-5-2": {
-      "changed": "2026-11-26",
-      "hash": "e46d81feba6ac63c"
+      "changed": "2026-11-30",
+      "hash": "dccec62a8b374e2d"
     },
-    "/models/gpt-6-2-astra": {
-      "changed": "2026-11-26",
-      "hash": "ee1e60c0fe5b3d72"
+    "/models/gemini-4-carbon": {
+      "changed": "2026-11-30",
+      "hash": "35767d8157dbd83e"
     },
-    "/models/glm-5-3": {
-      "changed": "2026-11-26",
-      "hash": "27003a96e90bf5bf"
+    "/models/kimi-k3-1-pro": {
+      "changed": "2026-11-30",
+      "hash": "af59f25719b3526e"
     },
     "/models/claude-fable-5-1": {
       "changed": "2026-11-26",
       "hash": "efbea1d42f36353a"
     },
     "/models/gemini-4-argon": {
-      "changed": "2026-11-26",
-      "hash": "e9dba67c41ca2407"
+      "changed": "2026-11-30",
+      "hash": "b3f7e8a44326b1ca"
     },
     "/models/kimi-k3": {
-      "changed": "2026-11-26",
-      "hash": "6823182a6a849770"
-    },
-    "/models/claude-opus-5-5": {
-      "changed": "2026-11-26",
-      "hash": "347db2afe75345ed"
-    },
-    "/models/mimo-v2-6-pro": {
-      "changed": "2026-11-26",
-      "hash": "7787dea18d6f6708"
+      "changed": "2026-11-30",
+      "hash": "b75ed0c08b1b71a8"
     },
     "/models/gpt-6-astra": {
       "changed": "2026-11-26",
       "hash": "63c6958950faa436"
-    },
-    "/models/kimi-k3-1-pro": {
-      "changed": "2026-11-26",
-      "hash": "50e01e2b5266bee8"
     },
     "/models/gemini-3-5-flash-lite": {
       "changed": "2026-11-26",
@@ -112,53 +100,49 @@
       "changed": "2026-11-26",
       "hash": "7d3b96fb703f26c8"
     },
-    "/models/deepseek-v4-1-flash": {
-      "changed": "2026-11-26",
-      "hash": "91538a47f743fb3c"
+    "/models/beam-1-0": {
+      "changed": "2026-11-30",
+      "hash": "7f006caedd06019a"
     },
-    "/models/gemini-4-carbon": {
-      "changed": "2026-11-26",
-      "hash": "9f340196c4f26abb"
-    },
-    "/models/gpt-6-2-sol": {
-      "changed": "2026-11-26",
-      "hash": "2978ff0b34f1e4ad"
+    "/models/muse-wonder": {
+      "changed": "2026-11-30",
+      "hash": "7dc2d34c39d38942"
     },
     "/models/gpt-image-2-5-sunburst": {
-      "changed": "2026-11-26",
-      "hash": "807f7ecce1c25b70"
+      "changed": "2026-11-30",
+      "hash": "9108abc03130b835"
     },
-    "/models/grok-imagine-image-2-0": {
-      "changed": "2026-11-23",
-      "hash": "f2da079df1b035fb"
+    "/models/mai-image-2-7": {
+      "changed": "2026-11-30",
+      "hash": "821412e1b81a3b74"
     },
     "/models/qwen-image-2-1": {
-      "changed": "2026-11-23",
-      "hash": "622e25bf38a8ebae"
+      "changed": "2026-11-30",
+      "hash": "b1872f17d5ccc512"
     },
     "/models/gemini-omni-1-2-flash": {
-      "changed": "2026-11-26",
-      "hash": "16b3bacc5ff971b4"
+      "changed": "2026-11-30",
+      "hash": "663833caa237e362"
     },
-    "/models/dreamina-seedance-2-0": {
-      "changed": "2026-11-23",
-      "hash": "ca71246e5f172001"
+    "/models/grok-imagine-video-1-5": {
+      "changed": "2026-11-30",
+      "hash": "edbd8d8bdbefbf1d"
     },
-    "/models/wan-2-2-a14b": {
-      "changed": "2026-11-23",
-      "hash": "71448b2dee1d7942"
+    "/models/minimax-h3": {
+      "changed": "2026-11-30",
+      "hash": "a1e5eda71eeef70f"
     },
     "/models/qwen3-8-max": {
-      "changed": "2026-11-26",
-      "hash": "968781f56e55672c"
+      "changed": "2026-11-30",
+      "hash": "360e4e4f95b1c8af"
     },
-    "/models/gpt-5-6-sol": {
-      "changed": "2026-11-26",
-      "hash": "13812d88d170b8a1"
+    "/models/gpt-5-6-sol-xhigh": {
+      "changed": "2026-11-30",
+      "hash": "b114cd5fac920796"
     },
     "/models/diffbot-small-xl": {
-      "changed": "2026-11-26",
-      "hash": "6a6e053a55677fa9"
+      "changed": "2026-11-30",
+      "hash": "c83f6282879e523e"
     },
     "/models/qwen-image": {
       "changed": "2026-10-25",
@@ -176,45 +160,85 @@
       "changed": "2026-11-26",
       "hash": "6d6e4c19be5e4993"
     },
-    "/compare/claude-fable-5-1-vs-gemini-4-argon": {
-      "changed": "2026-11-26",
-      "hash": "a724d9614281bd75"
+    "/models/gpt-6-2-astra": {
+      "changed": "2026-11-30",
+      "hash": "3e59aaa0d733206a"
     },
-    "/compare/claude-fable-5-2-vs-gpt-6-2-astra": {
-      "changed": "2026-11-26",
-      "hash": "6803f7ee638434a9"
+    "/models/glm-5-3": {
+      "changed": "2026-11-30",
+      "hash": "3dd23aed658d98d5"
+    },
+    "/models/claude-opus-5-5": {
+      "changed": "2026-11-30",
+      "hash": "7f34f25edcf59f02"
+    },
+    "/models/mimo-v2-6-pro": {
+      "changed": "2026-11-30",
+      "hash": "cc1fa978fb52540d"
+    },
+    "/models/deepseek-v4-1-flash": {
+      "changed": "2026-11-30",
+      "hash": "e3dfbf6886a1f68e"
+    },
+    "/models/gpt-6-2-sol": {
+      "changed": "2026-11-30",
+      "hash": "66b497cf323e7a26"
+    },
+    "/models/grok-imagine-image-2-0": {
+      "changed": "2026-11-30",
+      "hash": "b1bca111b6b6b9bb"
+    },
+    "/models/dreamina-seedance-2-0": {
+      "changed": "2026-11-30",
+      "hash": "7600dc9cedcc4f92"
+    },
+    "/models/wan-2-2-a14b": {
+      "changed": "2026-11-30",
+      "hash": "176ecd6c0579d81b"
+    },
+    "/models/gpt-5-6-sol": {
+      "changed": "2026-11-30",
+      "hash": "5270ed6109876cab"
+    },
+    "/compare/claude-fable-5-1-vs-gemini-4-argon": {
+      "changed": "2026-11-30",
+      "hash": "4aed6b1db706d7fa"
+    },
+    "/compare/claude-fable-5-2-vs-gemini-4-argon": {
+      "changed": "2026-11-30",
+      "hash": "1fbc1c3b6c728e96"
+    },
+    "/compare/claude-fable-5-2-vs-gemini-4-carbon": {
+      "changed": "2026-11-30",
+      "hash": "ff8e3885c70c0790"
     },
     "/compare/claude-fable-5-2-vs-gpt-6-astra": {
-      "changed": "2026-11-26",
-      "hash": "daff7d7c7a3671d3"
+      "changed": "2026-11-30",
+      "hash": "3aac8b9674841271"
     },
     "/compare/claude-haiku-5-5-vs-gemini-3-5-flash-lite": {
       "changed": "2026-11-26",
       "hash": "7b67734c99feb0f3"
     },
-    "/compare/claude-opus-5-5-vs-gemini-4-argon": {
-      "changed": "2026-11-26",
-      "hash": "753bb027af6ea818"
+    "/compare/gemini-4-carbon-vs-muse-wonder": {
+      "changed": "2026-11-30",
+      "hash": "9a63d496e27add0a"
     },
-    "/compare/dreamina-seedance-2-0-vs-gemini-omni-1-2-flash": {
-      "changed": "2026-11-26",
-      "hash": "44dd1d421b4190e6"
+    "/compare/gemini-omni-1-2-flash-vs-grok-imagine-video-1-5": {
+      "changed": "2026-11-30",
+      "hash": "e57965b04a19f285"
     },
-    "/compare/gemini-4-carbon-vs-gpt-6-2-sol": {
-      "changed": "2026-11-26",
-      "hash": "356b0ef0811fcb38"
+    "/compare/gpt-5-6-sol-xhigh-vs-qwen3-8-max": {
+      "changed": "2026-11-30",
+      "hash": "ee552d0880ff4113"
     },
-    "/compare/gpt-5-6-sol-vs-qwen3-8-max": {
-      "changed": "2026-11-26",
-      "hash": "a212d60b2eb099ee"
-    },
-    "/compare/gpt-image-2-5-sunburst-vs-grok-imagine-image-2-0": {
-      "changed": "2026-11-26",
-      "hash": "92ee0d968249e9b7"
+    "/compare/gpt-image-2-5-sunburst-vs-mai-image-2-7": {
+      "changed": "2026-11-30",
+      "hash": "fafc1d8334d5120a"
     },
     "/compare": {
-      "changed": "2026-11-23",
-      "hash": "0ccfdd0085d279d5"
+      "changed": "2026-11-30",
+      "hash": "a3f5273eb41eda64"
     },
     "/releases/2026-11-30-mistral-ai-mistral-multimodal-embed-clipstral": {
       "changed": "2026-11-30",
@@ -669,8 +693,8 @@
       "hash": "85928a008e7f5f55"
     },
     "/changes": {
-      "changed": "2026-11-20",
-      "hash": "1d243ac26ecae77e"
+      "changed": "2026-11-30",
+      "hash": "a2b946688d8cd29c"
     },
     "/changes/2026-10-24-writing": {
       "changed": "2026-10-24",
@@ -700,6 +724,10 @@
       "changed": "2026-11-20",
       "hash": "27a3eeca36f3dc7c"
     },
+    "/changes/2026-11-30-writing": {
+      "changed": "2026-11-30",
+      "hash": "e5304ce9aa08d05a"
+    },
     "/changes/week/2026-W45": {
       "changed": "2026-11-08",
       "hash": "cbf94941f11e0b4c"
@@ -711,6 +739,10 @@
     "/changes/week/2026-W47": {
       "changed": "2026-11-20",
       "hash": "852381c6358ede4f"
+    },
+    "/changes/week/2026-W49": {
+      "changed": "2026-11-30",
+      "hash": "d24b8abc2c464675"
     },
     "/tasks/debug-code": {
       "changed": "2026-10-24",
@@ -885,24 +917,24 @@
       "hash": "f10b40e33b17e991"
     },
     "/prompts/claude": {
-      "changed": "2026-11-08",
-      "hash": "d8ba1641448c5c8e"
+      "changed": "2026-11-30",
+      "hash": "457f5113dd7d6944"
     },
     "/prompts/chatgpt": {
       "changed": "2026-11-12",
       "hash": "99ccac19457479b3"
     },
     "/prompts/gemini": {
-      "changed": "2026-11-08",
-      "hash": "c603328873606732"
+      "changed": "2026-11-30",
+      "hash": "637fb64d5f7fa39b"
     },
     "/about": {
       "changed": "2026-11-27",
       "hash": "074b148b0d749da0"
     },
     "/faq": {
-      "changed": "2026-11-27",
-      "hash": "65bc082fc1cb15f4"
+      "changed": "2026-11-30",
+      "hash": "30f025194c69ce51"
     },
     "/privacy": {
       "changed": "2026-11-27",

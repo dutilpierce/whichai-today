@@ -118,6 +118,14 @@
       "date": "2026-11-20",
       "type": "change",
       "evidence": "LMArena Code 1838; 93.0% on SWE-bench Pro"
+    },
+    {
+      "category": "writing_creative",
+      "leader": "Claude Fable 5.2",
+      "previous": "Gemini 4 Argon",
+      "date": "2026-11-30",
+      "type": "change",
+      "evidence": "LMArena Creative Writing: first at 1525 with Max effort, four points ahead of Gemini 4 Argon on November 22, 2026."
     }
   ]
 }
