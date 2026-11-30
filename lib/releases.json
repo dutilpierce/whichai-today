@@ -1,6 +1,178 @@
 {
-  "last_checked": "2026-11-30T03:29:07Z",
+  "last_checked": "2026-11-30T23:26:51Z",
   "entries": [
+    {
+      "id": "2026-11-30-amazon-web-services-aws-quick-integration-with-kiro",
+      "date": "2026-11-30",
+      "added": "2026-11-30",
+      "name": "AWS Quick integration with Kiro",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "preview",
+      "summary": "Users can turn research in Quick into a coding brief, send it to Kiro, and steer multiple coding sessions without repeating the context.",
+      "features": [
+        "Coding agents",
+        "Task handoff",
+        "Parallel sessions"
+      ],
+      "evidence": "Quick turns research into a task brief, starts a Kiro session on the user's computer, and lets the user steer several sessions at once.",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/"
+    },
+    {
+      "id": "2026-11-30-amazon-web-services-proactive-follow-ups-in-aws-quick",
+      "date": "2026-11-30",
+      "added": "2026-11-30",
+      "name": "Proactive follow-ups in AWS Quick",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "preview",
+      "summary": "Quick spots changes relevant to your projects and drafts follow-ups in your writing style without waiting for a prompt.",
+      "features": [
+        "Proactive assistance",
+        "Drafted follow-ups",
+        "Approval before sending"
+      ],
+      "evidence": "Quick checks connected work sources for important changes, judges their urgency, and prepares a response in your style. Nothing is sent without your approval.",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/"
+    },
+    {
+      "id": "2026-11-30-github-scheduled-tasks-in-github-copilot-for-jetbrains",
+      "date": "2026-11-30",
+      "added": "2026-11-30",
+      "name": "Scheduled tasks in GitHub Copilot for JetBrains",
+      "provider": "GitHub",
+      "kind": "feature",
+      "status": "preview",
+      "summary": "Developers can schedule recurring Copilot tasks directly in their JetBrains IDE.",
+      "features": [
+        "Scheduled tasks",
+        "IDE integration"
+      ],
+      "evidence": "Under Automation (Preview), GitHub says Copilot for JetBrains can create automated tasks that run on a regular schedule.",
+      "source_url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/"
+    },
+    {
+      "id": "2026-11-30-mistral-ai-mistral-multimodal-embed-clipstral",
+      "date": "2026-11-30",
+      "added": "2026-11-30",
+      "name": "Mistral Multimodal Embed (Clipstral)",
+      "provider": "Mistral AI",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Clipstral lets users search across images, video, and multilingual text using any of those formats as the query.",
+      "features": [
+        "Embeddings",
+        "Multimodal search",
+        "Multilingual",
+        "Open weights"
+      ],
+      "evidence": "Clipstral places images, video clips, and multilingual text in a shared search space. Mistral published the weights and inference code on Hugging Face.",
+      "source_url": "https://mistral.ai/news/mistral-multimodal-embed/"
+    },
+    {
+      "id": "2026-11-30-spacexsi-and-cursor-grok-build-desktop-and-terminal",
+      "date": "2026-11-30",
+      "added": "2026-11-30",
+      "name": "Grok Build desktop and terminal",
+      "provider": "SpaceXSI and Cursor",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Cursor becomes the Grok Build desktop app, and its coding agent now powers the companion terminal with support for third-party models.",
+      "features": [
+        "Coding agents",
+        "Terminal",
+        "Third-party models"
+      ],
+      "evidence": "Cursor is now the Grok Build desktop app. The Grok Build terminal keeps its interface while adopting Cursor's agent software and supporting models from other providers.",
+      "source_url": "https://grok.com/news/cursor-is-now-grok-build"
+    },
+    {
+      "id": "2026-11-30-stepfun-step-5",
+      "date": "2026-11-30",
+      "added": "2026-11-30",
+      "name": "Step 5",
+      "provider": "StepFun",
+      "kind": "model",
+      "status": "available",
+      "summary": "StepFun's production model can use tools and analyze long documents, images, and video together in a one-million-token context.",
+      "features": [
+        "1M context",
+        "Vision",
+        "Video input",
+        "Tool calling"
+      ],
+      "evidence": "StepFun lists tool calling for Step 5 and describes a single 1M-token context for documents, images, and video.",
+      "source_url": "https://platform.stepfun.ai/docs/en/guides/models/step-5"
+    },
+    {
+      "id": "2026-11-29-amazon-web-services-amazon-bedrock-agentcore-shopping-checkout",
+      "date": "2026-11-29",
+      "added": "2026-11-30",
+      "name": "Amazon Bedrock AgentCore shopping checkout",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Shopping agents can now take payment inside a conversation through Stripe, PayPal, or Amazon Pay after the buyer approves the items and total.",
+      "features": [
+        "In-chat checkout",
+        "Payments API",
+        "Buyer approval"
+      ],
+      "evidence": "Developers can connect shopping agents to Stripe, PayPal, and Amazon Pay. Each charge requires the buyer to approve the exact order and total.",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/"
+    },
+    {
+      "id": "2026-11-29-amazon-web-services-quick-docs",
+      "date": "2026-11-29",
+      "added": "2026-11-30",
+      "name": "Quick Docs",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "preview",
+      "summary": "AWS announced a shared document editor where teammates and AI agents can draft, edit, and review work together, with preview access starting in December.",
+      "features": [
+        "Document drafting",
+        "Real-time co-editing",
+        "Agent review"
+      ],
+      "evidence": "Teams can co-edit a draft in real time and ask a specialist agent to review it. AWS says accepted applicants receive access starting in December.",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/"
+    },
+    {
+      "id": "2026-11-28-sber-kvae-3-0",
+      "date": "2026-11-28",
+      "added": "2026-11-30",
+      "name": "KVAE 3.0",
+      "provider": "Sber",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Sber released tokenizers that support stereo audio, reconstruct images more accurately, and compress video more tightly for use in other AI models.",
+      "features": [
+        "Stereo audio",
+        "Image reconstruction",
+        "Video compression",
+        "Open weights"
+      ],
+      "evidence": "Sber opened the KVAE 3.0 family for developers and identifies stereo sound, improved image reconstruction, and stronger video compression as changes in this generation.",
+      "source_url": "https://www.sberbank.com/ru/news-and-media/press-releases/article?blockID=7&lang=ru&newsID=c0ba97e4-4e9c-49ca-a3f7-d3fe189b1559&regionID=77&type=NEWS"
+    },
+    {
+      "id": "2026-11-27-hindsight-ai-hs-decide-1-flash-1127",
+      "date": "2026-11-27",
+      "added": "2026-11-30",
+      "name": "hs-decide-1-flash (1127)",
+      "provider": "Hindsight AI",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Hindsight's decision model now accepts images and doubles its maximum request length to 131,072 tokens.",
+      "features": [
+        "Image input",
+        "Long context",
+        "Open weights"
+      ],
+      "evidence": "The model card lists downloadable weights and dates revision 1127 to November 27: image input and 131,072 tokens, up from text only and 65,536 tokens.",
+      "source_url": "https://huggingface.co/hindsight-ai/hs-decide-1-flash"
+    },
     {
       "id": "2026-11-27-sber-gigaam-multilingual-v2",
       "date": "2026-11-27",
@@ -52,6 +224,76 @@
       ],
       "evidence": "The model card describes text responses to mixed media, including video with sound, and provides a downloadable FP8 checkpoint.",
       "source_url": "https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B"
+    },
+    {
+      "id": "2026-11-26-kandinsky-lab-kandinsky-6-0-vsr-2-0",
+      "date": "2026-11-26",
+      "added": "2026-11-30",
+      "name": "Kandinsky 6.0 VSR 2.0",
+      "provider": "Kandinsky Lab",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Kandinsky's updated video upscaler enlarges standard-definition footage to 2K while restoring details more naturally.",
+      "features": [
+        "Video upscaling",
+        "2K output",
+        "Open weights"
+      ],
+      "evidence": "The November 26 release note links the downloadable checkpoint and describes cleaner fourfold upscaling from standard definition to 2K.",
+      "source_url": "https://github.com/kandinskylab/kandinsky-video-sr"
+    },
+    {
+      "id": "2026-11-26-sber-gigachat-4",
+      "date": "2026-11-26",
+      "added": "2026-11-30",
+      "name": "GigaChat 4",
+      "provider": "Sber",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Sber's flagship model can plan a task, call tools, check the result, and correct mistakes without a developer specifying every step.",
+      "features": [
+        "Multi-step reasoning",
+        "Tool calling",
+        "Open weights",
+        "MIT license"
+      ],
+      "evidence": "Sber says GigaChat 4 plans, acts, checks its work, and corrects errors. It is available in GigaChat and released to developers under MIT.",
+      "source_url": "https://www.sberbank.com/ru/news-and-media/press-releases/article?blockID=7&lang=ru&newsID=64476fc5-50de-4287-b772-bc5e9276a1b5&regionID=77&type=NEWS"
+    },
+    {
+      "id": "2026-11-26-sber-kandinsky-6-5-image",
+      "date": "2026-11-26",
+      "added": "2026-11-30",
+      "name": "Kandinsky 6.5 Image",
+      "provider": "Sber",
+      "kind": "update",
+      "status": "available",
+      "summary": "GigaChat's updated image model keeps faces recognizable across generated pictures and can create headings, captions, and simple infographics.",
+      "features": [
+        "Image generation",
+        "Face consistency",
+        "Text rendering",
+        "Infographics"
+      ],
+      "evidence": "Sber says the model preserves facial features from a reference photo across generations and improves lettering, headings, and simple infographics in GigaChat.",
+      "source_url": "https://www.sberbank.com/ru/news-and-media/press-releases/article?blockID=7&lang=ru&newsID=04e81e59-e42a-4bce-b4bd-7400fc372b26&regionID=77&type=NEWS"
+    },
+    {
+      "id": "2026-11-26-sber-kandinsky-6-5-video",
+      "date": "2026-11-26",
+      "added": "2026-11-30",
+      "name": "Kandinsky 6.5 Video",
+      "provider": "Sber",
+      "kind": "update",
+      "status": "available",
+      "summary": "GigaChat users can combine people, props, and locations from separate photos in one video and choose the opening and closing frames.",
+      "features": [
+        "Video generation",
+        "Reference images",
+        "First and last frames"
+      ],
+      "evidence": "Sber says the video model combines subjects from multiple photos into one scene and can generate the action between a supplied first and last frame.",
+      "source_url": "https://www.sberbank.com/ru/news-and-media/press-releases/article?blockID=7&lang=ru&newsID=04e81e59-e42a-4bce-b4bd-7400fc372b26&regionID=77&type=NEWS"
     },
     {
       "id": "2026-11-26-deepl-aure-v2",
