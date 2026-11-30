@@ -2,10 +2,18 @@ name: Watchdog
 
 # Hourly, no AI calls: restarts any data job that is overdue (GitHub delays and drops scheduled
 # runs, and a run can fail while an AI provider is down) and alerts the owner if one stays behind.
+# GitHub skips many of these hourly runs, so Vercel also starts this every hour
+# (vercel.json -> app/api/cron/watchdog), as "Watchdog (vercel)".
+run-name: Watchdog (${{ inputs.source || github.event_name }})
 on:
   schedule:
     - cron: "37 * * * *"
   workflow_dispatch:
+    inputs:
+      source:
+        description: What started this run
+        required: false
+        default: manual
 
 permissions:
   actions: write
