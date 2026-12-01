@@ -1045,20 +1045,20 @@
       "hash": "75f6cdac18654cb0"
     },
     "/apps/cursor": {
-      "changed": "2026-11-23",
-      "hash": "2d7ef70485fce898"
+      "changed": "2026-11-30",
+      "hash": "f19989f20b57318f"
     },
     "/apps/github-copilot": {
-      "changed": "2026-11-22",
-      "hash": "d0bb6cf41ac6c765"
+      "changed": "2026-11-30",
+      "hash": "c0c0c339491365cb"
     },
     "/apps/claude-code": {
       "changed": "2026-11-12",
       "hash": "46ef7c65ae031803"
     },
     "/apps/codex": {
-      "changed": "2026-11-20",
-      "hash": "3676efa3c931266a"
+      "changed": "2026-11-30",
+      "hash": "e98a99e81a5211e4"
     },
     "/apps/midjourney": {
       "changed": "2026-11-11",
@@ -1069,8 +1069,8 @@
       "hash": "90e5343368dd05ad"
     },
     "/apps/hugging-face": {
-      "changed": "2026-11-12",
-      "hash": "676e20caee5539a0"
+      "changed": "2026-11-30",
+      "hash": "a6845629b0eeffa8"
     },
     "/apps/ollama": {
       "changed": "2026-11-23",
