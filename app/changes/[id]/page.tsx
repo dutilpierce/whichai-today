@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { NOT_INDEXED } from "@/lib/indexing";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/JsonLd";
 import { changeById, confirmedChanges, methodologyUpdates } from "@/lib/catalog";
@@ -25,6 +26,7 @@ export async function generateMetadata({
     title,
     description,
     alternates: { canonical: `/changes/${id}` },
+    robots: NOT_INDEXED,
     openGraph: { title, description, url, siteName: "WhichAI.today", type: "website" },
     twitter: { card: "summary_large_image", title, description },
   };

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { NOT_INDEXED } from "@/lib/indexing";
 import { Freshness } from "@/components/Freshness";
 import pickerFile from "@/lib/picker.json";
 
@@ -7,6 +8,7 @@ export const metadata: Metadata = {
   title: "Not sure what to type",
   description: "Pick a topic, then a goal. Each goal opens a task page with today's picks.",
   alternates: { canonical: "/pick" },
+  robots: NOT_INDEXED,
   openGraph: {
     title: "Not sure what to type",
     description: "A short path from a topic to a task.",

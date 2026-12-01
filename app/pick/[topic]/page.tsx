@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { NOT_INDEXED } from "@/lib/indexing";
 import { notFound } from "next/navigation";
 import { Freshness } from "@/components/Freshness";
 import { TaskPicks, taskPick } from "@/components/TaskPicks";
@@ -34,6 +35,7 @@ export async function generateMetadata({
     title,
     description,
     alternates: { canonical: `/pick/${slug}` },
+    robots: NOT_INDEXED,
     openGraph: {
       title,
       description,

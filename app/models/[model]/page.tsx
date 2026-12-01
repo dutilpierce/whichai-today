@@ -8,6 +8,7 @@ import { appsOffering, offerFor, planPrice } from "@/lib/apps";
 import { modelBySlug, modelRecords, historyMentioning } from "@/lib/catalog";
 import { pairsWith, releaseFor } from "@/lib/compare";
 import { ACCESS_LABEL, formatDay, historyBlurb } from "@/lib/picks";
+import { modelIndexed, NOT_INDEXED } from "@/lib/indexing";
 import { faqNode, modelFaqs, pageGraph } from "@/lib/schema";
 import providers from "@/lib/providers.json";
 
@@ -41,6 +42,7 @@ export async function generateMetadata({
     title,
     description,
     alternates: { canonical: `/models/${slug}` },
+    robots: modelIndexed(found) ? undefined : NOT_INDEXED,
     openGraph: { title, description, url, siteName: "WhichAI.today", type: "website" },
     twitter: { card: "summary_large_image", title, description },
   };

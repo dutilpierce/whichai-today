@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { NOT_INDEXED, taskIndexed } from "@/lib/indexing";
 import { notFound } from "next/navigation";
 import { CopyText } from "@/components/CopyText";
 import { Freshness } from "@/components/Freshness";
@@ -32,6 +33,7 @@ export async function generateMetadata({
     title,
     description,
     alternates: { canonical: `/tasks/${slug}` },
+    robots: taskIndexed(task) ? undefined : NOT_INDEXED,
     openGraph: {
       title,
       description,

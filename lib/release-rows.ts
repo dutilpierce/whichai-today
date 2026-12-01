@@ -16,10 +16,10 @@ export function releaseRows(limit?: number): ReleaseRowData[] {
     });
 }
 
-// Model launches get their own search listing, since people search for their release dates. Feature launches stay
-// off search unless we rank the model, because their page is a near copy of the timeline row.
-export function releaseIndexed(entry: Pick<Release, "name" | "kind">) {
-  if (entry.kind !== "feature") return true;
+// A release page gets its own search listing only when we rank its model, because then it adds where the model ranks
+// and its matchups. Otherwise the page is a short near copy of its timeline row, and many of those make the site
+// read as thin to Google (lib/indexing.ts).
+export function releaseIndexed(entry: Pick<Release, "name">) {
   const slug = modelSlug(entry.name);
   return currentModels().some((model) => model.slug === slug);
 }
