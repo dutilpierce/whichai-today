@@ -1,6 +1,353 @@
 {
   "posts": [
     {
+      "week": "2026-W48",
+      "slug": "ai-news-week-48-2026",
+      "start": "2026-11-23",
+      "end": "2026-11-29",
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "title": "GPT-6.2 Rolls Out to Paid ChatGPT Plans and 45 More AI Releases (Nov 23–29, 2026)",
+      "description": "OpenAI brought GPT-6.2 to paid ChatGPT plans, Claude Ship entered beta, and AWS added in-chat checkout. Here are the key releases and all nine ranking leaders.",
+      "takeaways": [
+        "On Nov 23, OpenAI began rolling out [GPT-6.2 in the ChatGPT Chat tab](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) globally for Plus, Pro, Business, and Enterprise customers.",
+        "Anthropic introduced [Claude Ship](https://claude.com/resources/articles/introducing-claude-ship) in beta on Nov 23 to review pull requests, fix failing checks, and approve changes permitted by a team’s policy.",
+        "On Nov 24, LlamaIndex released [OCRia-1](https://huggingface.co/llamaindex/OCRia-1), a downloadable document parser that turns page images into Markdown and chart values into HTML tables.",
+        "Sand.ai’s [MAGI-2](https://sand.ai/blog/magi-2), released Nov 24, generates up to 30 seconds of 1080p video with synchronized sound and lets creators specify when shots change.",
+        "DeepL reported on Nov 26 that [Aure v2](https://www.deepl.com/en/press-release/aure-v2) cut median speech translation delay by 50% against its predecessor in internal tests.",
+        "On Nov 29, Amazon Web Services added [checkout to Bedrock AgentCore](https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/), requiring the buyer to approve the exact order and total before each charge.",
+        "WhichAI.today tracked [46 releases](/releases) from Nov 23 to Nov 29 and [no ranking changes](/changes) across nine work categories."
+      ],
+      "sections": [
+        {
+          "id": "gpt-6-2-reaches-the-chat-tab-on-four-paid-plans",
+          "heading": "GPT-6.2 reaches the Chat tab on four paid plans",
+          "paragraphs": [
+            "OpenAI began rolling out [GPT-6.2 in ChatGPT](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) on Nov 23. The change reached the part of the product people already use for everyday conversations: the Chat tab. OpenAI named four plans in the global rollout, Plus, Pro, Business, and Enterprise. It did not announce free-tier access as part of this update.",
+            "The Chat tab uses a version of GPT-6.2 Sol tuned for everyday conversation, with image understanding and instruction following among its features. A useful test for a work team would be to give it a screenshot and ask for a short explanation in the team’s usual format. That checks both parts of the release: whether the model reads the image correctly and whether it follows the brief.",
+            "The [ChatGPT rollout](/releases/2026-11-23-openai-gpt-6-2-in-chatgpt-chat) and the [general chat ranking](/general) answer different questions. The first tells subscribers what they can use inside their existing account. The second records which answers people preferred in blind comparisons. Google’s Gemini 4 Carbon still led that category at 1,527 at the end of the week; the GPT-6.2 rollout did not change the result.",
+            "OpenAI’s other workplace release had a narrower audience. On Nov 24, its [API changelog](https://developers.openai.com/api/docs/changelog) introduced specialized model configurations for healthcare workflows. That was a developer release, not a healthcare setting added to the Chat tab. For an organization assessing the two announcements, the starting point is where the work happens: in an employee’s conversation or in software the organization operates."
+          ]
+        },
+        {
+          "id": "coding-agents-gain-review-authority-and-smaller-model-option",
+          "heading": "Coding agents gain review authority and smaller model options",
+          "paragraphs": [
+            "Anthropic’s [Claude Ship beta](https://claude.com/resources/articles/introducing-claude-ship) moved the coding assistant from drafting a change to reviewing one on Nov 23. Claude can inspect a pull request, fix a failing check, and approve a change if the team’s policy permits it. Approval is the significant addition: a suggested fix still needs a decision, and the team determines which decisions the agent may make.",
+            "For teams choosing a coding model rather than a reviewer, Z.ai released [GLM-5.4](https://z.ai/blog/glm-5.4) on Nov 23 to all GLM Coding Plan users. It combines a one-million-token context window, vision, and a Loop Transformer architecture for reasoning about code and other inputs. Cognition took a different route on Nov 24 with [SWE-2.1](https://cognition.com/blog/swe-2-1), an upgrade to the model behind Devin trained through reinforcement learning on Kimi K3 for work that can span many steps.",
+            "Two downloadable alternatives addressed the costs of smaller, repeated jobs. On Nov 24, PrismML released [Ternary Bonsai 2.5 27B](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF): its 27 billion weights occupy 5.93 GB in the compressed format, against 53.8 GB at FP16 precision. Those are sizes for the weights, not a promise that a computer with 5.93 GB free can run an entire coding session.",
+            "JetBrains addressed response length rather than file size. Its Nov 25 [Mellum2.1 Instruct](https://blog.jetbrains.com/ai/2026/11/mellum2-1-instruct-is-out-bringing-faster-answers-for-coding-agents/) gives a direct answer instead of generating intermediate reasoning tokens. A quick edit or a choice of which tool to call is the intended use. That makes it a different proposition from SWE-2.1: one is built for a short next step, the other for following a task over a longer stretch.",
+            "On Nov 26, Sber released [GigaChat 4](https://www.sberbank.com/ru/news-and-media/press-releases/article?blockID=7&lang=ru&newsID=64476fc5-50de-4287-b772-bc5e9276a1b5&regionID=77&type=NEWS) in GigaChat and under the MIT license for developers. Sber describes a model that can plan, call tools, inspect the result, and correct an error without a developer spelling out each step. That capability is distinct from Claude Ship’s review policy: checking whether a tool call worked is not the same as having authority to approve a code change."
+          ]
+        },
+        {
+          "id": "document-tools-separate-page-extraction-long-context-and-mem",
+          "heading": "Document tools separate page extraction, long context, and memory",
+          "paragraphs": [
+            "LlamaIndex released two document parsers on successive days. Its Nov 23 [OCRia-nano-1](https://www.llamaindex.ai/blog/introducing-ocria-nano-1) has 8.1 million parameters and is intended to run locally on a CPU. The Nov 24 [OCRia-1](https://huggingface.co/llamaindex/OCRia-1) turns page images into Markdown and represents chart values as HTML tables. Its weights are downloadable under a use-restricted license, a condition to check before building them into a product.",
+            "Consider a report with a chart in the middle of a scanned page. If an analyst needs the numbers in rows and columns, OCRia-1 specifies an output format for precisely that job. If the first requirement is to process documents locally on a machine without a dedicated accelerator, the [nano release](/releases/2026-11-23-llamaindex-ocria-nano-1) is the relevant starting point. Neither decision requires choosing the model with the largest context window.",
+            "For work that does need a long input, Baidu published [ERNIE 5.5 Flash Preview](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview) on Nov 24. The downloadable checkpoint accepts 1,048,576 tokens and activates 14 billion of its 280 billion parameters per token. On Nov 23, inclusionAI released [LingSante-3.1-flash](https://huggingface.co/inclusionAI/LingSante-3.1-flash), a healthcare-focused model with a one-million-token window and about 25 billion active parameters out of 560 billion. The similar window sizes describe how much fits in a request, not how reliably either model interprets it.",
+            "MemTensor’s Nov 23 [MemT-1.0-Pro](https://huggingface.co/MemTensor/MemT-1.0-Pro), developed with NVIDIA, targets a different problem: retaining information in persistent internal memory. It has 554 billion total parameters, of which 59 billion are active. For a team comparing this with a long-context model, the useful test is whether the task requires reading one large packet now or retaining relevant information beyond that input.",
+            "Research teams also got a way to control the date of their evidence. On Nov 25, Perplexity introduced [Time Machine](https://www.perplexity.ai/en-GB/hub/blog/freeze-the-web-with-perplexity-time-machine) for its Search and Context APIs. A developer can set `snapshot_as_of` to search historical results or retrieve stored page content from a cutoff date. For someone reconstructing what a company had announced before a meeting, that is a more precise request than asking a model to ignore everything published afterward."
+          ]
+        },
+        {
+          "id": "creative-tools-give-editors-control-over-cuts-characters-and",
+          "heading": "Creative tools give editors control over cuts, characters, and resolution",
+          "paragraphs": [
+            "On Nov 24, Sand.ai released [MAGI-2](https://sand.ai/blog/magi-2) with a 30-second maximum at 1080p, jointly generated audio and video, and control over shot cuts on a timeline. For an editor, the last feature matters independently of resolution. A brief can call for a cut from a presenter to a product at a particular moment rather than leaving the timing to the generator.",
+            "Sber’s Nov 26 [Kandinsky 6.5 Video and Image updates](https://www.sberbank.com/ru/news-and-media/press-releases/article?blockID=7&lang=ru&newsID=04e81e59-e42a-4bce-b4bd-7400fc372b26&regionID=77&type=NEWS) offered another way to direct a scene. The video model can combine a person, prop, and location from separate photos or generate action between supplied opening and closing frames. The image model focuses on keeping a face recognizable across pictures and rendering elements such as headings and captions. Those controls fit a brief that specifies what must stay consistent between assets.",
+            "For anime illustration, Midjourney and Spellbrush released [Niji 8](https://nijijourney.com/blog/niji-8) on Nov 24. Its editing feature changes a character’s pose and background while retaining the character’s appearance. For interface drafts and retail imagery, inclusionAI’s Nov 25 [Ming-Image-0.2-Design](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) instead offers a downloadable six-billion-parameter design model, with improvements the publisher identifies in composition, lighting, and lettering.",
+            "Kandinsky Lab addressed work that starts with an existing asset. Its Nov 25 [ImageSR 2.0](https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0) enlarges a still image by 2× or 4× using one downloadable model and no text prompt. Its Nov 26 [Kandinsky 6.0 VSR 2.0](https://github.com/kandinskylab/kandinsky-video-sr) targets standard-definition video, enlarging footage to 2K. An archive team looking to reuse old material has a different test for these tools: whether the enlarged result preserves the original, not whether it invents an attractive new scene.",
+            "NVIDIA’s Nov 23 [Nemotron-Labs-Image-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B) is aimed at developers who want the generator itself. The 30-billion-parameter mixture-of-experts model builds a raster image one learned visual token at a time, and the release includes the tokenizer that represents images in those codes. Unlike a timeline editor or a character-editing feature, the deliverable here is a pair of components developers can work with directly."
+          ]
+        },
+        {
+          "id": "voice-ai-tackles-interruptions-translation-delay-and-backgro",
+          "heading": "Voice AI tackles interruptions, translation delay, and background sound",
+          "paragraphs": [
+            "Alibaba Cloud’s Nov 23 [Qwen-Audio-3.1-Captioner and Qwen-Audio-3.1-Live updates](https://docs.bailian.console.aliyun.com/zh/model-studio/newly-released-models) distinguish two jobs often grouped under voice AI. Captioner describes what happened in a recording, including who spoke when and what music, effects, or background sounds were present. Live keeps a conversation going while another model or application works, then speaks the result when the task finishes.",
+            "Amazon Web Services focused on the instant before a voice agent replies. Its Nov 25 [Amazon Transcribe Turbo public preview](https://aws.amazon.com/cn/about-aws/whats-new/2026/11/transcribe-turbo-preview/) uses wording and tone, not just silence, to detect the end of an English speaker’s turn. It also accepts vocabulary hints for expected terms such as names and menu choices. A caller pausing halfway through an order illustrates the problem: the transcript may already contain useful words even though it is not yet time to answer.",
+            "The distinction matters because [streaming transcripts arrive in partial results](https://docs.aws.amazon.com/transcribe/latest/dg/streaming-partial-results.html). As the Amazon Transcribe documentation explains, the words in an unfinished segment can change as more speech arrives. Showing provisional words in a live caption and deciding when to interrupt a caller are therefore separate interface decisions. Turbo’s turn detection addresses the second one.",
+            "On Nov 26, DeepL introduced [Aure v2](https://www.deepl.com/en/press-release/aure-v2), which translates directly from speech to speech. DeepL measured a 50% reduction in median delay against the preceding Aure model in its own tests. That figure describes the middle observation in the company’s comparison, not a guaranteed wait for each utterance, and it measures delay rather than translation accuracy.",
+            "Sber released [GigaAM Multilingual-v2 and GigaAM-v4](https://giga.chat/blog/posts/giga-am-v4) on Nov 27 for teams that need written transcripts rather than spoken translations. Multilingual-v2 streams recognition in 21 languages and can detect the language automatically. GigaAM-v4 targets Russian and English, with a choice between raw text and output with punctuation and formatted numbers. A live caption display and a downstream text processor may want different versions of the same speech."
+          ]
+        },
+        {
+          "id": "workplace-and-shopping-agents-gain-access-with-explicit-appr",
+          "heading": "Workplace and shopping agents gain access with explicit approvals",
+          "paragraphs": [
+            "Meta brought [Muse to the UK](https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/) on Nov 23 with connections to British retailers and airlines and a prompt before a purchase. On Nov 29, Amazon Web Services added [shopping checkout to Bedrock AgentCore](https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/). Muse is a personal agent; AgentCore supplies checkout to developers building their own shopping agents. In the latter case, the buyer must approve the exact items and total before each charge.",
+            "At work, the equivalent issue is often a file crossing from one application into another. Anthropic’s Nov 24 [connected-app file transfer beta](https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them) lets Claude send a file to a connected app or save a file the app offers. The gradual rollout covers Pro, Max, and Ultra; on Team and Enterprise plans, an owner must turn it on.",
+            "Anthropic also put [Skills over MCP](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more) into public beta on Nov 24. A Model Context Protocol server can supply workflow instructions alongside its tools, so an application can describe how to do a job as well as which actions are available. The same announcement made background Tasks and interactive Elicitation generally available. Teams do not have to treat all three features as experimental just because they appeared in one release.",
+            "For security teams, Anthropic’s Nov 23 [Enterprise Frontier Safeguards public beta](https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards) addresses how to monitor misuse across requests while keeping customer data in customer-controlled storage under zero data retention. For website publishers, Cloudflare’s Nov 25 [Search for Agents beta](https://developers.cloudflare.com/ai-search/how-to/search-for-agents/) addresses what agents can retrieve: a site owner can advertise a search endpoint that returns matching passages in Markdown. The result is source text from the site, not a generated answer presented on its behalf.",
+            "Not every announcement meant access during the week. Amazon Web Services announced [Quick Docs](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/) on Nov 29 as a shared editor where teammates can draft together and request a specialist agent’s review. Accepted applicants were due to receive preview access starting in December. That distinguishes a product teams could apply to try from AgentCore checkout, which was available on the announcement date."
+          ]
+        },
+        {
+          "id": "all-nine-ranking-leaders-hold-their-positions",
+          "heading": "All nine ranking leaders hold their positions",
+          "paragraphs": [
+            "The [weekly change log](/changes) recorded no ranking changes from Nov 23 through Nov 29. Anthropic’s Claude Fable 5.2 led [coding](/coding) at 1,822, [writing](/writing) at 1,525, and [reasoning, math, and science](/reasoning) at 74.3. Those scores belong to different tests: preferences between web apps, preferences between writing samples, and performance on Humanity’s Last Exam. Comparing the raw numbers across categories would say nothing about the relative difficulty of the jobs.",
+            "For [legal work and long documents](/legal), Claude Fable 5.1 retained the lead with 88.5 on Vals LegalBench, against 88.3 for Google’s Gemini 4 Argon. The writing comparison was also close: Gemini 4 Argon scored 1,521 against Fable 5.2’s 1,525. For a team choosing between the two for a specific house style or document type, those margins give a good reason to compare outputs on actual work.",
+            "Google held three other leads: Gemini 4 Carbon scored 1,527 in [everyday chat](/general), Gemini 3.5 Flash-Lite posted 412 on the [output-speed measure](/speed), and Gemini Omni 1.2 Flash scored 1,540 in [video](/video). These are three different models. A preference for Carbon’s answers in blind chat comparisons does not make Carbon the model behind the speed result.",
+            "OpenAI’s GPT-Image-2.5 Sunburst remained first in [images](/images) at 1,430. Qwen3.8-Max held [research and web search](/research) at 1,261, ahead of GPT-5.6 Sol (xHigh) at 1,256. The standings and this week’s releases are useful together: the video ranking measures viewer preference, for example, while a production brief may turn on something more specific, such as MAGI-2’s ability to place a cut at a chosen moment."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Which ChatGPT plans received GPT-6.2 during the week of Nov 23, 2026?",
+          "answer": "OpenAI began a global rollout to Plus, Pro, Business, and Enterprise on Nov 23. The Chat tab received a version of GPT-6.2 Sol tuned for everyday conversation; the announcement did not include the free tier."
+        },
+        {
+          "question": "Can Claude Ship approve code changes without a human reviewer?",
+          "answer": "In the beta announced Nov 23, Claude Ship can approve a pull request when the team’s policy allows it. It can also review proposed changes and fix failing checks, which are separate actions from granting approval."
+        },
+        {
+          "question": "Which new AI document parser runs locally on a CPU?",
+          "answer": "LlamaIndex released OCRia-nano-1 on Nov 23 for local CPU parsing. The separate OCRia-1 release on Nov 24 is the one that explicitly converts page images to Markdown and chart values to HTML tables."
+        },
+        {
+          "question": "Which new voice AI tools handle live conversations and translation?",
+          "answer": "Qwen-Audio-3.1-Live can keep talking while a background task runs, while the Amazon Transcribe Turbo preview detects when an English-speaking caller has finished a turn. DeepL’s Aure v2 handles a different job: translating speech directly into speech, with half the median delay of its predecessor in DeepL’s tests."
+        },
+        {
+          "question": "Did any AI rankings change between Nov 23 and Nov 29, 2026?",
+          "answer": "No. WhichAI.today tracked 46 releases but recorded no ranking changes across its nine categories. Claude Fable 5.2 remained first for coding, writing, and reasoning, while Gemini 4 Carbon retained the everyday chat lead."
+        }
+      ],
+      "companies": [
+        {
+          "name": "Alibaba Cloud",
+          "url": "https://www.alibabacloud.com"
+        },
+        {
+          "name": "Amazon Web Services",
+          "url": "https://aws.amazon.com"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com"
+        },
+        {
+          "name": "Baidu",
+          "url": "https://www.baidu.com"
+        },
+        {
+          "name": "Cloudflare",
+          "url": "https://www.cloudflare.com"
+        },
+        {
+          "name": "Cognition",
+          "url": "https://cognition.com"
+        },
+        {
+          "name": "DeepL",
+          "url": "https://www.deepl.com"
+        },
+        {
+          "name": "Google",
+          "url": "https://www.google.com"
+        },
+        {
+          "name": "inclusionAI",
+          "url": "https://huggingface.co/inclusionAI"
+        },
+        {
+          "name": "JetBrains",
+          "url": "https://www.jetbrains.com"
+        },
+        {
+          "name": "Kandinsky Lab",
+          "url": "https://huggingface.co/kandinskylab"
+        },
+        {
+          "name": "LlamaIndex",
+          "url": "https://www.llamaindex.ai"
+        },
+        {
+          "name": "MemTensor",
+          "url": "https://huggingface.co/MemTensor"
+        },
+        {
+          "name": "Meta",
+          "url": "https://www.meta.com"
+        },
+        {
+          "name": "Midjourney",
+          "url": "https://www.midjourney.com"
+        },
+        {
+          "name": "NVIDIA",
+          "url": "https://www.nvidia.com"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com"
+        },
+        {
+          "name": "Perplexity",
+          "url": "https://www.perplexity.ai"
+        },
+        {
+          "name": "PrismML",
+          "url": "https://huggingface.co/prism-ml"
+        },
+        {
+          "name": "Sand.ai",
+          "url": "https://sand.ai"
+        },
+        {
+          "name": "Sber",
+          "url": "https://www.sberbank.com"
+        },
+        {
+          "name": "Spellbrush",
+          "url": "https://spellbrush.com"
+        },
+        {
+          "name": "Z.ai",
+          "url": "https://z.ai"
+        }
+      ],
+      "sources": [
+        {
+          "name": "ChatGPT Release Notes",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        },
+        {
+          "name": "Introducing Claude Ship",
+          "url": "https://claude.com/resources/articles/introducing-claude-ship"
+        },
+        {
+          "name": "OCRia-1 model card",
+          "url": "https://huggingface.co/llamaindex/OCRia-1"
+        },
+        {
+          "name": "MAGI-2",
+          "url": "https://sand.ai/blog/magi-2"
+        },
+        {
+          "name": "Aure v2",
+          "url": "https://www.deepl.com/en/press-release/aure-v2"
+        },
+        {
+          "name": "Amazon Bedrock AgentCore payments for agentic e-commerce",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/"
+        },
+        {
+          "name": "OpenAI API changelog",
+          "url": "https://developers.openai.com/api/docs/changelog"
+        },
+        {
+          "name": "GLM-5.4",
+          "url": "https://z.ai/blog/glm-5.4"
+        },
+        {
+          "name": "SWE-2.1",
+          "url": "https://cognition.com/blog/swe-2-1"
+        },
+        {
+          "name": "Ternary Bonsai 2.5 27B GGUF model card",
+          "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+        },
+        {
+          "name": "Mellum2.1 Instruct Is Out: Bringing Faster Answers for Coding Agents",
+          "url": "https://blog.jetbrains.com/ai/2026/11/mellum2-1-instruct-is-out-bringing-faster-answers-for-coding-agents/"
+        },
+        {
+          "name": "GigaChat 4 announcement",
+          "url": "https://www.sberbank.com/ru/news-and-media/press-releases/article?blockID=7&lang=ru&newsID=64476fc5-50de-4287-b772-bc5e9276a1b5&regionID=77&type=NEWS"
+        },
+        {
+          "name": "Introducing OCRia-nano-1",
+          "url": "https://www.llamaindex.ai/blog/introducing-ocria-nano-1"
+        },
+        {
+          "name": "ERNIE 5.5 Flash Preview model card",
+          "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+        },
+        {
+          "name": "LingSante-3.1-flash model card",
+          "url": "https://huggingface.co/inclusionAI/LingSante-3.1-flash"
+        },
+        {
+          "name": "MemT-1.0-Pro model card",
+          "url": "https://huggingface.co/MemTensor/MemT-1.0-Pro"
+        },
+        {
+          "name": "Freeze the Web with Perplexity Time Machine",
+          "url": "https://www.perplexity.ai/en-GB/hub/blog/freeze-the-web-with-perplexity-time-machine"
+        },
+        {
+          "name": "Kandinsky 6.5 Image and Video announcement",
+          "url": "https://www.sberbank.com/ru/news-and-media/press-releases/article?blockID=7&lang=ru&newsID=04e81e59-e42a-4bce-b4bd-7400fc372b26&regionID=77&type=NEWS"
+        },
+        {
+          "name": "Niji 8",
+          "url": "https://nijijourney.com/blog/niji-8"
+        },
+        {
+          "name": "Ming-Image-0.2-Design model card",
+          "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
+        },
+        {
+          "name": "Kandinsky ImageSR 2.0 model card",
+          "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
+        },
+        {
+          "name": "Kandinsky Video Super Resolution",
+          "url": "https://github.com/kandinskylab/kandinsky-video-sr"
+        },
+        {
+          "name": "Nemotron-Labs-Image-30B-A3B model card",
+          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
+        },
+        {
+          "name": "Alibaba Cloud Model Studio: newly released models",
+          "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/newly-released-models"
+        },
+        {
+          "name": "Amazon Transcribe Turbo preview",
+          "url": "https://aws.amazon.com/cn/about-aws/whats-new/2026/11/transcribe-turbo-preview/"
+        },
+        {
+          "name": "Streaming and partial results — Amazon Transcribe",
+          "url": "https://docs.aws.amazon.com/transcribe/latest/dg/streaming-partial-results.html"
+        },
+        {
+          "name": "GigaAM-v4 and GigaAM Multilingual-v2",
+          "url": "https://giga.chat/blog/posts/giga-am-v4"
+        },
+        {
+          "name": "Introducing Muse in the UK: A Personal AI Agent You Control",
+          "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/"
+        },
+        {
+          "name": "Send files to connected apps and save files from them",
+          "url": "https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them"
+        },
+        {
+          "name": "Skills over MCP, Tasks, and more",
+          "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
+        },
+        {
+          "name": "Zero data retention with Enterprise Frontier Safeguards",
+          "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"
+        },
+        {
+          "name": "Search for Agents",
+          "url": "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+        },
+        {
+          "name": "AWS Quick Docs preview",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-docs-preview/"
+        }
+      ],
+      "writer": "openai:gpt-6.2-astra"
+    },
+    {
       "week": "2026-W47",
       "slug": "ai-news-week-47-2026",
       "start": "2026-11-16",
