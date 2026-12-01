@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import { SuggestForm } from "@/components/SuggestForm";
+import { NOT_INDEXED } from "@/lib/indexing";
 
 export const metadata: Metadata = {
   title: "Suggest a correction",
   description: "Suggest a model, an app, or a correction. Suggestions never change a ranking on their own.",
   alternates: { canonical: "/suggest" },
+  robots: NOT_INDEXED,
   openGraph: {
     title: "Suggest a correction",
     description: "Suggest a model, an app, or a correction.",
