@@ -61,15 +61,21 @@ jobs:
         if: steps.kill.outputs.publish == 'true'
         run: node scripts/fact-check.mjs --scope releases
 
-      - name: Publish if a release was added
+      # A check that finds nothing new is still published once a day, so the site's "Updated" date (the newest of
+      # last_checked and the rankings date) shows that it checked today instead of the day of the last release.
+      - name: Publish new releases, or the first check of the day
         if: steps.kill.outputs.publish == 'true'
         run: |
-          before=$(git show HEAD:lib/releases.json | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.parse(s).entries.map(e=>e.id).join(",")))')
-          after=$(node -e 'console.log(require("./lib/releases.json").entries.map(e=>e.id).join(","))')
-          if [ "$before" = "$after" ]; then
-            echo "No new releases."
+          summary='let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const r=JSON.parse(s);console.log(r.entries.map(e=>e.id).join(","));console.log((r.last_checked??"").slice(0,10))})'
+          before=$(git show HEAD:lib/releases.json | node -e "$summary")
+          after=$(node -e "$summary" < lib/releases.json)
+          today=$(date -u +%Y-%m-%d)
+          if [ "$(echo "$before" | head -1)" != "$(echo "$after" | head -1)" ]; then
+            bash scripts/publish.sh "Add AI releases for $today." lib/releases.json lib/freshness.json
+          elif [ "$(echo "$before" | tail -1)" != "$(echo "$after" | tail -1)" ]; then
+            bash scripts/publish.sh "Check AI releases for $today: nothing new." lib/releases.json lib/freshness.json
           else
-            bash scripts/publish.sh "Add AI releases for $(date -u +%Y-%m-%d)." lib/releases.json lib/freshness.json
+            echo "No new releases, and today's check is already published."
           fi
 
       - name: Ping search engines
