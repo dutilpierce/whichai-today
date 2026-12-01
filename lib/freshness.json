@@ -1,16 +1,16 @@
 {
   "pages": {
     "/": {
-      "changed": "2026-11-30",
-      "hash": "548eac86e4163cf4"
+      "changed": "2026-12-01",
+      "hash": "8fc15477c016c667"
     },
     "/releases": {
-      "changed": "2026-11-30",
-      "hash": "dc9c9f081d87d719"
+      "changed": "2026-12-01",
+      "hash": "687d2a19e48074f1"
     },
     "/blog/ai-news-week-48-2026": {
       "changed": "2026-12-01",
-      "hash": "d659b3e8e025c6d1"
+      "hash": "c522dc4fe50a6e81"
     },
     "/blog/ai-news-week-47-2026": {
       "changed": "2026-11-27",
@@ -244,6 +244,38 @@
       "changed": "2026-11-30",
       "hash": "a3f5273eb41eda64"
     },
+    "/releases/2026-12-01-baidu-unlimited-svg": {
+      "changed": "2026-12-01",
+      "hash": "3356fa31ed5b94ca"
+    },
+    "/releases/2026-12-01-bytedance-doubao-seed-tts-3-0": {
+      "changed": "2026-12-01",
+      "hash": "caf1aece742adcda"
+    },
+    "/releases/2026-11-30-allen-institute-for-ai-olmicro": {
+      "changed": "2026-12-01",
+      "hash": "6d5b56c294e89cb2"
+    },
+    "/releases/2026-11-30-bytedance-seed-audio-1-5": {
+      "changed": "2026-12-01",
+      "hash": "349e325f241986f3"
+    },
+    "/releases/2026-11-30-ibm-granite-docling-v2": {
+      "changed": "2026-12-01",
+      "hash": "03856ab5dbb798d9"
+    },
+    "/releases/2026-11-30-ibm-granite-embedding-748m-vision-r2": {
+      "changed": "2026-12-01",
+      "hash": "0fc5eeb1955944dc"
+    },
+    "/releases/2026-11-30-ibm-granite-vision-5-0-4b": {
+      "changed": "2026-12-01",
+      "hash": "5769b9ba18f63d97"
+    },
+    "/releases/2026-11-30-tensorworld-tensororbit": {
+      "changed": "2026-12-01",
+      "hash": "9660ee6200489880"
+    },
     "/releases/2026-11-30-mistral-ai-mistral-multimodal-embed-clipstral": {
       "changed": "2026-11-30",
       "hash": "c010214162e995ca"
@@ -251,6 +283,10 @@
     "/releases/2026-11-30-stepfun-step-5": {
       "changed": "2026-11-30",
       "hash": "23099ce23b29af37"
+    },
+    "/releases/2026-11-29-alibaba-cloud-qwen-audio-jev": {
+      "changed": "2026-12-01",
+      "hash": "4ff11d08d39da6c6"
     },
     "/releases/2026-11-28-sber-kvae-3-0": {
       "changed": "2026-11-30",
@@ -272,6 +308,10 @@
       "changed": "2026-11-29",
       "hash": "f333050b5ca1e268"
     },
+    "/releases/2026-11-26-robbyant-lingbot-navi": {
+      "changed": "2026-12-01",
+      "hash": "d7f4ff57c5cb69cd"
+    },
     "/releases/2026-11-26-kandinsky-lab-kandinsky-6-0-vsr-2-0": {
       "changed": "2026-11-30",
       "hash": "87510dfcf1601e66"
@@ -291,6 +331,10 @@
     "/releases/2026-11-26-deepl-aure-v2": {
       "changed": "2026-11-29",
       "hash": "b317553de374fe06"
+    },
+    "/releases/2026-11-25-krafton-raon-1-mini": {
+      "changed": "2026-12-01",
+      "hash": "f2b006b6b3b4171a"
     },
     "/releases/2026-11-25-alibaba-cloud-decision-model": {
       "changed": "2026-11-29",
@@ -969,16 +1013,16 @@
       "hash": "a3e874ecdba05b3f"
     },
     "/suggest": {
-      "changed": "2026-11-27",
-      "hash": "bdff6f75ce638e1f"
+      "changed": "2026-12-01",
+      "hash": "4094c99d693f1c6b"
     },
     "/which-ai-should-i-use": {
       "changed": "2026-11-27",
       "hash": "6160d5e0eecce762"
     },
     "/pick": {
-      "changed": "2026-11-24",
-      "hash": "be5d73cab7f9c12d"
+      "changed": "2026-12-01",
+      "hash": "577768ca9f5f3009"
     },
     "/for/students": {
       "changed": "2026-11-11",

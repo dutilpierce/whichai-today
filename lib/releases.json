@@ -1,6 +1,142 @@
 {
-  "last_checked": "2026-11-30T23:26:51Z",
+  "last_checked": "2026-12-01T15:44:22Z",
   "entries": [
+    {
+      "id": "2026-12-01-baidu-unlimited-svg",
+      "date": "2026-12-01",
+      "added": "2026-12-01",
+      "name": "Unlimited-SVG",
+      "provider": "Baidu",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Unlimited-SVG converts images into editable vector graphics and can run locally.",
+      "features": [
+        "Image to SVG",
+        "Local inference",
+        "Open weights"
+      ],
+      "evidence": "Baidu’s December 1 model card describes editable SVG output, provides downloadable weights, and includes instructions for local inference.",
+      "source_url": "https://huggingface.co/baidu/Unlimited-SVG"
+    },
+    {
+      "id": "2026-12-01-bytedance-doubao-seed-tts-3-0",
+      "date": "2026-12-01",
+      "added": "2026-12-01",
+      "name": "Doubao Seed TTS 3.0",
+      "provider": "ByteDance",
+      "kind": "update",
+      "status": "available",
+      "summary": "Authors can add tags to a script to control emotion, delivery, laughter, and sighs during speech generation.",
+      "features": [
+        "Text to speech",
+        "Emotion controls",
+        "Multilingual"
+      ],
+      "evidence": "Volcano Engine documents multilingual speech synthesis and inline tags that change local emotion, speaking style, and nonverbal sounds such as laughter or sighs.",
+      "source_url": "https://docs.volcengine.com/docs/doubao-voice/product-overview-13?lang=zh"
+    },
+    {
+      "id": "2026-11-30-allen-institute-for-ai-olmicro",
+      "date": "2026-11-30",
+      "added": "2026-12-01",
+      "name": "Olmicro",
+      "provider": "Allen Institute for AI",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Ai2 released five base language models ranging from 275 million to 2.7 billion parameters for researchers working with limited computing resources.",
+      "features": [
+        "Language models",
+        "Open weights"
+      ],
+      "evidence": "Ai2 describes five fully open models, from 275 million through 2.7 billion parameters, designed for researchers to study and adapt with modest compute.",
+      "source_url": "https://allenai.org/blog/olmicro"
+    },
+    {
+      "id": "2026-11-30-bytedance-seed-audio-1-5",
+      "date": "2026-11-30",
+      "added": "2026-12-01",
+      "name": "Seed Audio 1.5",
+      "provider": "ByteDance",
+      "kind": "update",
+      "status": "announced",
+      "summary": "Creators can use a reference video to generate up to six minutes of audio, with separate tracks for dialogue, effects, and ambience.",
+      "features": [
+        "Video to audio",
+        "Separate audio tracks",
+        "Timing controls"
+      ],
+      "evidence": "ByteDance describes a six-minute generation limit, video conditioning, timestamp controls, and separate output tracks for voices, effects, and ambient sound.",
+      "source_url": "https://seed.bytedance.com/en/seedaudio1_5"
+    },
+    {
+      "id": "2026-11-30-ibm-granite-docling-v2",
+      "date": "2026-11-30",
+      "added": "2026-12-01",
+      "name": "Granite Docling V2",
+      "provider": "IBM",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Two downloadable models turn page images into structured documents while preserving layout, reading order, tables, and formulas.",
+      "features": [
+        "Document conversion",
+        "Layout preservation",
+        "Open weights"
+      ],
+      "evidence": "IBM released 500M and 2B variants that encode page elements, positions, and reading order in DocLang, including table structure and formulas.",
+      "source_url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work"
+    },
+    {
+      "id": "2026-11-30-ibm-granite-embedding-748m-vision-r2",
+      "date": "2026-11-30",
+      "added": "2026-12-01",
+      "name": "Granite Embedding 748M Vision R2",
+      "provider": "IBM",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "The model makes document pages searchable directly from their images, without first extracting text or splitting pages into chunks.",
+      "features": [
+        "Visual search",
+        "Embeddings",
+        "Open weights"
+      ],
+      "evidence": "IBM says the model encodes page images for search and reranking without OCR or chunking and is downloadable from Hugging Face.",
+      "source_url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work"
+    },
+    {
+      "id": "2026-11-30-ibm-granite-vision-5-0-4b",
+      "date": "2026-11-30",
+      "added": "2026-12-01",
+      "name": "Granite Vision 5.0 4B",
+      "provider": "IBM",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Granite Vision adds support for multi-panel charts and improves data extraction from charts and tables across languages.",
+      "features": [
+        "Chart extraction",
+        "Table extraction",
+        "Multilingual",
+        "Open weights"
+      ],
+      "evidence": "IBM reports new multi-panel chart support and improved multilingual chart and table extraction, with weights available on Hugging Face.",
+      "source_url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work"
+    },
+    {
+      "id": "2026-11-30-tensorworld-tensororbit",
+      "date": "2026-11-30",
+      "added": "2026-12-01",
+      "name": "TensorOrbit",
+      "provider": "TensorWorld",
+      "kind": "model",
+      "status": "preview",
+      "summary": "TensorOrbit turns a photo or short video into an interactive simulation where robots can practice tasks.",
+      "features": [
+        "World model",
+        "Robot simulation",
+        "Early access"
+      ],
+      "evidence": "TensorWorld describes building a training environment from a single image or short video and invites collaborators to request early access.",
+      "source_url": "https://www.tensorworld.com/blog/orbit/v1.0/"
+    },
     {
       "id": "2026-11-30-amazon-web-services-aws-quick-integration-with-kiro",
       "date": "2026-11-30",
@@ -103,6 +239,23 @@
       ],
       "evidence": "StepFun lists tool calling for Step 5 and describes a single 1M-token context for documents, images, and video.",
       "source_url": "https://platform.stepfun.ai/docs/en/guides/models/step-5"
+    },
+    {
+      "id": "2026-11-29-alibaba-cloud-qwen-audio-jev",
+      "date": "2026-11-29",
+      "added": "2026-12-01",
+      "name": "Qwen-Audio-Jev",
+      "provider": "Alibaba Cloud",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "The Base and Tiny models answer questions about audio with probabilities or ratings instead of generating text.",
+      "features": [
+        "Audio understanding",
+        "Structured output",
+        "Open weights"
+      ],
+      "evidence": "The QwenAudio repository links downloadable checkpoints for both variants and explains that a decision head returns probabilities or a rating directly.",
+      "source_url": "https://github.com/QwenAudio/Qwen-Audio-Jev"
     },
     {
       "id": "2026-11-29-amazon-web-services-amazon-bedrock-agentcore-shopping-checkout",
@@ -226,6 +379,23 @@
       "source_url": "https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B"
     },
     {
+      "id": "2026-11-26-robbyant-lingbot-navi",
+      "date": "2026-11-26",
+      "added": "2026-12-01",
+      "name": "LingBot-Navi",
+      "provider": "Robbyant",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "LingBot-Navi helps robots find objects and plan routes beyond their current view by remembering places they have already seen.",
+      "features": [
+        "Spatial memory",
+        "Visual navigation",
+        "Open weights"
+      ],
+      "evidence": "Robbyant dates the first public release of weights and inference code to November 26 and describes using past observations to navigate beyond the current view.",
+      "source_url": "https://github.com/Robbyant/lingbot-navi"
+    },
+    {
       "id": "2026-11-26-kandinsky-lab-kandinsky-6-0-vsr-2-0",
       "date": "2026-11-26",
       "added": "2026-11-30",
@@ -310,6 +480,24 @@
       ],
       "evidence": "DeepL says its new end-to-end model translates speech directly and measured a 50% lower median translation delay than Aure in internal tests.",
       "source_url": "https://www.deepl.com/en/press-release/aure-v2"
+    },
+    {
+      "id": "2026-11-25-krafton-raon-1-mini",
+      "date": "2026-11-25",
+      "added": "2026-12-01",
+      "name": "Raon-1 mini",
+      "provider": "KRAFTON",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "The full release lets users choose among six reasoning levels for tasks including Korean conversation and tool use.",
+      "features": [
+        "Adjustable reasoning",
+        "Korean",
+        "Tool calling",
+        "Open weights"
+      ],
+      "evidence": "KRAFTON’s model card lists six reasoning settings from none to max, Korean conversation, tool calling, and downloadable Apache-licensed weights.",
+      "source_url": "https://huggingface.co/KRAFTON/Raon-1-mini"
     },
     {
       "id": "2026-11-25-alibaba-cloud-decision-model",
