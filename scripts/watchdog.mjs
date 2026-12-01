@@ -18,7 +18,7 @@ export const MAX_FAILURES = 3;
 // okHours: overdue after this long without a success. cooldownHours: minimum gap between
 // attempts. alertHours: tell the owner.
 export const JOBS = [
-  { file: "refresh-releases.yml", okHours: 18, cooldownHours: 6, alertHours: 48 },
+  { file: "refresh-releases.yml", okHours: 14, cooldownHours: 6, alertHours: 48 },
   { file: "refresh-rankings.yml", okHours: 8 * 24, cooldownHours: 12, alertHours: 10 * 24 },
   { file: "weekly-blog.yml", okHours: 8 * 24, cooldownHours: 12, alertHours: 10 * 24 },
   { file: "weekly-audit.yml", okHours: 8 * 24, cooldownHours: 12, alertHours: 10 * 24 },
