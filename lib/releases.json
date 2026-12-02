@@ -1,6 +1,208 @@
 {
-  "last_checked": "2026-12-01T15:44:22Z",
+  "last_checked": "2026-12-02T08:02:37Z",
   "entries": [
+    {
+      "id": "2026-12-01-allen-institute-for-ai-dr-tulu2-4b",
+      "date": "2026-12-01",
+      "added": "2026-12-02",
+      "name": "DR-Tulu2-4B",
+      "provider": "Allen Institute for AI",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Ai2 released a 4B-parameter research agent trained to search for answers across the web, science, and finance.",
+      "features": [
+        "Deep research",
+        "Web search",
+        "Open weights"
+      ],
+      "evidence": "Ai2 released its open deep-research agent and trained the 4B model in simulated web, science, and finance search environments.",
+      "source_url": "https://huggingface.co/blog/allenai/dr-tulu2"
+    },
+    {
+      "id": "2026-12-01-amazon-web-services-amazon-bedrock-agentcore-cost-visibility",
+      "date": "2026-12-01",
+      "added": "2026-12-02",
+      "name": "Amazon Bedrock AgentCore cost visibility",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "preview",
+      "summary": "Teams can track estimated agent costs across AWS accounts and inspect which models, tools, and resources contributed to a session’s bill.",
+      "features": [
+        "Agent costs",
+        "Session breakdowns",
+        "Fleet monitoring"
+      ],
+      "evidence": "Agent Registry previews cross-account cost reporting, while AgentCore Observability breaks session costs down by inference, compute, memory, gateway, and tools.",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/"
+    },
+    {
+      "id": "2026-12-01-amazon-web-services-amazon-bedrock-gateway-and-smart-routing",
+      "date": "2026-12-01",
+      "added": "2026-12-02",
+      "name": "Amazon Bedrock Gateway and smart routing",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "preview",
+      "summary": "Teams can control model access, cap spending, and route simpler requests to cheaper models without writing routing rules.",
+      "features": [
+        "Model routing",
+        "Spend limits",
+        "Access control"
+      ],
+      "evidence": "The gated preview adds per-user model access and spending limits; smart routing sends simpler tasks to lower-cost models.",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/"
+    },
+    {
+      "id": "2026-12-01-amazon-web-services-amazon-ergo-1-0",
+      "date": "2026-12-01",
+      "added": "2026-12-02",
+      "name": "Amazon Ergo-1.0",
+      "provider": "Amazon Web Services",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Amazon released Ergo on Bedrock and made its weights downloadable for self-hosting, with a one-million-token context window.",
+      "features": [
+        "1M context",
+        "Open weights",
+        "Self-hosting"
+      ],
+      "evidence": "The Bedrock model card lists a 1M-token context window and says the weights are available on Hugging Face for self-hosting.",
+      "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html"
+    },
+    {
+      "id": "2026-12-01-amazon-web-services-aws-context-integration-for-aws-quick",
+      "date": "2026-12-01",
+      "added": "2026-12-02",
+      "name": "AWS Context integration for AWS Quick",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Quick agents can use company-specific terms, acronyms, and other internal knowledge from AWS Context when responding to employees.",
+      "features": [
+        "Enterprise knowledge",
+        "Agent context"
+      ],
+      "evidence": "Quick administrators can connect AWS Context so agents use governed enterprise knowledge in their interactions; individual users can opt out.",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-in-aws-quick/"
+    },
+    {
+      "id": "2026-12-01-amazon-web-services-aws-continuum-for-agents",
+      "date": "2026-12-01",
+      "added": "2026-12-02",
+      "name": "AWS Continuum for agents",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "preview",
+      "summary": "Continuum finds unregistered AI agents across AWS, Azure, and Google Cloud and flags permissions that exceed an agent’s intended job.",
+      "features": [
+        "Agent discovery",
+        "Multicloud",
+        "Access review"
+      ],
+      "evidence": "The gated preview discovers agents across the three clouds, including unregistered agents, and identifies access beyond their intended roles.",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/"
+    },
+    {
+      "id": "2026-12-01-amazon-web-services-aws-greenlight",
+      "date": "2026-12-01",
+      "added": "2026-12-02",
+      "name": "AWS Greenlight",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "preview",
+      "summary": "Greenlight drafts rules for AI agents, flags conflicting permissions, and checks each proposed action against approved rules before it runs.",
+      "features": [
+        "Agent permissions",
+        "Policy checks"
+      ],
+      "evidence": "Greenlight drafts policies for review, detects gaps and conflicts, and enforces approved rules outside the agent before each action.",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/"
+    },
+    {
+      "id": "2026-12-01-google-deepmind-cellgemma",
+      "date": "2026-12-01",
+      "added": "2026-12-02",
+      "name": "CellGemma",
+      "provider": "Google DeepMind",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Google DeepMind released a model that predicts how human cells respond to candidate treatments, helping researchers prioritize experiments.",
+      "features": [
+        "Cell response",
+        "Cancer research",
+        "Open weights"
+      ],
+      "evidence": "Google describes CellGemma as a model for predicting treatment responses in human cells and provides downloadable weights.",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    },
+    {
+      "id": "2026-12-01-google-gemini-hands-free-hearing-aid-controls",
+      "date": "2026-12-01",
+      "added": "2026-12-02",
+      "name": "Gemini hands-free hearing aid controls",
+      "provider": "Google",
+      "kind": "feature",
+      "status": "available",
+      "summary": "People using supported Android devices can now control their hearing aids hands-free with Gemini.",
+      "features": [
+        "Accessibility",
+        "Voice control",
+        "Android"
+      ],
+      "evidence": "Google says the Android update adds hands-free hearing aid control through Gemini and began rolling out to supported devices that day.",
+      "source_url": "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/"
+    },
+    {
+      "id": "2026-12-01-inclusionai-qwen3-8-27b-ubtree-b16",
+      "date": "2026-12-01",
+      "added": "2026-12-02",
+      "name": "Qwen3.8-27B-UBTree-B16",
+      "provider": "inclusionAI",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "A downloadable companion model speeds up Qwen text generation by proposing several continuations for the main model to check together.",
+      "features": [
+        "Speculative decoding",
+        "Text generation",
+        "Open weights"
+      ],
+      "evidence": "The draft network proposes candidate tokens in parallel, builds a tree of possible continuations, and relies on the target model to verify them.",
+      "source_url": "https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree"
+    },
+    {
+      "id": "2026-12-01-inclusionai-sing-vl-s1-27b",
+      "date": "2026-12-01",
+      "added": "2026-12-02",
+      "name": "Sing VL S1 27B",
+      "provider": "inclusionAI",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "This model scores possible answers to questions about text, structured data, or up to four images.",
+      "features": [
+        "Vision",
+        "Decision scoring",
+        "Open weights"
+      ],
+      "evidence": "The downloadable model accepts text or JSON and up to four images, returning probabilities for choices, yes-or-no questions, or rating levels.",
+      "source_url": "https://huggingface.co/inclusionAI/SingVL_S1_27B"
+    },
+    {
+      "id": "2026-12-01-t-tech-t-decision-1",
+      "date": "2026-12-01",
+      "added": "2026-12-02",
+      "name": "T-Decision-1",
+      "provider": "T-Tech",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "T-Tech released five Russian-English decision models that choose among predefined answers and report a probability for each choice.",
+      "features": [
+        "Classification",
+        "Russian and English",
+        "Open weights"
+      ],
+      "evidence": "T-Tech lists five downloadable checkpoints, from 0.8B to 27B, for scoring predefined answers on Russian and English tasks.",
+      "source_url": "https://huggingface.co/blog/t-tech/t-decision-1"
+    },
     {
       "id": "2026-12-01-baidu-unlimited-svg",
       "date": "2026-12-01",
@@ -34,6 +236,73 @@
       ],
       "evidence": "Volcano Engine documents multilingual speech synthesis and inline tags that change local emotion, speaking style, and nonverbal sounds such as laughter or sighs.",
       "source_url": "https://docs.volcengine.com/docs/doubao-voice/product-overview-13?lang=zh"
+    },
+    {
+      "id": "2026-11-30-amazon-web-services-kiro-cross-device-memory",
+      "date": "2026-11-30",
+      "added": "2026-12-02",
+      "name": "Kiro cross-device memory",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Kiro now remembers preferences and project conventions across the IDE, terminal, web, and mobile apps, and Kiro Crew can use them too.",
+      "features": [
+        "Memory",
+        "Cross-device sync",
+        "Kiro Crew"
+      ],
+      "evidence": "Memories sync through the user’s Kiro account across desktop, web, and mobile clients and are accessible to Kiro Crew.",
+      "source_url": "https://kiro.dev/blog/memory/"
+    },
+    {
+      "id": "2026-11-30-amazon-web-services-kiro-enterprise-governance",
+      "date": "2026-11-30",
+      "added": "2026-12-02",
+      "name": "Kiro enterprise governance",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Administrators can write rules for Kiro agents as code, limit model and tool access, and monitor usage and costs through OpenTelemetry.",
+      "features": [
+        "Policy as code",
+        "Access control",
+        "OpenTelemetry"
+      ],
+      "evidence": "Kiro made its governance language, granular model and tool policies, and OpenTelemetry usage and cost reporting generally available.",
+      "source_url": "https://kiro.dev/blog/enterprise-management/"
+    },
+    {
+      "id": "2026-11-30-amazon-web-services-shared-kiro-crew",
+      "date": "2026-11-30",
+      "added": "2026-12-02",
+      "name": "Shared Kiro Crew",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Teammates can now share a Kiro agent workspace so a skill or correction learned in one session carries over to everyone.",
+      "features": [
+        "Team workspace",
+        "Shared memory",
+        "Shared skills"
+      ],
+      "evidence": "Members of a shared crew use the same memory, skills, schedules, and sessions, so the crew can reuse a teammate’s correction.",
+      "source_url": "https://kiro.dev/blog/crew-for-teams/"
+    },
+    {
+      "id": "2026-11-30-inclusionai-zwz2-27b-qwen3-8",
+      "date": "2026-11-30",
+      "added": "2026-12-02",
+      "name": "ZwZ2-27B-Qwen3.8",
+      "provider": "inclusionAI",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "The new ZwZ2 model uses a newer Qwen base to compare details across an entire image without calling a zoom tool.",
+      "features": [
+        "Visual reasoning",
+        "Open weights"
+      ],
+      "evidence": "This checkpoint switches the base from Qwen3.6-27B to Qwen3.8-27B and connects evidence across image regions without external zoom tools.",
+      "source_url": "https://huggingface.co/inclusionAI/ZwZ2-27B-Qwen3.8"
     },
     {
       "id": "2026-11-30-allen-institute-for-ai-olmicro",
@@ -241,6 +510,58 @@
       "source_url": "https://platform.stepfun.ai/docs/en/guides/models/step-5"
     },
     {
+      "id": "2026-11-29-amazon-web-services-amazon-sagemaker-ai-optimizer",
+      "date": "2026-11-29",
+      "added": "2026-12-02",
+      "name": "Amazon SageMaker AI optimizer",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "available",
+      "summary": "A SageMaker agent turns a use case into evaluation criteria, tests candidate models, and helps tune, deploy, and monitor the chosen model.",
+      "features": [
+        "Model evaluation",
+        "Fine-tuning",
+        "Monitoring"
+      ],
+      "evidence": "The optimizer connects evaluation, model customization, deployment, and monitoring, and can run selected improvements until a model meets the user’s criteria.",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-optimizer-agent-guided/"
+    },
+    {
+      "id": "2026-11-29-amazon-web-services-aws-quick-industry-plugins",
+      "date": "2026-11-29",
+      "added": "2026-12-02",
+      "name": "AWS Quick industry plugins",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "preview",
+      "summary": "Quick added industry-specific plugins that bring specialized agents, skills, and data connectors into its AI workspace.",
+      "features": [
+        "Industry plugins",
+        "Specialist agents",
+        "Data connectors"
+      ],
+      "evidence": "AWS announced a preview of specialized plugins, agents, skills, and connectors for industry use cases in Quick.",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-for-industry-verticals-preview/"
+    },
+    {
+      "id": "2026-11-29-moeru-ai-verre-26b-a3b-preview-1129",
+      "date": "2026-11-29",
+      "added": "2026-12-02",
+      "name": "Verre-26B-A3B-Preview-1129",
+      "provider": "Moeru AI",
+      "kind": "open_weights",
+      "status": "preview",
+      "summary": "Moeru AI released the first Verre model for local use, with examples covering everyday conversation, roleplay, and creative writing.",
+      "features": [
+        "Chat",
+        "Creative writing",
+        "Roleplay",
+        "Open weights"
+      ],
+      "evidence": "Moeru introduces Verre as an open-weight family, demonstrates chat, roleplay, and writing, and provides instructions for running the preview locally.",
+      "source_url": "https://blog.moeru.ai/introducing-verre/"
+    },
+    {
       "id": "2026-11-29-alibaba-cloud-qwen-audio-jev",
       "date": "2026-11-29",
       "added": "2026-12-01",
@@ -310,6 +631,23 @@
       "source_url": "https://www.sberbank.com/ru/news-and-media/press-releases/article?blockID=7&lang=ru&newsID=c0ba97e4-4e9c-49ca-a3f7-d3fe189b1559&regionID=77&type=NEWS"
     },
     {
+      "id": "2026-11-27-sber-gigaedge-llm",
+      "date": "2026-11-27",
+      "added": "2026-12-02",
+      "name": "GigaEdge LLM",
+      "provider": "Sber",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Sber released a 129-million-parameter model that handles smart-home commands on a device’s CPU without an internet connection.",
+      "features": [
+        "On-device AI",
+        "Offline control",
+        "Open weights"
+      ],
+      "evidence": "Sber says the 129M-parameter model controls smart-home devices locally without cloud servers and that its weights are on Hugging Face.",
+      "source_url": "https://giga.chat/blog/en/posts/giga-edge-llm"
+    },
+    {
       "id": "2026-11-27-hindsight-ai-hs-decide-1-flash-1127",
       "date": "2026-11-27",
       "added": "2026-11-30",
@@ -377,6 +715,23 @@
       ],
       "evidence": "The model card describes text responses to mixed media, including video with sound, and provides a downloadable FP8 checkpoint.",
       "source_url": "https://huggingface.co/ai-sage/GigaChat3.5-Omni-432B-A28B"
+    },
+    {
+      "id": "2026-11-26-inclusionai-ming-image-0-2-design-layer",
+      "date": "2026-11-26",
+      "added": "2026-12-02",
+      "name": "Ming-Image-0.2-Design-Layer",
+      "provider": "inclusionAI",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "The new layer model splits illustrated characters into editable parts for animation and extracts foreground objects selected with bounding boxes.",
+      "features": [
+        "Editable layers",
+        "Character rigging",
+        "Open weights"
+      ],
+      "evidence": "The model card links the weights and describes two additions to layer decomposition: separating body and clothing parts, and extracting boxed foreground elements.",
+      "source_url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer"
     },
     {
       "id": "2026-11-26-robbyant-lingbot-navi",
