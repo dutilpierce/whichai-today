@@ -8,62 +8,56 @@
       "models": [
         {
           "name": "GPT-6 Astra",
+          "plan": "Plus"
+        },
+        {
+          "name": "GPT-5.6 Sol (xHigh)",
           "plan": "Pro"
-        },
-        {
-          "name": "GPT-6.1 Sol",
-          "plan": "Plus"
-        },
-        {
-          "name": "GPT-Image-2.5 Sunburst",
-          "plan": "Plus"
-        },
-        {
-          "name": "GPT-5.6 Sol",
-          "plan": "Plus"
-        },
-        {
-          "name": "GPT-6.2 Sol",
-          "plan": "Plus"
         }
       ],
       "plans": [
         {
           "name": "Free",
           "price_usd_month": 0,
-          "free_tier": "Access to standard reasoning models, web search, data analysis, file uploads, and limited image generation.",
-          "source_url": "https://openai.com/chatgpt/pricing"
+          "free_tier": "Unlimited text chats with GPT-6 (subject to abuse guardrails), with limited file uploads, image creation, voice, deep research, and Codex access",
+          "source_url": "https://chatgpt.com/pricing"
+        },
+        {
+          "name": "Go",
+          "price_usd_month": 8,
+          "free_tier": "none",
+          "source_url": "https://chatgpt.com/pricing"
         },
         {
           "name": "Plus",
           "price_usd_month": 20,
           "free_tier": "none",
-          "source_url": "https://openai.com/chatgpt/pricing"
+          "source_url": "https://chatgpt.com/pricing"
         },
         {
           "name": "Pro",
           "price_usd_month": 100,
           "free_tier": "none",
-          "source_url": "https://openai.com/chatgpt/pricing"
+          "source_url": "https://chatgpt.com/pricing"
         }
       ],
       "skill": "Beginner",
       "privacy": {
-        "trains_by_default": "When you use our services for individuals (Free, Plus, Pro), we may use your content to train our models.",
+        "trains_by_default": "On personal workspaces with ChatGPT Free, Plus, or Pro, data sharing is enabled by default.",
         "opt_out": "Settings > Data controls > Improve the model for everyone",
-        "source_url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance"
+        "source_url": "https://help.openai.com/en/articles/7730892-data-controls-faq"
       },
       "capabilities": {
         "web_search": true,
         "file_upload": true,
         "image_generation": true,
         "video_generation": false,
-        "presentations": false,
+        "presentations": true,
         "code_editing": true,
         "voice": true,
         "team_plan": true
       },
-      "checked": "2026-10-27"
+      "checked": "2026-12-02"
     },
     {
       "slug": "claude",
@@ -76,59 +70,45 @@
           "plan": "Free"
         },
         {
-          "name": "Claude Opus 5.5",
-          "plan": "Pro"
-        },
-        {
           "name": "Claude Fable 5.1",
-          "plan": "Pro"
-        },
-        {
-          "name": "Claude Opus 4.6",
-          "plan": "Pro"
+          "plan": "Max"
         },
         {
           "name": "Claude Fable 5.2",
-          "plan": "Pro"
+          "plan": "Max"
         }
       ],
       "plans": [
         {
           "name": "Free",
           "price_usd_month": 0,
-          "free_tier": "Everyday chat, Projects, Artifacts, Slides, and web search, subject to rolling 5-hour session and daily usage caps",
-          "source_url": "https://claude.ai/pricing"
+          "free_tier": "Chat on web, desktop, and mobile, web search, file creation, code execution, Artifacts, and projects, with limited usage every 5 hours and every week",
+          "source_url": "https://claude.com/pricing"
         },
         {
           "name": "Pro",
           "price_usd_month": 20,
           "free_tier": "none",
-          "source_url": "https://claude.ai/pricing"
+          "source_url": "https://claude.com/pricing"
         },
         {
           "name": "Max",
           "price_usd_month": 100,
           "free_tier": "none",
-          "source_url": "https://claude.ai/pricing"
+          "source_url": "https://claude.com/pricing"
         },
         {
           "name": "Ultra",
           "price_usd_month": 200,
           "free_tier": "none",
-          "source_url": "https://claude.ai/pricing"
-        },
-        {
-          "name": "Team",
-          "price_usd_month": 25,
-          "free_tier": "none",
-          "source_url": "https://claude.ai/pricing"
+          "source_url": "https://claude.com/pricing"
         }
       ],
       "skill": "Beginner",
       "privacy": {
-        "trains_by_default": "We will train new models using data from Free, Pro, Max, and Ultra accounts when this setting is on (including when you use Claude Code from these accounts).",
-        "opt_out": "Settings > Privacy > Help Improve our AI models",
-        "source_url": "https://privacy.anthropic.com"
+        "trains_by_default": "We will train new models using data from Free, Pro, and Max accounts when this setting is on (including when you use Claude Code from these accounts).",
+        "opt_out": "Settings > Privacy > Help improve our AI models",
+        "source_url": "https://privacy.claude.com"
       },
       "capabilities": {
         "web_search": true,
@@ -140,7 +120,7 @@
         "voice": true,
         "team_plan": true
       },
-      "checked": "2026-11-01"
+      "checked": "2026-12-02"
     },
     {
       "slug": "gemini",
@@ -153,16 +133,12 @@
           "plan": "Free"
         },
         {
-          "name": "Gemini Omni 1.1 Flash",
+          "name": "Gemini Omni 1.2 Flash",
           "plan": "Google AI Plus"
         },
         {
           "name": "Gemini 4 Argon",
           "plan": "Google AI Pro"
-        },
-        {
-          "name": "Gemini Omni 1.2 Flash",
-          "plan": "Google AI Plus"
         },
         {
           "name": "Gemini 4 Carbon",
@@ -173,32 +149,32 @@
         {
           "name": "Free",
           "price_usd_month": 0,
-          "free_tier": "Includes access to Gemini Flash-Lite, web search grounding, image generation, and Canvas workspace tools with baseline daily usage limits.",
-          "source_url": "https://one.google.com/about/google-ai-plans"
+          "free_tier": "Includes Gemini 3.5 Flash-Lite with standard compute limits refreshing every 5 hours, 5 Deep Research reports per month, and 15 GB cloud storage",
+          "source_url": "https://gemini.google.com"
         },
         {
           "name": "Google AI Plus",
           "price_usd_month": 4.99,
           "free_tier": "none",
-          "source_url": "https://one.google.com/about/google-ai-plans"
+          "source_url": "https://one.google.com/explore-plan"
         },
         {
           "name": "Google AI Pro",
           "price_usd_month": 19.99,
           "free_tier": "none",
-          "source_url": "https://one.google.com/about/google-ai-plans"
+          "source_url": "https://one.google.com/explore-plan"
         },
         {
           "name": "Google AI Ultra",
           "price_usd_month": 99.99,
           "free_tier": "none",
-          "source_url": "https://one.google.com/about/google-ai-plans"
+          "source_url": "https://one.google.com/explore-plan"
         }
       ],
       "skill": "Beginner",
       "privacy": {
-        "trains_by_default": "Google uses this data, consistent with our Privacy Policy, to provide, improve, and develop Google products and services and machine-learning technologies, including Google's enterprise products such as Google Cloud.",
-        "opt_out": "On gemini.google.com, open the left menu, select Activity (Keep Activity), and switch it off, or use Temporary chat.",
+        "trains_by_default": "Google uses your activity to provide, develop, and improve its services (including training generative AI models), as well as to protect Google, its users, and the public with the help of human reviewers.",
+        "opt_out": "Settings > Gemini History (uncheck 'Chat content including text & attachments') or turn off Keep Activity",
         "source_url": "https://support.google.com/gemini/answer/13594961"
       },
       "capabilities": {
@@ -211,44 +187,33 @@
         "voice": true,
         "team_plan": true
       },
-      "checked": "2026-11-01"
+      "checked": "2026-12-02"
     },
     {
       "slug": "copilot",
       "name": "Microsoft Copilot",
       "maker": "Microsoft",
       "link": "https://copilot.microsoft.com",
-      "models": [
-        {
-          "name": "GPT-6.2 Astra",
-          "plan": "Microsoft 365 Copilot"
-        }
-      ],
+      "models": [],
       "plans": [
         {
-          "name": "Copilot Free",
+          "name": "Free",
           "price_usd_month": 0,
-          "free_tier": "Web-grounded chat and 15 daily boosts for Designer image creation with standard response speeds during peak hours",
-          "source_url": "https://www.microsoft.com/en-us/microsoft-copilot"
+          "free_tier": "Web-grounded AI chat, file upload, image generation, and voice chat with standard usage limits",
+          "source_url": "https://www.microsoft.com/en-us/microsoft-365/copilot/copilot-for-individuals"
         },
         {
-          "name": "Copilot Pro",
-          "price_usd_month": 20,
+          "name": "Microsoft 365 Personal",
+          "price_usd_month": 9.99,
           "free_tier": "none",
-          "source_url": "https://www.microsoft.com/en-us/store/b/copilotpro"
-        },
-        {
-          "name": "Microsoft 365 Copilot",
-          "price_usd_month": 30,
-          "free_tier": "none",
-          "source_url": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing"
+          "source_url": "https://www.microsoft.com/en-us/microsoft-365/copilot/copilot-for-individuals"
         }
       ],
       "skill": "Beginner",
       "privacy": {
-        "trains_by_default": "Prompts, responses, and your file contents when using the Microsoft Copilot app aren't used to train foundation models.",
-        "opt_out": "Profile icon > Settings > Privacy > Model training",
-        "source_url": "https://support.microsoft.com/en-us/microsoft-copilot/microsoft-copilot-privacy-controls"
+        "trains_by_default": "Train our generative AI models to make Copilot a better experience for you and others.",
+        "opt_out": "Settings > Privacy > Training on conversation activity",
+        "source_url": "https://support.microsoft.com/en-us/topic/microsoft-copilot-privacy-controls-6b607e0c-a931-4043-b952-b88d447d25e0"
       },
       "capabilities": {
         "web_search": true,
@@ -260,7 +225,7 @@
         "voice": true,
         "team_plan": true
       },
-      "checked": "2026-11-01"
+      "checked": "2026-12-02"
     },
     {
       "slug": "perplexity",
@@ -269,23 +234,11 @@
       "link": "https://www.perplexity.ai",
       "models": [
         {
-          "name": "Claude Opus 5.5",
-          "plan": "Max"
-        },
-        {
           "name": "Claude Fable 5.1",
-          "plan": "Max"
+          "plan": "Pro"
         },
         {
           "name": "Gemini 4 Argon",
-          "plan": "Max"
-        },
-        {
-          "name": "GPT-6 Astra",
-          "plan": "Max"
-        },
-        {
-          "name": "GPT-6.1 Sol",
           "plan": "Pro"
         },
         {
@@ -293,23 +246,27 @@
           "plan": "Pro"
         },
         {
-          "name": "GPT-6.2 Sol",
+          "name": "MiniMax H3",
           "plan": "Pro"
         },
         {
-          "name": "GPT-6.2 Astra",
+          "name": "Claude Fable 5.2",
           "plan": "Max"
         },
         {
-          "name": "GLM-5.3",
-          "plan": "Pro"
+          "name": "Gemini 4 Carbon",
+          "plan": "Max"
+        },
+        {
+          "name": "GPT-6 Astra",
+          "plan": "Max"
         }
       ],
       "plans": [
         {
           "name": "Free",
           "price_usd_month": 0,
-          "free_tier": "Includes Best search mode and a limited number of Pro Searches, without manual model selection",
+          "free_tier": "Access to top AI models with limited weekly usage and 3 Pro Searches per day",
           "source_url": "https://www.perplexity.ai/pro"
         },
         {
@@ -334,8 +291,8 @@
       "skill": "Beginner",
       "privacy": {
         "trains_by_default": "For Free, Perplexity Pro and Perplexity Max users, AI Data Retention is enabled by default.",
-        "opt_out": "Account Settings > Preferences > AI data retention toggle",
-        "source_url": "https://www.perplexity.ai/hub/faq/data-collection-at-perplexity"
+        "opt_out": "Settings > Preferences > Artificial Intelligence > AI data retention toggle",
+        "source_url": "https://www.perplexity.ai/hub/legal/privacy-notice"
       },
       "capabilities": {
         "web_search": true,
@@ -347,7 +304,7 @@
         "voice": true,
         "team_plan": true
       },
-      "checked": "2026-10-25"
+      "checked": "2026-12-02"
     },
     {
       "slug": "cursor",
@@ -356,15 +313,15 @@
       "link": "https://cursor.com",
       "models": [
         {
-          "name": "Claude Opus 5.5",
+          "name": "Claude Fable 5.2",
+          "plan": "Premium"
+        },
+        {
+          "name": "Gemini 4 Carbon",
           "plan": "Premium"
         },
         {
           "name": "Claude Fable 5.1",
-          "plan": "Premium"
-        },
-        {
-          "name": "Claude Haiku 5.5",
           "plan": "Premium"
         },
         {
@@ -376,35 +333,15 @@
           "plan": "Premium"
         },
         {
-          "name": "DeepSeek V4.1 Flash",
-          "plan": "Premium"
-        },
-        {
-          "name": "GPT-5.6 Sol",
-          "plan": "Premium"
-        },
-        {
-          "name": "Claude Opus 4.6",
-          "plan": "Premium"
-        },
-        {
-          "name": "Claude Fable 5.2",
-          "plan": "Premium"
-        },
-        {
-          "name": "Gemini 4 Carbon",
-          "plan": "Premium"
-        },
-        {
-          "name": "GPT-6.2 Astra",
-          "plan": "Premium"
-        },
-        {
-          "name": "GLM-5.3",
+          "name": "Claude Haiku 5.5",
           "plan": "Premium"
         },
         {
           "name": "Muse Wonder",
+          "plan": "Premium"
+        },
+        {
+          "name": "Grok Imagine Video 1.5",
           "plan": "Premium"
         },
         {
@@ -416,7 +353,7 @@
         {
           "name": "Free",
           "price_usd_month": 0,
-          "free_tier": "Includes limited AI usage, with limited agent and Chat requests",
+          "free_tier": "Limited agent requests and limited chat requests using first-party models",
           "source_url": "https://cursor.com/pricing"
         },
         {
@@ -442,25 +379,37 @@
           "price_usd_month": 200,
           "free_tier": "none",
           "source_url": "https://cursor.com/pricing"
+        },
+        {
+          "name": "Teams",
+          "price_usd_month": null,
+          "free_tier": "none",
+          "source_url": "https://cursor.com/pricing"
+        },
+        {
+          "name": "Enterprise",
+          "price_usd_month": null,
+          "free_tier": "none",
+          "source_url": "https://cursor.com/pricing"
         }
       ],
       "skill": "Technical",
       "privacy": {
-        "trains_by_default": "We do not use Inputs or Suggestions to train our models, or permit third parties to use them for training, unless: (1) they are flagged for security review (in which case we may analyze them to improve our ability to detect and enforce our Terms of Service), (2) you explicitly report them to us (for example, as Feedback), or (3) you've explicitly agreed to their use for such training purposes.",
-        "opt_out": "Cursor Settings > General > Privacy Mode",
-        "source_url": "https://cursor.com/privacy"
+        "trains_by_default": "If you choose to turn off Privacy Mode: we may use and store codebase data, prompts, editor actions, code snippets, and other code data and actions to improve our AI features and train our models.",
+        "opt_out": "Cursor Settings (Cmd/Ctrl + Shift + J) > General > toggle Privacy Mode on",
+        "source_url": "https://cursor.com/data-use"
       },
       "capabilities": {
         "web_search": true,
         "file_upload": true,
         "image_generation": true,
-        "video_generation": false,
+        "video_generation": true,
         "presentations": false,
         "code_editing": true,
         "voice": true,
         "team_plan": true
       },
-      "checked": "2026-10-25"
+      "checked": "2026-12-02"
     },
     {
       "slug": "github-copilot",
@@ -469,48 +418,32 @@
       "link": "https://github.com/features/copilot",
       "models": [
         {
-          "name": "Claude Opus 5.5",
-          "plan": "Copilot Pro"
+          "name": "Claude Fable 5.2",
+          "plan": "Copilot Business"
         },
         {
-          "name": "GPT-6 Astra",
-          "plan": "Copilot Pro"
+          "name": "Gemini 4 Carbon",
+          "plan": "Copilot Business"
+        },
+        {
+          "name": "Claude Fable 5.1",
+          "plan": "Copilot Business"
+        },
+        {
+          "name": "Gemini 4 Argon",
+          "plan": "Copilot Business"
         },
         {
           "name": "Kimi K3",
           "plan": "Copilot Pro"
         },
         {
-          "name": "Claude Fable 5.1",
-          "plan": "Copilot Pro"
-        },
-        {
-          "name": "Gemini 4 Argon",
-          "plan": "Copilot Pro"
+          "name": "GPT-6 Astra",
+          "plan": "Copilot Business"
         },
         {
           "name": "Claude Haiku 5.5",
           "plan": "Copilot Pro"
-        },
-        {
-          "name": "GPT-6.1 Sol",
-          "plan": "Copilot Pro"
-        },
-        {
-          "name": "GPT-5.6 Sol",
-          "plan": "Copilot Pro+"
-        },
-        {
-          "name": "Claude Fable 5.2",
-          "plan": "Copilot Pro+"
-        },
-        {
-          "name": "Gemini 4 Carbon",
-          "plan": "Copilot Pro+"
-        },
-        {
-          "name": "GPT-6.2 Sol",
-          "plan": "Copilot Pro+"
         },
         {
           "name": "GPT-5.6 Sol (xHigh)",
@@ -521,57 +454,69 @@
         {
           "name": "Copilot Free",
           "price_usd_month": 0,
-          "free_tier": "Includes 2,000 code completions per month, 50 chat messages per month, auto model selection, and Copilot CLI access",
-          "source_url": "https://github.com/features/copilot#pricing"
+          "free_tier": "Includes 2,000 code completions per month and limited chat and agent usage. Models are selected automatically.",
+          "source_url": "https://github.com/features/copilot/plans"
+        },
+        {
+          "name": "Copilot Student",
+          "price_usd_month": 0,
+          "free_tier": "Verified students receive premium features and an AI credit allowance. Models are selected automatically, and third-party agents are excluded.",
+          "source_url": "https://docs.github.com/en/copilot/get-started/plans"
         },
         {
           "name": "Copilot Pro",
           "price_usd_month": 10,
           "free_tier": "none",
-          "source_url": "https://github.com/features/copilot#pricing"
+          "source_url": "https://github.com/features/copilot/plans"
         },
         {
           "name": "Copilot Pro+",
           "price_usd_month": 39,
           "free_tier": "none",
-          "source_url": "https://github.com/features/copilot#pricing"
+          "source_url": "https://github.com/features/copilot/plans"
         },
         {
           "name": "Copilot Max",
           "price_usd_month": 100,
           "free_tier": "none",
-          "source_url": "https://github.com/features/copilot#pricing"
+          "source_url": "https://github.com/features/copilot/plans"
         },
         {
           "name": "Copilot Business",
           "price_usd_month": 19,
           "free_tier": "none",
-          "source_url": "https://github.com/features/copilot#pricing"
+          "source_url": "https://docs.github.com/en/copilot/get-started/plans"
         },
         {
           "name": "Copilot Enterprise",
           "price_usd_month": 39,
           "free_tier": "none",
-          "source_url": "https://github.com/features/copilot#pricing"
+          "source_url": "https://docs.github.com/en/copilot/get-started/plans"
+        },
+        {
+          "name": "Copilot access",
+          "price_usd_month": null,
+          "free_tier": "No additional seat fee for eligible GitHub Enterprise Cloud license holders; otherwise Copilot Standalone costs $10 per seat per month. Neither option includes model usage credits.",
+          "source_url": "https://docs.github.com/en/copilot/get-started/plans"
         }
       ],
-      "skill": "Technical",
+      "skill": "Beginner",
       "privacy": {
-        "trains_by_default": "For individual subscribers—Copilot Free, Copilot Pro, Copilot Pro+, and Copilot Max users—GitHub may use Copilot interaction data, including prompts (inputs), suggestions (outputs), and code snippets generated during Copilot sessions to train and improve AI models, in accordance with our GitHub General Privacy Statement and applicable user settings.",
-        "opt_out": "In the upper-right corner of any page on GitHub, click your profile picture, select Copilot settings, and set 'Allow GitHub to use my data for AI model training' to Disabled.",
-        "source_url": "https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies"
+        "trains_by_default": "GitHub may use interactions on Copilot Free, Pro, Pro+, and Max to train AI models unless you opt out; it does not use Copilot Business or Enterprise customer data for training.",
+        "opt_out": "On GitHub, open your profile menu → Copilot settings → Allow GitHub to use my data for AI model training → Disabled.",
+        "source_url": "https://docs.github.com/en/copilot/how-tos/manage-your-account/manage-policies#model-training-and-improvements"
       },
       "capabilities": {
         "web_search": true,
         "file_upload": true,
-        "image_generation": false,
+        "image_generation": true,
         "video_generation": false,
-        "presentations": false,
+        "presentations": true,
         "code_editing": true,
         "voice": true,
         "team_plan": true
       },
-      "checked": "2026-10-25"
+      "checked": "2026-12-02"
     },
     {
       "slug": "claude-code",
@@ -580,7 +525,7 @@
       "link": "https://claude.com/product/claude-code",
       "models": [
         {
-          "name": "Claude Opus 5.5",
+          "name": "Claude Haiku 5.5",
           "plan": "Pro"
         },
         {
@@ -588,23 +533,15 @@
           "plan": "Max"
         },
         {
-          "name": "Claude Haiku 5.5",
-          "plan": "Pro"
-        },
-        {
-          "name": "Claude Opus 4.6",
-          "plan": "Pro"
-        },
-        {
           "name": "Claude Fable 5.2",
-          "plan": "Pro"
+          "plan": "Max"
         }
       ],
       "plans": [
         {
           "name": "Free",
           "price_usd_month": 0,
-          "free_tier": "Chat on web, desktop, and mobile, web search, file creation, and code execution, but does not include Claude Code and is subject to daily usage limits",
+          "free_tier": "Limited usage every 5 hours and weekly; includes web, desktop, and mobile chat, web search, file creation, and code execution, but does not include Claude Code",
           "source_url": "https://claude.com/pricing"
         },
         {
@@ -616,6 +553,12 @@
         {
           "name": "Max",
           "price_usd_month": 100,
+          "free_tier": "none",
+          "source_url": "https://claude.com/pricing"
+        },
+        {
+          "name": "Ultra",
+          "price_usd_month": 200,
           "free_tier": "none",
           "source_url": "https://claude.com/pricing"
         },
@@ -634,9 +577,9 @@
       ],
       "skill": "Technical",
       "privacy": {
-        "trains_by_default": "By default, we will not use your inputs or outputs from our commercial products (e.g. Claude for Work, Anthropic API, Claude Gov, etc.) to train our models.",
-        "opt_out": "Account menu > Settings > Privacy > Help Improve our AI models toggle",
-        "source_url": "https://privacy.anthropic.com"
+        "trains_by_default": "We may use Materials to provide, maintain, and improve the Services and to develop other products and services, including training our models, unless you opt out of training through your account settings.",
+        "opt_out": "Settings > Privacy (toggle off 'Help improve our AI models')",
+        "source_url": "https://www.anthropic.com/legal/privacy"
       },
       "capabilities": {
         "web_search": true,
@@ -645,10 +588,10 @@
         "video_generation": false,
         "presentations": false,
         "code_editing": true,
-        "voice": false,
+        "voice": true,
         "team_plan": true
       },
-      "checked": "2026-10-25"
+      "checked": "2026-12-02"
     },
     {
       "slug": "codex",
@@ -661,18 +604,6 @@
           "plan": "Plus"
         },
         {
-          "name": "GPT-6.1 Sol",
-          "plan": "Plus"
-        },
-        {
-          "name": "GPT-5.6 Sol",
-          "plan": "Plus"
-        },
-        {
-          "name": "GPT-6.2 Sol",
-          "plan": "Plus"
-        },
-        {
           "name": "GPT-5.6 Sol (xHigh)",
           "plan": "Plus"
         }
@@ -681,45 +612,51 @@
         {
           "name": "Free",
           "price_usd_month": 0,
-          "free_tier": "Includes quick coding tasks using GPT-6 Luna at Standard speed in the desktop app, without cloud-based features",
-          "source_url": "https://learn.chatgpt.com/docs/pricing"
+          "free_tier": "Quick coding tasks with GPT-6 Luna in the desktop app, subject to rollout; smaller allowance with no Codex Cloud access",
+          "source_url": "https://chatgpt.com/pricing"
         },
         {
           "name": "Go",
           "price_usd_month": 8,
           "free_tier": "none",
-          "source_url": "https://learn.chatgpt.com/docs/pricing"
+          "source_url": "https://chatgpt.com/pricing"
         },
         {
           "name": "Plus",
           "price_usd_month": 20,
           "free_tier": "none",
-          "source_url": "https://learn.chatgpt.com/docs/pricing"
+          "source_url": "https://chatgpt.com/pricing"
         },
         {
           "name": "Pro",
-          "price_usd_month": 100,
+          "price_usd_month": null,
           "free_tier": "none",
-          "source_url": "https://learn.chatgpt.com/docs/pricing"
+          "source_url": "https://chatgpt.com/pricing"
+        },
+        {
+          "name": "Business",
+          "price_usd_month": 25,
+          "free_tier": "none",
+          "source_url": "https://chatgpt.com/pricing"
         }
       ],
       "skill": "Technical",
       "privacy": {
-        "trains_by_default": "When you use our services for individuals (Free, Plus, Pro), we may use your content to train our models.",
-        "opt_out": "Settings > Data controls > Improve the model for everyone",
-        "source_url": "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt"
+        "trains_by_default": "As noted above, we may use Content you provide us to improve our Services, for example to train the models that power ChatGPT.",
+        "opt_out": "Settings > Data Controls > Improve the model for everyone, and the OpenAI Privacy Portal",
+        "source_url": "https://openai.com/policies/privacy-policy"
       },
       "capabilities": {
         "web_search": true,
         "file_upload": true,
-        "image_generation": false,
+        "image_generation": true,
         "video_generation": false,
         "presentations": false,
         "code_editing": true,
         "voice": true,
         "team_plan": true
       },
-      "checked": "2026-10-27"
+      "checked": "2026-12-02"
     },
     {
       "slug": "midjourney",
@@ -732,32 +669,32 @@
           "name": "Basic Plan",
           "price_usd_month": 10,
           "free_tier": "none",
-          "source_url": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans"
+          "source_url": "https://docs.midjourney.com/hc/en-us/articles/33314546522509-Comparing-Midjourney-Plans"
         },
         {
           "name": "Standard Plan",
           "price_usd_month": 30,
           "free_tier": "none",
-          "source_url": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans"
+          "source_url": "https://docs.midjourney.com/hc/en-us/articles/33314546522509-Comparing-Midjourney-Plans"
         },
         {
           "name": "Pro Plan",
           "price_usd_month": 60,
           "free_tier": "none",
-          "source_url": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans"
+          "source_url": "https://docs.midjourney.com/hc/en-us/articles/33314546522509-Comparing-Midjourney-Plans"
         },
         {
           "name": "Mega Plan",
           "price_usd_month": 120,
           "free_tier": "none",
-          "source_url": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans"
+          "source_url": "https://docs.midjourney.com/hc/en-us/articles/33314546522509-Comparing-Midjourney-Plans"
         }
       ],
       "skill": "Some setup",
       "privacy": {
-        "trains_by_default": "Data from user interactions with the AI model, including user inputs and prompts, is collected and used to train Midjourney models.",
-        "opt_out": "none",
-        "source_url": "https://docs.midjourney.com/hc/en-us/articles/32410884848909-Privacy-Policy"
+        "trains_by_default": "This Policy applies to Personal Data that Midjourney collects, uses, and discloses about You and which may include: (i) data collected through the Services, (ii) data collected through the process of training Midjourney machine learning algorithms, (iii) data collected through Midjourney Sites, and (iv) data collected from third party sources.",
+        "opt_out": "None",
+        "source_url": "https://docs.midjourney.com/hc/en-us/articles/33580456185869-Privacy-Policy"
       },
       "capabilities": {
         "web_search": false,
@@ -767,9 +704,9 @@
         "presentations": false,
         "code_editing": false,
         "voice": false,
-        "team_plan": false
+        "team_plan": true
       },
-      "checked": "2026-11-01"
+      "checked": "2026-12-02"
     },
     {
       "slug": "canva",
@@ -781,20 +718,32 @@
         {
           "name": "Canva Free",
           "price_usd_month": 0,
-          "free_tier": "Includes over 1 million free templates, 5 GB of cloud storage, and up to 20 AI uses per month.",
+          "free_tier": "Includes 1.6M+ free templates, 4.7M+ free media assets, 1 Brand Kit with up to 3 colors, 5 GB cloud storage, and limited standard AI uses; excludes background removal, premium assets, and higher AI tiers.",
           "source_url": "https://www.canva.com/pricing/"
         },
         {
           "name": "Canva Pro",
-          "price_usd_month": 15,
+          "price_usd_month": 18,
+          "free_tier": "none",
+          "source_url": "https://www.canva.com/pricing/"
+        },
+        {
+          "name": "Canva Business",
+          "price_usd_month": 25,
+          "free_tier": "none",
+          "source_url": "https://www.canva.com/pricing/"
+        },
+        {
+          "name": "Canva Enterprise",
+          "price_usd_month": null,
           "free_tier": "none",
           "source_url": "https://www.canva.com/pricing/"
         }
       ],
-      "skill": "Beginner",
+      "skill": "Technical",
       "privacy": {
         "trains_by_default": "We may analyze your activity, content, media uploads and related data in your account to provide and customize the Service, including generating and storing that data as Memories, and to train our algorithms, models and AI products and services using machine learning to develop, improve and provide our Service.",
-        "opt_out": "Account Settings under Privacy controls",
+        "opt_out": "Go to Settings > Your account > Privacy controls and toggle off permissions for AI model training.",
         "source_url": "https://www.canva.com/policies/privacy-policy/"
       },
       "capabilities": {
@@ -804,10 +753,10 @@
         "video_generation": true,
         "presentations": true,
         "code_editing": false,
-        "voice": false,
+        "voice": true,
         "team_plan": true
       },
-      "checked": "2026-11-01"
+      "checked": "2026-12-02"
     },
     {
       "slug": "hugging-face",
@@ -816,31 +765,11 @@
       "link": "https://huggingface.co",
       "models": [
         {
-          "name": "Kimi K3",
-          "plan": "Free"
-        },
-        {
-          "name": "MiMo-V2.6-Pro",
-          "plan": "Free"
-        },
-        {
-          "name": "DeepSeek V4.1 Flash",
-          "plan": "Free"
-        },
-        {
-          "name": "Qwen-Image-2.1",
-          "plan": "Free"
-        },
-        {
-          "name": "Wan 2.2 A14B",
-          "plan": "Free"
-        },
-        {
-          "name": "Diffbot-Small-XL",
-          "plan": "Free"
-        },
-        {
           "name": "Kimi K3.1 Pro",
+          "plan": "Free"
+        },
+        {
+          "name": "Kimi K3",
           "plan": "Free"
         },
         {
@@ -848,7 +777,15 @@
           "plan": "Free"
         },
         {
+          "name": "Qwen-Image-2.1",
+          "plan": "Free"
+        },
+        {
           "name": "MiniMax H3",
+          "plan": "Free"
+        },
+        {
+          "name": "Diffbot-Small-XL",
           "plan": "Free"
         }
       ],
@@ -856,11 +793,11 @@
         {
           "name": "Free",
           "price_usd_month": 0,
-          "free_tier": "Access to public model and dataset repositories, community Spaces with CPU Basic and ZeroGPU hardware, and monthly free inference credits; limits include lower compute queue priorities and rate limits",
-          "source_url": "https://huggingface.co/pricing"
+          "free_tier": "Download the listed models' public weights to run on your own hardware. Participating Spaces offer limited free GPU time. The Free plan includes no monthly Inference Providers credits; hosted API use requires purchased credits.",
+          "source_url": "https://huggingface.co/docs/inference-providers/pricing"
         },
         {
-          "name": "PRO",
+          "name": "PRO Account",
           "price_usd_month": 9,
           "free_tier": "none",
           "source_url": "https://huggingface.co/pricing"
@@ -869,32 +806,38 @@
           "name": "Team",
           "price_usd_month": 20,
           "free_tier": "none",
-          "source_url": "https://huggingface.co/pricing"
+          "source_url": "https://huggingface.co/enterprise"
         },
         {
           "name": "Enterprise",
-          "price_usd_month": 50,
+          "price_usd_month": null,
           "free_tier": "none",
-          "source_url": "https://huggingface.co/pricing"
+          "source_url": "https://huggingface.co/enterprise"
+        },
+        {
+          "name": "Enterprise Plus",
+          "price_usd_month": null,
+          "free_tier": "none",
+          "source_url": "https://huggingface.co/docs/hub/en/enterprise"
         }
       ],
-      "skill": "Technical",
+      "skill": "Beginner",
       "privacy": {
         "trains_by_default": "Hugging Face does not store any user data for training purposes.",
-        "opt_out": "Repository Settings > Set repository visibility to Private",
-        "source_url": "https://huggingface.co/privacy"
+        "opt_out": "No switch is needed for Hugging Face's inference router. Third-party providers have separate data policies; disable providers you do not want to use under Settings → Inference Providers.",
+        "source_url": "https://huggingface.co/docs/inference-providers/security"
       },
       "capabilities": {
         "web_search": true,
         "file_upload": true,
         "image_generation": true,
         "video_generation": true,
-        "presentations": false,
-        "code_editing": false,
-        "voice": false,
+        "presentations": true,
+        "code_editing": true,
+        "voice": true,
         "team_plan": true
       },
-      "checked": "2026-11-01"
+      "checked": "2026-12-02"
     },
     {
       "slug": "ollama",
@@ -903,27 +846,23 @@
       "link": "https://ollama.com",
       "models": [
         {
-          "name": "DeepSeek V4.1 Flash",
-          "plan": "Pro"
+          "name": "Beam 1.0",
+          "plan": "Pay as you go"
         },
         {
           "name": "Kimi K3",
-          "plan": "Pro"
+          "plan": "Pay as you go"
         },
         {
-          "name": "MiMo-V2.6-Pro",
-          "plan": "Free"
-        },
-        {
-          "name": "GLM-5.3",
-          "plan": "Free"
+          "name": "Kimi K3.1 Pro",
+          "plan": "Pay as you go"
         }
       ],
       "plans": [
         {
-          "name": "Free",
+          "name": "Pay as you go",
           "price_usd_month": 0,
-          "free_tier": "Unlimited local inference and starter cloud usage credits for starter models, limited to 1 concurrent request.",
+          "free_tier": "Run models locally with no subscription; pay per token for cloud models with up to 3 concurrent requests",
           "source_url": "https://ollama.com/pricing"
         },
         {
@@ -943,12 +882,18 @@
           "price_usd_month": 500,
           "free_tier": "none",
           "source_url": "https://ollama.com/pricing"
+        },
+        {
+          "name": "Enterprise",
+          "price_usd_month": null,
+          "free_tier": "none",
+          "source_url": "https://ollama.com/pricing"
         }
       ],
       "skill": "Technical",
       "privacy": {
-        "trains_by_default": "We don't log your prompts, and we never train on your data.",
-        "opt_out": "Not applicable (Ollama does not train on user data)",
+        "trains_by_default": "When using cloud-hosted models, we process your prompts and responses transiently to provide the service and never train on it.",
+        "opt_out": "Not applicable; Ollama does not retain or train on user prompt or response data",
         "source_url": "https://ollama.com/privacy"
       },
       "capabilities": {
@@ -961,7 +906,7 @@
         "voice": true,
         "team_plan": true
       },
-      "checked": "2026-10-25"
+      "checked": "2026-12-02"
     }
   ],
   "tracked": [

@@ -1021,8 +1021,8 @@
       "hash": "074b148b0d749da0"
     },
     "/faq": {
-      "changed": "2026-11-30",
-      "hash": "30f025194c69ce51"
+      "changed": "2026-12-02",
+      "hash": "37555f382357d9be"
     },
     "/privacy": {
       "changed": "2026-11-27",
@@ -1113,56 +1113,56 @@
       "hash": "7611666f1d099546"
     },
     "/apps/chatgpt": {
-      "changed": "2026-11-20",
-      "hash": "dfd525599559b0dd"
+      "changed": "2026-12-02",
+      "hash": "30989c9e8dd60e56"
     },
     "/apps/claude": {
-      "changed": "2026-11-16",
-      "hash": "2fa29b079a8a3767"
+      "changed": "2026-12-02",
+      "hash": "e631c50532ff1596"
     },
     "/apps/gemini": {
-      "changed": "2026-11-12",
-      "hash": "91f4e29adc611332"
+      "changed": "2026-12-02",
+      "hash": "0ec1223151e299e9"
     },
     "/apps/copilot": {
-      "changed": "2026-11-23",
-      "hash": "7c6f2477b6b336ef"
+      "changed": "2026-12-02",
+      "hash": "03b8d940c0291333"
     },
     "/apps/perplexity": {
-      "changed": "2026-11-23",
-      "hash": "75f6cdac18654cb0"
+      "changed": "2026-12-02",
+      "hash": "c169948e3903309e"
     },
     "/apps/cursor": {
-      "changed": "2026-11-30",
-      "hash": "f19989f20b57318f"
+      "changed": "2026-12-02",
+      "hash": "06afe0e01f5227ec"
     },
     "/apps/github-copilot": {
-      "changed": "2026-11-30",
-      "hash": "c0c0c339491365cb"
+      "changed": "2026-12-02",
+      "hash": "5d19ad29d711aa3d"
     },
     "/apps/claude-code": {
-      "changed": "2026-11-12",
-      "hash": "46ef7c65ae031803"
+      "changed": "2026-12-02",
+      "hash": "961736f3780ce6d4"
     },
     "/apps/codex": {
-      "changed": "2026-11-30",
-      "hash": "e98a99e81a5211e4"
+      "changed": "2026-12-02",
+      "hash": "3470309d695c6eb6"
     },
     "/apps/midjourney": {
-      "changed": "2026-11-11",
-      "hash": "d29818d872cbb381"
+      "changed": "2026-12-02",
+      "hash": "ce70aaaa985e1db6"
     },
     "/apps/canva": {
-      "changed": "2026-11-11",
-      "hash": "90e5343368dd05ad"
+      "changed": "2026-12-02",
+      "hash": "8660713ec8b3f75a"
     },
     "/apps/hugging-face": {
-      "changed": "2026-11-30",
-      "hash": "a6845629b0eeffa8"
+      "changed": "2026-12-02",
+      "hash": "0fae44cfbf015bd6"
     },
     "/apps/ollama": {
-      "changed": "2026-11-23",
-      "hash": "4cb2d7fec0c33358"
+      "changed": "2026-12-02",
+      "hash": "047e9a472cf12c93"
     },
     "/vs/chatgpt-vs-claude": {
       "changed": "2026-10-25",
