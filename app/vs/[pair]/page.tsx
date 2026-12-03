@@ -5,6 +5,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Freshness } from "@/components/Freshness";
 import { JsonLd } from "@/components/JsonLd";
 import { appList, planPrice, type AppRecord } from "@/lib/apps";
+import { NOT_INDEXED, pairIndexed } from "@/lib/indexing";
 import { categoryEntries } from "@/lib/picks";
 import { pageGraph } from "@/lib/schema";
 import pairsFile from "@/lib/pairs.json";
@@ -43,6 +44,7 @@ export async function generateMetadata({
     title,
     description,
     alternates: { canonical: `/vs/${slug}` },
+    robots: pairIndexed(pair) ? undefined : NOT_INDEXED,
     openGraph: {
       title,
       description,
