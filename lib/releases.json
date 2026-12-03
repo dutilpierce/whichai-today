@@ -1,6 +1,91 @@
 {
-  "last_checked": "2026-12-02T08:02:37Z",
+  "last_checked": "2026-12-03T12:40:42Z",
   "entries": [
+    {
+      "id": "2026-12-02-amazon-web-services-aws-ops-agent-code-change-risk-analysis",
+      "date": "2026-12-02",
+      "added": "2026-12-03",
+      "name": "AWS Ops Agent code change risk analysis",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "available",
+      "summary": "AWS Ops Agent code change risk analysis reviews pull requests against production alarms, IAM policies, and application topology before deployment.",
+      "features": [
+        "Code review",
+        "Risk analysis",
+        "DevOps agent"
+      ],
+      "evidence": "AWS Ops Agent (formerly DevOps Agent) code change risk analysis is now generally available. It reviews code changes for production risks before they are deployed, using the code dependencies and application topology that AWS Ops Agent learns from your connected repositories and environments.",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/"
+    },
+    {
+      "id": "2026-12-02-amazon-web-services-aws-ops-agent-constellations",
+      "date": "2026-12-02",
+      "added": "2026-12-03",
+      "name": "AWS Ops Agent constellations",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "available",
+      "summary": "AWS Ops Agent adds constellations to coordinate incident investigations autonomously across multiple team-specific Agent Spaces and resources.",
+      "features": [
+        "Constellations",
+        "Incident response",
+        "Multi-agent"
+      ],
+      "evidence": "AWS Ops Agent (formerly known as AWS DevOps Agent) now supports constellations for cross-team incident management. With constellations, AWS Ops Agent coordinates investigations across your teams and applications.",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/"
+    },
+    {
+      "id": "2026-12-02-openai-amazon-bedrock-managed-agents-for-openai",
+      "date": "2026-12-02",
+      "added": "2026-12-03",
+      "name": "Amazon Bedrock Managed Agents for OpenAI",
+      "provider": "OpenAI",
+      "kind": "feature",
+      "status": "preview",
+      "summary": "OpenAI introduces Bedrock Managed Agents in preview, expands into on-premises AWS AI Factories, and provides cybersecurity models via Daybreak.",
+      "features": [
+        "Managed Agents",
+        "Daybreak",
+        "Bedrock"
+      ],
+      "evidence": "Amazon Bedrock Managed Agents for OpenAI is available in public preview to help teams build agents that maintain context across longer tasks... We're also bringing OpenAI models to customers' own data centers through Amazon Bedrock via AWS AI Factories.",
+      "source_url": "https://openai.com/index/openai-aws-reinvent-2026/"
+    },
+    {
+      "id": "2026-12-01-amazon-web-services-amazon-bedrock-agentcore-third-party-guardrails",
+      "date": "2026-12-01",
+      "added": "2026-12-03",
+      "name": "Amazon Bedrock AgentCore third-party guardrails",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Amazon Bedrock AgentCore policy introduces third-party guardrails to enforce allow and deny decisions across agent prompts, responses, and tool calls.",
+      "features": [
+        "Guardrails",
+        "AgentCore policy",
+        "Security"
+      ],
+      "evidence": "Today, AWS announces third-party guardrails for Amazon Bedrock AgentCore, a new capability in AgentCore policy, in general availability. It lets organizations building AI agents apply security checks from providers they already use.",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/"
+    },
+    {
+      "id": "2026-12-01-amazon-web-services-aws-ai-cost-governance",
+      "date": "2026-12-01",
+      "added": "2026-12-03",
+      "name": "AWS AI cost governance",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "available",
+      "summary": "AWS Billing and Cost Management adds AI cost governance to track model spending and enforce budget thresholds across AI services.",
+      "features": [
+        "Cost governance",
+        "AI Cost Dashboard",
+        "Budget alerts"
+      ],
+      "evidence": "AWS Billing and Cost Management now includes AI cost governance, a free capability that shows your AI spend across Amazon Bedrock, AWS Quick, and Kiro and gives you tools to alert when spend reaches a threshold you set.",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance/"
+    },
     {
       "id": "2026-12-01-allen-institute-for-ai-dr-tulu2-4b",
       "date": "2026-12-01",
