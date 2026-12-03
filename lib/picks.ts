@@ -1,5 +1,6 @@
 import history from "./history.json";
 import models from "./models.json";
+import releasesFile from "./releases.json";
 import type { Access } from "./match";
 
 export const ACCESS_LABEL: Record<Access, string> = {
@@ -78,9 +79,14 @@ export function formatDay(value: string) {
   });
 }
 
-/** The month of the latest rankings, for titles that should read as current ("November 2026"). */
+/**
+ * The month of the latest check, for titles that should read as current ("December 2026"). Rankings refresh weekly,
+ * so this takes the newer of the rankings date and the daily release check, like the homepage's "Updated" date.
+ * Otherwise titles in search results would name last month for up to a week.
+ */
 export function rankingMonth() {
-  return new Date(models.last_updated).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
+  const latest = [models.last_updated, releasesFile.last_checked ?? ""].sort().at(-1) ?? models.last_updated;
+  return new Date(latest).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
 }
 
 export function shortLabel(slug: string) {

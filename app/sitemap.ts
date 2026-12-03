@@ -3,7 +3,7 @@ import { appList } from "@/lib/apps";
 import { blogPosts } from "@/lib/blog";
 import { modelRecords } from "@/lib/catalog";
 import { indexedPairs } from "@/lib/compare";
-import { modelIndexed, taskIndexed } from "@/lib/indexing";
+import { modelIndexed, pairIndexed, taskIndexed } from "@/lib/indexing";
 import { releaseIndexed } from "@/lib/release-rows";
 import { releaseEntries } from "@/lib/releases";
 import { pageDates } from "@/lib/freshness";
@@ -23,7 +23,7 @@ function item(path: string, changeFrequency: MetadataRoute.Sitemap[number]["chan
 }
 
 // Only pages that ask to be indexed (lib/indexing.ts). Picker steps, the suggest form, change-log entries, retired
-// models, unranked tasks, and releases of models we don't rank are left out.
+// models, task pages, app matchups, and releases of models we don't rank are left out.
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     item("/", "daily", 1),
@@ -40,6 +40,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...appList().map((app) => item(`/apps/${app.slug}`, "weekly", 0.5)),
     ...pairsFile.pairs
       .filter((pair) => appList().some((app) => app.slug === pair.left) && appList().some((app) => app.slug === pair.right))
+      .filter(pairIndexed)
       .map((pair) => item(`/vs/${pair.slug}`, "daily", 0.6)),
     ...Object.keys(guidesFile.guides).map((assistant) => item(`/prompts/${assistant}`, "monthly", 0.5)),
     item("/embed", "weekly", 0.4),
