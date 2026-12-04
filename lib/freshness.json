@@ -1,12 +1,12 @@
 {
   "pages": {
     "/": {
-      "changed": "2026-12-03",
-      "hash": "2012a94d894611c1"
+      "changed": "2026-12-04",
+      "hash": "08fe0185581466c1"
     },
     "/releases": {
-      "changed": "2026-12-03",
-      "hash": "ba55b6cd02d10a66"
+      "changed": "2026-12-04",
+      "hash": "cf908edc81b7ee9b"
     },
     "/blog/ai-news-week-48-2026": {
       "changed": "2026-12-02",
@@ -69,40 +69,40 @@
       "hash": "7eb1bbc986cfac09"
     },
     "/models/claude-fable-5-2": {
-      "changed": "2026-11-30",
-      "hash": "dccec62a8b374e2d"
+      "changed": "2026-12-04",
+      "hash": "73e2fe84e2817b03"
     },
     "/models/gemini-4-carbon": {
-      "changed": "2026-11-30",
-      "hash": "35767d8157dbd83e"
+      "changed": "2026-12-04",
+      "hash": "3e8ba27a25832fe5"
     },
     "/models/kimi-k3-1-pro": {
-      "changed": "2026-11-30",
-      "hash": "af59f25719b3526e"
+      "changed": "2026-12-04",
+      "hash": "2bd84343f0dcbe2d"
     },
     "/models/claude-fable-5-1": {
-      "changed": "2026-11-26",
-      "hash": "efbea1d42f36353a"
+      "changed": "2026-12-04",
+      "hash": "50d2026e3d487808"
     },
     "/models/gemini-4-argon": {
-      "changed": "2026-11-30",
-      "hash": "b3f7e8a44326b1ca"
+      "changed": "2026-12-04",
+      "hash": "d9b0c2df34b720e6"
     },
     "/models/kimi-k3": {
-      "changed": "2026-11-30",
-      "hash": "b75ed0c08b1b71a8"
+      "changed": "2026-12-04",
+      "hash": "8b018f06ced6aafd"
     },
     "/models/gpt-6-astra": {
-      "changed": "2026-11-26",
-      "hash": "63c6958950faa436"
+      "changed": "2026-12-04",
+      "hash": "5a222e3f9359bc5f"
     },
     "/models/gemini-3-5-flash-lite": {
-      "changed": "2026-11-26",
-      "hash": "58c295115a681ea5"
+      "changed": "2026-12-04",
+      "hash": "8606e03038b2c70e"
     },
     "/models/claude-haiku-5-5": {
-      "changed": "2026-11-26",
-      "hash": "7d3b96fb703f26c8"
+      "changed": "2026-12-04",
+      "hash": "49769936f6db79c6"
     },
     "/models/beam-1-0": {
       "changed": "2026-11-30",
@@ -113,8 +113,8 @@
       "hash": "7dc2d34c39d38942"
     },
     "/models/gpt-image-2-5-sunburst": {
-      "changed": "2026-11-30",
-      "hash": "9108abc03130b835"
+      "changed": "2026-12-04",
+      "hash": "1c9087c07ceeccb4"
     },
     "/models/mai-image-2-7": {
       "changed": "2026-11-30",
@@ -125,8 +125,8 @@
       "hash": "b1872f17d5ccc512"
     },
     "/models/gemini-omni-1-2-flash": {
-      "changed": "2026-11-30",
-      "hash": "663833caa237e362"
+      "changed": "2026-12-04",
+      "hash": "e2c80db4ecccd1b4"
     },
     "/models/grok-imagine-video-1-5": {
       "changed": "2026-11-30",
@@ -141,8 +141,8 @@
       "hash": "360e4e4f95b1c8af"
     },
     "/models/gpt-5-6-sol-xhigh": {
-      "changed": "2026-11-30",
-      "hash": "b114cd5fac920796"
+      "changed": "2026-12-04",
+      "hash": "15a206f0e27cf7e7"
     },
     "/models/diffbot-small-xl": {
       "changed": "2026-11-30",
@@ -153,40 +153,40 @@
       "hash": "2c994d24b91301e2"
     },
     "/models/gemini-omni-1-1-flash": {
-      "changed": "2026-11-26",
-      "hash": "87ab9a10f72f2d4c"
+      "changed": "2026-12-04",
+      "hash": "7191ee6ff5fe3cd5"
     },
     "/models/claude-opus-4-6": {
-      "changed": "2026-11-26",
-      "hash": "1dc9ac910130cbec"
+      "changed": "2026-12-04",
+      "hash": "c34491d27589a7aa"
     },
     "/models/gpt-6-1-sol": {
-      "changed": "2026-11-26",
-      "hash": "6d6e4c19be5e4993"
+      "changed": "2026-12-04",
+      "hash": "9ca38d3adba623f7"
     },
     "/models/gpt-6-2-astra": {
-      "changed": "2026-11-30",
-      "hash": "3e59aaa0d733206a"
+      "changed": "2026-12-04",
+      "hash": "99bf170a12fadfb7"
     },
     "/models/glm-5-3": {
       "changed": "2026-11-30",
       "hash": "3dd23aed658d98d5"
     },
     "/models/claude-opus-5-5": {
-      "changed": "2026-11-30",
-      "hash": "7f34f25edcf59f02"
+      "changed": "2026-12-04",
+      "hash": "5d051b2237c895b2"
     },
     "/models/mimo-v2-6-pro": {
-      "changed": "2026-11-30",
-      "hash": "cc1fa978fb52540d"
+      "changed": "2026-12-04",
+      "hash": "f5c0f584c85d6c29"
     },
     "/models/deepseek-v4-1-flash": {
-      "changed": "2026-11-30",
-      "hash": "e3dfbf6886a1f68e"
+      "changed": "2026-12-04",
+      "hash": "aac44a198a5c1c79"
     },
     "/models/gpt-6-2-sol": {
-      "changed": "2026-11-30",
-      "hash": "66b497cf323e7a26"
+      "changed": "2026-12-04",
+      "hash": "1747a518fe160cdd"
     },
     "/models/grok-imagine-image-2-0": {
       "changed": "2026-11-30",
@@ -201,44 +201,44 @@
       "hash": "176ecd6c0579d81b"
     },
     "/models/gpt-5-6-sol": {
-      "changed": "2026-11-30",
-      "hash": "5270ed6109876cab"
+      "changed": "2026-12-04",
+      "hash": "9c8baebb8eccacb2"
     },
     "/compare/claude-fable-5-1-vs-gemini-4-argon": {
-      "changed": "2026-11-30",
-      "hash": "4aed6b1db706d7fa"
+      "changed": "2026-12-04",
+      "hash": "8dd9ac07c41d17fd"
     },
     "/compare/claude-fable-5-2-vs-gemini-4-argon": {
-      "changed": "2026-11-30",
-      "hash": "1fbc1c3b6c728e96"
+      "changed": "2026-12-04",
+      "hash": "30119a11dddb1240"
     },
     "/compare/claude-fable-5-2-vs-gemini-4-carbon": {
-      "changed": "2026-11-30",
-      "hash": "ff8e3885c70c0790"
+      "changed": "2026-12-04",
+      "hash": "d790583e13d0ea0a"
     },
     "/compare/claude-fable-5-2-vs-gpt-6-astra": {
-      "changed": "2026-11-30",
-      "hash": "3aac8b9674841271"
+      "changed": "2026-12-04",
+      "hash": "155444447c41b6fc"
     },
     "/compare/claude-haiku-5-5-vs-gemini-3-5-flash-lite": {
-      "changed": "2026-11-26",
-      "hash": "7b67734c99feb0f3"
+      "changed": "2026-12-04",
+      "hash": "3a55058659afb62d"
     },
     "/compare/gemini-4-carbon-vs-muse-wonder": {
-      "changed": "2026-11-30",
-      "hash": "9a63d496e27add0a"
+      "changed": "2026-12-04",
+      "hash": "b1d564f174699d50"
     },
     "/compare/gemini-omni-1-2-flash-vs-grok-imagine-video-1-5": {
-      "changed": "2026-11-30",
-      "hash": "e57965b04a19f285"
+      "changed": "2026-12-04",
+      "hash": "605a03b7015073f5"
     },
     "/compare/gpt-5-6-sol-xhigh-vs-qwen3-8-max": {
-      "changed": "2026-11-30",
-      "hash": "ee552d0880ff4113"
+      "changed": "2026-12-04",
+      "hash": "438e991dac79e1d1"
     },
     "/compare/gpt-image-2-5-sunburst-vs-mai-image-2-7": {
-      "changed": "2026-11-30",
-      "hash": "fafc1d8334d5120a"
+      "changed": "2026-12-04",
+      "hash": "7bce1b181d196653"
     },
     "/compare": {
       "changed": "2026-11-30",
@@ -1021,8 +1021,8 @@
       "hash": "074b148b0d749da0"
     },
     "/faq": {
-      "changed": "2026-12-02",
-      "hash": "37555f382357d9be"
+      "changed": "2026-12-04",
+      "hash": "0e32e874ae39b71f"
     },
     "/privacy": {
       "changed": "2026-11-27",

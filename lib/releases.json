@@ -1,6 +1,60 @@
 {
-  "last_checked": "2026-12-03T12:40:42Z",
+  "last_checked": "2026-12-04T11:04:44Z",
   "entries": [
+    {
+      "id": "2026-12-03-google-gemini-api-mid-conversation-system-instructions",
+      "date": "2026-12-03",
+      "added": "2026-12-04",
+      "name": "Gemini API mid-conversation system instructions",
+      "provider": "Google",
+      "kind": "feature",
+      "status": "preview",
+      "summary": "Developers can update system instructions and function tools mid-conversation without invalidating prompt caches using the Interactions API.",
+      "features": [
+        "Interactions API",
+        "System instructions",
+        "Prompt caching",
+        "Tool updates"
+      ],
+      "evidence": "The Interactions API now supports system_input steps (v1beta). Send new system instructions or update function tools (added_tools and removed_tools) mid-conversation without invalidating the prompt cache. Mid-conversation system instructions work with Gemini 4 models",
+      "source_url": "https://aistudio.google.com/docs/changelog"
+    },
+    {
+      "id": "2026-12-02-amazon-web-services-aws-ai-factories-for-anthropic-and-openai",
+      "date": "2026-12-02",
+      "added": "2026-12-04",
+      "name": "AWS AI Factories for Anthropic and OpenAI",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "available",
+      "summary": "AWS enabled customers to deploy Anthropic Claude and OpenAI models on dedicated managed infrastructure running in their own data centers.",
+      "features": [
+        "On-premises inference",
+        "Amazon Bedrock",
+        "Zero operator access",
+        "Private data centers"
+      ],
+      "evidence": "AWS AI Factories now offer Claude models from Anthropic and models from OpenAI through Amazon Bedrock, with inference running in customers' own data centers.",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
+    },
+    {
+      "id": "2026-12-02-amazon-web-services-aws-ops-agent-for-networking",
+      "date": "2026-12-02",
+      "added": "2026-12-04",
+      "name": "AWS Ops Agent for networking",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "preview",
+      "summary": "AWS introduced a preview specialist in AWS Ops Agent to troubleshoot connectivity and enhance network resiliency across accounts and regions.",
+      "features": [
+        "Network operations",
+        "Automated reasoning",
+        "Troubleshooting",
+        "AWS Ops Agent"
+      ],
+      "evidence": "Today, AWS announces the preview of AWS Ops Agent for networking, an AWS networking specialist in AWS Ops Agent that helps you troubleshoot connectivity, strengthen network security, and improve network resiliency across all your accounts and Regions.",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/"
+    },
     {
       "id": "2026-12-02-amazon-web-services-aws-ops-agent-code-change-risk-analysis",
       "date": "2026-12-02",
@@ -51,6 +105,42 @@
       ],
       "evidence": "Amazon Bedrock Managed Agents for OpenAI is available in public preview to help teams build agents that maintain context across longer tasks... We're also bringing OpenAI models to customers' own data centers through Amazon Bedrock via AWS AI Factories.",
       "source_url": "https://openai.com/index/openai-aws-reinvent-2026/"
+    },
+    {
+      "id": "2026-12-01-amazon-web-services-aws-assurance",
+      "date": "2026-12-01",
+      "added": "2026-12-04",
+      "name": "AWS Assurance",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "available",
+      "summary": "AWS launched an AI-powered compliance service that continuously discovers resources, collects audit evidence, and monitors AI agents across regulatory frameworks.",
+      "features": [
+        "Compliance automation",
+        "Agent governance",
+        "Continuous auditing",
+        "MCP server"
+      ],
+      "evidence": "Today, AWS announces the general availability of AWS Assurance, an AI-powered compliance service that removes the manual toil of evidence collection and helps governance, risk, and compliance (GRC) teams stay audit-ready.",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/"
+    },
+    {
+      "id": "2026-12-01-amazon-web-services-claude-managed-agents-for-amazon-bedrock",
+      "date": "2026-12-01",
+      "added": "2026-12-04",
+      "name": "Claude Managed Agents for Amazon Bedrock",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "preview",
+      "summary": "AWS introduced a fully managed agent runtime allowing Claude models to plan, execute code, and work autonomously across multi-step tasks.",
+      "features": [
+        "Managed agent harness",
+        "Autonomous agents",
+        "Stateful sessions",
+        "Bedrock"
+      ],
+      "evidence": "Claude Managed Agents for Amazon Bedrock is a fully managed service that AWS operates, so you run Claude agents inside the AWS environment you already trust. Anthropic built Claude Managed Agents and tunes it for Claude",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/"
     },
     {
       "id": "2026-12-01-amazon-web-services-amazon-bedrock-agentcore-third-party-guardrails",
