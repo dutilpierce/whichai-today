@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-05T02:39:44Z",
+  "last_checked": "2026-12-05T03:39:52Z",
   "entries": [
     {
       "id": "2026-12-04-alibaba-qwen4-35b-a3b",
@@ -56,6 +56,24 @@
       "source_url": "https://aistudio.google.com/docs/changelog"
     },
     {
+      "id": "2026-12-02-allen-institute-for-ai-molmoweb-2",
+      "date": "2026-12-02",
+      "added": "2026-12-05",
+      "name": "MolmoWeb 2",
+      "provider": "Allen Institute for AI",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Ai2 released MolmoWeb 2, an open family of visual web agents from 4B to 27B parameters trained using reinforcement learning.",
+      "features": [
+        "Web agent",
+        "Vision",
+        "Reinforcement learning",
+        "Open weights"
+      ],
+      "evidence": "MolmoWeb2 is Qwen3.5 with all parameters fine-tuned, including the vision encoder. SFT computes the loss only on the current step's output... RL starts from the Stage 2 SFT checkpoint... MolmoWeb2-4B, 9.1 GB... MolmoWeb2-27B, 54.7 GB",
+      "source_url": "https://huggingface.co/allenai/molmoweb2_27B"
+    },
+    {
       "id": "2026-12-02-amazon-web-services-aws-ops-agent-directed-mitigation-plans",
       "date": "2026-12-02",
       "added": "2026-12-05",
@@ -71,6 +89,42 @@
       ],
       "evidence": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. With directed mitigation plans, you define which actions AWS Ops Agent can take and approve actions before they run.",
       "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/"
+    },
+    {
+      "id": "2026-12-02-fish-audio-fish-audio-s3-pro",
+      "date": "2026-12-02",
+      "added": "2026-12-05",
+      "name": "Fish Audio S3 Pro",
+      "provider": "Fish Audio",
+      "kind": "model",
+      "status": "available",
+      "summary": "Fish Audio launched S3 Pro, its flagship text-to-speech model supporting 68 languages and low-latency audio generation for live calls.",
+      "features": [
+        "Text-to-speech",
+        "Audio",
+        "68 languages",
+        "Voice agents"
+      ],
+      "evidence": "S3 Pro is our new flagship text-to-speech model. It is built for the place where a wrong word costs the most: a live call... 68 languages, with context-aware text normalization.",
+      "source_url": "https://fish.audio/blog/fish-audio-s3-pro/"
+    },
+    {
+      "id": "2026-12-02-fish-audio-fish-audio-transcribe-stream-2",
+      "date": "2026-12-02",
+      "added": "2026-12-05",
+      "name": "Fish Audio Transcribe Stream 2",
+      "provider": "Fish Audio",
+      "kind": "model",
+      "status": "available",
+      "summary": "Fish Audio released Transcribe Stream 2, a real-time speech-to-text model featuring model-based turn detection for live voice agents.",
+      "features": [
+        "Speech-to-text",
+        "Realtime",
+        "Turn detection",
+        "Voice agents"
+      ],
+      "evidence": "Transcribe Stream 2 ( transcribe-stream-2 ) and Transcribe 2 Pro ( transcribe-2-pro ) are available today in the API... The speech-to-text model built for voice agents... First end-of-turn signal, median, 293 ms",
+      "source_url": "https://fish.audio/blog/fish-audio-transcribe-2/"
     },
     {
       "id": "2026-12-02-google-gemini-4-live-and-gemini-4-live-translate",
@@ -517,6 +571,24 @@
       ],
       "evidence": "Volcano Engine documents multilingual speech synthesis and inline tags that change local emotion, speaking style, and nonverbal sounds such as laughter or sighs.",
       "source_url": "https://docs.volcengine.com/docs/doubao-voice/product-overview-13?lang=zh"
+    },
+    {
+      "id": "2026-11-30-infix-infix-v1-base",
+      "date": "2026-11-30",
+      "added": "2026-12-05",
+      "name": "InfiX-V1-base",
+      "provider": "InfiX",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "InfiX released InfiX-V1-base, an open mixture-of-experts base model with 209 billion total and 14 billion activated parameters.",
+      "features": [
+        "MoE",
+        "209B parameters",
+        "14B active",
+        "Open weights"
+      ],
+      "evidence": "InfiX-V1-base is the pre-trained base model of InfiX-V1, a Mixture-of-Experts (MoE) language model with 209B total parameters and 14B activated per token, pre-trained on 13.36T tokens.",
+      "source_url": "https://huggingface.co/InfiX-ai/InfiX-V1-base"
     },
     {
       "id": "2026-11-30-amazon-web-services-kiro-cross-device-memory",

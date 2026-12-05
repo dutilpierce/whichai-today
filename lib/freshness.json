@@ -2,11 +2,11 @@
   "pages": {
     "/": {
       "changed": "2026-12-05",
-      "hash": "8d8b8b49b187fc52"
+      "hash": "068f49fe0ea4df18"
     },
     "/releases": {
       "changed": "2026-12-05",
-      "hash": "803b83fd8091c01e"
+      "hash": "d5e0a44d0e7af0bb"
     },
     "/blog/ai-news-week-48-2026": {
       "changed": "2026-12-02",
@@ -252,6 +252,18 @@
       "changed": "2026-12-05",
       "hash": "a37de4f685d44cf9"
     },
+    "/releases/2026-12-02-allen-institute-for-ai-molmoweb-2": {
+      "changed": "2026-12-05",
+      "hash": "2cb34b0d5dbee949"
+    },
+    "/releases/2026-12-02-fish-audio-fish-audio-s3-pro": {
+      "changed": "2026-12-05",
+      "hash": "11c8617d19a1bbc0"
+    },
+    "/releases/2026-12-02-fish-audio-fish-audio-transcribe-stream-2": {
+      "changed": "2026-12-05",
+      "hash": "09ebdcb66fc2d1ac"
+    },
     "/releases/2026-12-02-google-gemini-4-live-and-gemini-4-live-translate": {
       "changed": "2026-12-05",
       "hash": "9e24a5db7790ba49"
@@ -291,6 +303,10 @@
     "/releases/2026-12-01-bytedance-doubao-seed-tts-3-0": {
       "changed": "2026-12-01",
       "hash": "caf1aece742adcda"
+    },
+    "/releases/2026-11-30-infix-infix-v1-base": {
+      "changed": "2026-12-05",
+      "hash": "0e1d8cc58010b76c"
     },
     "/releases/2026-11-30-inclusionai-zwz2-27b-qwen3-8": {
       "changed": "2026-12-02",
