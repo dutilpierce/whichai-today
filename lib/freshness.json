@@ -2,11 +2,11 @@
   "pages": {
     "/": {
       "changed": "2026-12-05",
-      "hash": "068f49fe0ea4df18"
+      "hash": "8a5efdbe6d691b90"
     },
     "/releases": {
       "changed": "2026-12-05",
-      "hash": "d5e0a44d0e7af0bb"
+      "hash": "edd07358f56d5352"
     },
     "/blog/ai-news-week-48-2026": {
       "changed": "2026-12-02",
@@ -251,6 +251,18 @@
     "/releases/2026-12-03-allen-institute-for-ai-molmo-3": {
       "changed": "2026-12-05",
       "hash": "a37de4f685d44cf9"
+    },
+    "/releases/2026-12-03-google-medgemma-2": {
+      "changed": "2026-12-05",
+      "hash": "e4204349a76a03cb"
+    },
+    "/releases/2026-12-03-mistral-ai-mistral-crash-dynamics-crashtral": {
+      "changed": "2026-12-05",
+      "hash": "dec0e48269e4ba39"
+    },
+    "/releases/2026-12-03-salesforce-sov-omni-1-mini": {
+      "changed": "2026-12-05",
+      "hash": "d7c012a9647f2f99"
     },
     "/releases/2026-12-02-allen-institute-for-ai-molmoweb-2": {
       "changed": "2026-12-05",

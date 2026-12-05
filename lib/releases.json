@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-05T03:39:52Z",
+  "last_checked": "2026-12-05T18:48:08Z",
   "entries": [
     {
       "id": "2026-12-04-alibaba-qwen4-35b-a3b",
@@ -36,6 +36,59 @@
       ],
       "evidence": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model. December 3, 2026. Ai2... We're releasing 4B + 8B models, training data, and code so researchers can inspect, customize, and build on them.",
       "source_url": "https://allenai.org/blog/molmo3"
+    },
+    {
+      "id": "2026-12-03-google-medgemma-2",
+      "date": "2026-12-03",
+      "added": "2026-12-05",
+      "name": "MedGemma 2",
+      "provider": "Google",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Google released MedGemma 2, an open-weights medical AI model family built on Gemma 4 with native medical tool calling and grounding.",
+      "features": [
+        "Healthcare",
+        "Tool calling",
+        "Grounded citations",
+        "Open weights"
+      ],
+      "evidence": "Today, we are thrilled to announce the general availability of MedGemma 2, our most capable open model for health AI developers. Built on Gemma 4, it moves beyond MedGemma 1 and 1.5's simple question-answering to help developers build more complex tool-enabled workflows.",
+      "source_url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+    },
+    {
+      "id": "2026-12-03-mistral-ai-mistral-crash-dynamics-crashtral",
+      "date": "2026-12-03",
+      "added": "2026-12-05",
+      "name": "Mistral Crash Dynamics (Crashtral)",
+      "provider": "Mistral AI",
+      "kind": "model",
+      "status": "preview",
+      "summary": "Mistral introduced Mistral Crash Dynamics, a physics foundation model that predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+      "features": [
+        "Physics AI",
+        "Crash simulation",
+        "Foundation model"
+      ],
+      "evidence": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+      "source_url": "https://mistral.ai/news/mistral-crash-dynamics/"
+    },
+    {
+      "id": "2026-12-03-salesforce-sov-omni-1-mini",
+      "date": "2026-12-03",
+      "added": "2026-12-05",
+      "name": "SOV-Omni-1-Mini",
+      "provider": "Salesforce",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Salesforce released SOV-Omni-1-Mini, an open-weight speech understanding and reasoning model under the Apache 2.0 license for building voice agents.",
+      "features": [
+        "Speech-to-action",
+        "Audio-native",
+        "Voice agents",
+        "Open weights"
+      ],
+      "evidence": "Today, we're introducing SOV-Omni-1-Mini, our open-weight (Apache 2.0) agentic speech understanding and reasoning model developed by the Missionforce Sovereign AI team",
+      "source_url": "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
     },
     {
       "id": "2026-12-03-google-gemini-api-mid-conversation-system-instructions",
@@ -145,6 +198,24 @@
       "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
     },
     {
+      "id": "2026-12-02-openai-dots-on-chatgpt-plus",
+      "date": "2026-12-02",
+      "added": "2026-12-05",
+      "name": "Dots on ChatGPT Plus",
+      "provider": "OpenAI",
+      "kind": "feature",
+      "status": "available",
+      "summary": "OpenAI expanded its proactive personal assistant dots to ChatGPT Plus subscribers worldwide, including the UK, EEA, and Switzerland.",
+      "features": [
+        "Proactive assistant",
+        "ChatGPT Plus",
+        "Global availability",
+        "Agents"
+      ],
+      "evidence": "We're bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland. Dots are now available globally on Plus, Pro, Business Standard, and Business Premium plans",
+      "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+    },
+    {
       "id": "2026-12-02-amazon-web-services-aws-ai-factories-for-anthropic-and-openai",
       "date": "2026-12-02",
       "added": "2026-12-04",
@@ -247,6 +318,24 @@
       ],
       "evidence": "Amazon Bedrock AgentCore runtime announces support for Strands Box, the open source sandbox that confines AI agents and governs their actions with policies written in Dogwood, an open source policy language for agents.",
       "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/"
+    },
+    {
+      "id": "2026-12-01-anthropic-claude-for-apple-watch",
+      "date": "2026-12-01",
+      "added": "2026-12-05",
+      "name": "Claude for Apple Watch",
+      "provider": "Anthropic",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Anthropic launched Claude for Apple Watch across all plans, enabling users to have voice conversations with Claude on their wrist.",
+      "features": [
+        "Voice conversations",
+        "Apple Watch",
+        "Wearable",
+        "All plans"
+      ],
+      "evidence": "You can now have voice conversations with Claude from your Apple Watch. Claude for Apple Watch is available on all plans (Free, Pro, Max, Ultra, Team, and Enterprise).",
+      "source_url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
     },
     {
       "id": "2026-12-01-mistral-ai-voxtral-transcribe-3",
