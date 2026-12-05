@@ -1,6 +1,42 @@
 {
-  "last_checked": "2026-12-04T11:04:44Z",
+  "last_checked": "2026-12-05T02:39:44Z",
   "entries": [
+    {
+      "id": "2026-12-04-alibaba-qwen4-35b-a3b",
+      "date": "2026-12-04",
+      "added": "2026-12-05",
+      "name": "Qwen4-35B-A3B",
+      "provider": "Alibaba",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Alibaba released Qwen4-35B-A3B, an open multimodal mixture-of-experts model activating roughly 3.8B parameters with a native 1M-token context window.",
+      "features": [
+        "Multimodal MoE",
+        "3.8B active",
+        "1M context",
+        "Open weights"
+      ],
+      "evidence": "Multimodal MoE with 256 routed experts, ~35B parameters with ~3.8B active, plus ~20.5B per-layer n-gram embeddings. · Modalities & Context: Native text, image, and video inputs → text output, with a 1M token native context window.",
+      "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "2026-12-03-allen-institute-for-ai-molmo-3",
+      "date": "2026-12-03",
+      "added": "2026-12-05",
+      "name": "Molmo 3",
+      "provider": "Allen Institute for AI",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Ai2 released Molmo 3, an open-weight vision-language model family in 4B and 8B sizes featuring 3D scene understanding and visual grounding.",
+      "features": [
+        "Vision-Language",
+        "3D perception",
+        "Grounding",
+        "Open weights"
+      ],
+      "evidence": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model. December 3, 2026. Ai2... We're releasing 4B + 8B models, training data, and code so researchers can inspect, customize, and build on them.",
+      "source_url": "https://allenai.org/blog/molmo3"
+    },
     {
       "id": "2026-12-03-google-gemini-api-mid-conversation-system-instructions",
       "date": "2026-12-03",
@@ -18,6 +54,41 @@
       ],
       "evidence": "The Interactions API now supports system_input steps (v1beta). Send new system instructions or update function tools (added_tools and removed_tools) mid-conversation without invalidating the prompt cache. Mid-conversation system instructions work with Gemini 4 models",
       "source_url": "https://aistudio.google.com/docs/changelog"
+    },
+    {
+      "id": "2026-12-02-amazon-web-services-aws-ops-agent-directed-mitigation-plans",
+      "date": "2026-12-02",
+      "added": "2026-12-05",
+      "name": "AWS Ops Agent directed mitigation plans",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "available",
+      "summary": "AWS Ops Agent added directed mitigation plans, guiding incident execution with pre-approved actions and automated confirmation of issue resolution.",
+      "features": [
+        "Incident response",
+        "Directed mitigation",
+        "Ops automation"
+      ],
+      "evidence": "AWS Ops Agent (formerly AWS DevOps Agent) now guides you through executing the mitigation plan so you can move from root cause to resolution faster while staying in control. With directed mitigation plans, you define which actions AWS Ops Agent can take and approve actions before they run.",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/"
+    },
+    {
+      "id": "2026-12-02-google-gemini-4-live-and-gemini-4-live-translate",
+      "date": "2026-12-02",
+      "added": "2026-12-05",
+      "name": "Gemini 4 Live and Gemini 4 Live Translate",
+      "provider": "Google",
+      "kind": "model",
+      "status": "available",
+      "summary": "Google introduced Gemini 4 Live and Gemini 4 Live Translate for faster real-time spoken conversations and live speech translation in over 70 languages.",
+      "features": [
+        "Real-time audio",
+        "Speech translation",
+        "70+ languages",
+        "2,000+ voices"
+      ],
+      "evidence": "Building on the capabilities of Gemini 3.8 Live and Gemini 3.5 Live Translate, these new models deliver even faster and more natural real-time interactions... covers more than 70 languages... more than 2,000 expressive voices",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
     },
     {
       "id": "2026-12-02-amazon-web-services-aws-ai-factories-for-anthropic-and-openai",
@@ -105,6 +176,41 @@
       ],
       "evidence": "Amazon Bedrock Managed Agents for OpenAI is available in public preview to help teams build agents that maintain context across longer tasks... We're also bringing OpenAI models to customers' own data centers through Amazon Bedrock via AWS AI Factories.",
       "source_url": "https://openai.com/index/openai-aws-reinvent-2026/"
+    },
+    {
+      "id": "2026-12-01-amazon-web-services-amazon-bedrock-agentcore-strands-box-support",
+      "date": "2026-12-01",
+      "added": "2026-12-05",
+      "name": "Amazon Bedrock AgentCore Strands Box support",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Amazon Bedrock AgentCore runtime added support for Strands Box, confining AI agents in isolated microVM sandboxes governed by Dogwood policies.",
+      "features": [
+        "Agent sandbox",
+        "MicroVM isolation",
+        "Dogwood policies"
+      ],
+      "evidence": "Amazon Bedrock AgentCore runtime announces support for Strands Box, the open source sandbox that confines AI agents and governs their actions with policies written in Dogwood, an open source policy language for agents.",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/"
+    },
+    {
+      "id": "2026-12-01-mistral-ai-voxtral-transcribe-3",
+      "date": "2026-12-01",
+      "added": "2026-12-05",
+      "name": "Voxtral Transcribe 3",
+      "provider": "Mistral AI",
+      "kind": "model",
+      "status": "available",
+      "summary": "Mistral released Voxtral Transcribe 3, a speech recognition model family featuring speech-to-text, diarization, and context biasing across 53 languages.",
+      "features": [
+        "Speech-to-text",
+        "53 languages",
+        "Diarization",
+        "Context biasing"
+      ],
+      "evidence": "Voxtral Transcribe 3 represents a significant improvement across transcription, diarization and context biasing capabilities. The supported list of languages is expanded to 53, including 22 official EU languages",
+      "source_url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
     },
     {
       "id": "2026-12-01-amazon-web-services-aws-assurance",

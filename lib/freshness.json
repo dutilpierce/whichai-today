@@ -1,12 +1,12 @@
 {
   "pages": {
     "/": {
-      "changed": "2026-12-04",
-      "hash": "08fe0185581466c1"
+      "changed": "2026-12-05",
+      "hash": "8d8b8b49b187fc52"
     },
     "/releases": {
-      "changed": "2026-12-04",
-      "hash": "cf908edc81b7ee9b"
+      "changed": "2026-12-05",
+      "hash": "803b83fd8091c01e"
     },
     "/blog/ai-news-week-48-2026": {
       "changed": "2026-12-02",
@@ -243,6 +243,22 @@
     "/compare": {
       "changed": "2026-11-30",
       "hash": "a3f5273eb41eda64"
+    },
+    "/releases/2026-12-04-alibaba-qwen4-35b-a3b": {
+      "changed": "2026-12-05",
+      "hash": "0911fe6dd47b6e2d"
+    },
+    "/releases/2026-12-03-allen-institute-for-ai-molmo-3": {
+      "changed": "2026-12-05",
+      "hash": "a37de4f685d44cf9"
+    },
+    "/releases/2026-12-02-google-gemini-4-live-and-gemini-4-live-translate": {
+      "changed": "2026-12-05",
+      "hash": "9e24a5db7790ba49"
+    },
+    "/releases/2026-12-01-mistral-ai-voxtral-transcribe-3": {
+      "changed": "2026-12-05",
+      "hash": "cf3c0f2c7e08196a"
     },
     "/releases/2026-12-01-allen-institute-for-ai-dr-tulu2-4b": {
       "changed": "2026-12-02",
