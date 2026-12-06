@@ -1,6 +1,24 @@
 {
-  "last_checked": "2026-12-06T03:17:33Z",
+  "last_checked": "2026-12-06T18:45:58Z",
   "entries": [
+    {
+      "id": "2026-12-04-amazon-chronos-3",
+      "date": "2026-12-04",
+      "added": "2026-12-06",
+      "name": "Chronos-3",
+      "provider": "Amazon",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Amazon released Chronos-3, an open-weight time-series forecasting model family that uses natural-language context to steer and improve predictions.",
+      "features": [
+        "Time series",
+        "Forecasting",
+        "Open weights",
+        "Apache 2.0"
+      ],
+      "evidence": "Today, we release Chronos-3, a state-of-the-art time series foundation model that can be steered with natural language... Chronos-3 is available as open weights under the Apache 2.0 license",
+      "source_url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language"
+    },
     {
       "id": "2026-12-04-minimax-minimax-m4",
       "date": "2026-12-04",
@@ -768,6 +786,24 @@
       ],
       "evidence": "Mistral Multimodal Embed (codename Clipstral) is a 1.24B-parameter open-weight dual encoder that embeds images, videos and multilingual text into one shared 1,024-dimensional space.",
       "source_url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
+    },
+    {
+      "id": "2026-11-30-nvidia-nemotron-3-5-rerank-1b",
+      "date": "2026-11-30",
+      "added": "2026-12-06",
+      "name": "Nemotron-3.5-Rerank-1B",
+      "provider": "NVIDIA",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "NVIDIA released Nemotron-3.5-Rerank-1B, an open-weight model for multimodal and multilingual question-answering retrieval across text and document images.",
+      "features": [
+        "Multimodal",
+        "Reranker",
+        "Retrieval",
+        "Open weights"
+      ],
+      "evidence": "Nemotron-3.5-Rerank-1B-BF16 was developed by NVIDIA for multilingual and multimodal question-answering retrieval. It is a world-class reranker optimized to produce a logit representing the relevance of a document to a text query.",
+      "source_url": "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-BF16"
     },
     {
       "id": "2026-11-30-infix-infix-v1-base",
