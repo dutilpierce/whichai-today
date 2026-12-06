@@ -1,6 +1,24 @@
 {
-  "last_checked": "2026-12-05T18:48:08Z",
+  "last_checked": "2026-12-06T03:17:33Z",
   "entries": [
+    {
+      "id": "2026-12-04-minimax-minimax-m4",
+      "date": "2026-12-04",
+      "added": "2026-12-06",
+      "name": "MiniMax M4",
+      "provider": "MiniMax",
+      "kind": "model",
+      "status": "available",
+      "summary": "MiniMax M4 is a multimodal mixture-of-experts model with 2.74 trillion total parameters, 66 billion active parameters, and a 1-million-token context window.",
+      "features": [
+        "Multimodal",
+        "2.74T parameters",
+        "66B active",
+        "1M context"
+      ],
+      "evidence": "Natively multimodal with 2.74 trillion total parameters, 66 billion active parameters per token, and a 1-million-token context window, it is the most intelligent model we have ever trained.",
+      "source_url": "https://www.minimax.io/blog/m4"
+    },
     {
       "id": "2026-12-04-alibaba-qwen4-35b-a3b",
       "date": "2026-12-04",
@@ -107,6 +125,24 @@
       ],
       "evidence": "The Interactions API now supports system_input steps (v1beta). Send new system instructions or update function tools (added_tools and removed_tools) mid-conversation without invalidating the prompt cache. Mid-conversation system instructions work with Gemini 4 models",
       "source_url": "https://aistudio.google.com/docs/changelog"
+    },
+    {
+      "id": "2026-12-02-mistral-ai-glm-5-4-on-mistral-cloud",
+      "date": "2026-12-02",
+      "added": "2026-12-06",
+      "name": "GLM-5.4 on Mistral Cloud",
+      "provider": "Mistral AI",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Mistral Cloud added support for Z.ai's GLM-5.4 model featuring the Loop Transformer architecture, image inputs, and a 1M-token context window.",
+      "features": [
+        "Coding",
+        "1M context",
+        "Loop Transformer",
+        "Vision"
+      ],
+      "evidence": "GLM-5.4, the new flagship coding and agentic model from Z.ai, joins Mistral Cloud on day zero... GLM-5.4 is the first model built on Z.ai's Loop Transformer architecture... with a context window of up to 1M tokens",
+      "source_url": "https://mistral.ai/news/glm-5-4/"
     },
     {
       "id": "2026-12-02-allen-institute-for-ai-molmoweb-2",
@@ -301,6 +337,24 @@
       ],
       "evidence": "Amazon Bedrock Managed Agents for OpenAI is available in public preview to help teams build agents that maintain context across longer tasks... We're also bringing OpenAI models to customers' own data centers through Amazon Bedrock via AWS AI Factories.",
       "source_url": "https://openai.com/index/openai-aws-reinvent-2026/"
+    },
+    {
+      "id": "2026-12-01-soket-ai-eka-1",
+      "date": "2026-12-01",
+      "added": "2026-12-06",
+      "name": "EKA-1",
+      "provider": "Soket AI",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "EKA-1 is an open hybrid MoE model with 26.3 billion parameters, 3.6 billion active parameters, and a 64K-token context window.",
+      "features": [
+        "Hybrid MoE",
+        "64K context",
+        "Open weights",
+        "Mamba-2"
+      ],
+      "evidence": "It is a Hybrid MoE model with 26.3B total parameters, of which 3.6B are active per token... It runs efficiently with a 64K-token context window",
+      "source_url": "https://huggingface.co/soketlabs/EKA-1"
     },
     {
       "id": "2026-12-01-amazon-web-services-amazon-bedrock-agentcore-strands-box-support",
@@ -660,6 +714,60 @@
       ],
       "evidence": "Volcano Engine documents multilingual speech synthesis and inline tags that change local emotion, speaking style, and nonverbal sounds such as laughter or sighs.",
       "source_url": "https://docs.volcengine.com/docs/doubao-voice/product-overview-13?lang=zh"
+    },
+    {
+      "id": "2026-11-30-alibaba-qwen-audio-3-1-live",
+      "date": "2026-11-30",
+      "added": "2026-12-06",
+      "name": "Qwen-Audio-3.1-Live",
+      "provider": "Alibaba",
+      "kind": "model",
+      "status": "available",
+      "summary": "Qwen-Audio-3.1-Live is a real-time full-duplex voice model that maintains active spoken interaction while backend systems execute tasks.",
+      "features": [
+        "Voice",
+        "Full-duplex",
+        "Audio",
+        "Function calling"
+      ],
+      "evidence": "Qwen-Audio-3.1-Live supports real-time, full-duplex voice conversations. While the application or backend model processes tasks, the voice model can continue interacting with the user and speaking task updates and results.",
+      "source_url": "https://www.qwencloud.com/models/qwen-audio-3.1-live?region=ap-southeast-1"
+    },
+    {
+      "id": "2026-11-30-ibm-granite-docling-v2-2b",
+      "date": "2026-11-30",
+      "added": "2026-12-06",
+      "name": "Granite Docling V2 2B",
+      "provider": "IBM",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Granite Docling V2 2B is an open vision-language model converting page images into structured DocLang markup recording layout, tables, and text.",
+      "features": [
+        "Vision-language",
+        "DocLang",
+        "Open weights",
+        "Document parsing"
+      ],
+      "evidence": "Granite Docling V2 2B is a compact vision-language model that converts a page image into DocLang, a markup language that records each element's type, position and reading order along with its content.",
+      "source_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
+    },
+    {
+      "id": "2026-11-30-mistral-ai-clipstral",
+      "date": "2026-11-30",
+      "added": "2026-12-06",
+      "name": "Clipstral",
+      "provider": "Mistral AI",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Clipstral is an open-weight 1.24B-parameter dual encoder embedding images, video clips, and multilingual text into a shared 1,024-dimensional vector space.",
+      "features": [
+        "Embeddings",
+        "Multimodal",
+        "Open weights",
+        "1.24B parameters"
+      ],
+      "evidence": "Mistral Multimodal Embed (codename Clipstral) is a 1.24B-parameter open-weight dual encoder that embeds images, videos and multilingual text into one shared 1,024-dimensional space.",
+      "source_url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
     },
     {
       "id": "2026-11-30-infix-infix-v1-base",

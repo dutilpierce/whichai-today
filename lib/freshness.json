@@ -1,12 +1,12 @@
 {
   "pages": {
     "/": {
-      "changed": "2026-12-05",
-      "hash": "8a5efdbe6d691b90"
+      "changed": "2026-12-06",
+      "hash": "094793fcee509c8e"
     },
     "/releases": {
-      "changed": "2026-12-05",
-      "hash": "edd07358f56d5352"
+      "changed": "2026-12-06",
+      "hash": "b569d10f3dce8efb"
     },
     "/blog/ai-news-week-48-2026": {
       "changed": "2026-12-02",
@@ -244,6 +244,10 @@
       "changed": "2026-11-30",
       "hash": "a3f5273eb41eda64"
     },
+    "/releases/2026-12-04-minimax-minimax-m4": {
+      "changed": "2026-12-06",
+      "hash": "383fb8b3d2c94dc4"
+    },
     "/releases/2026-12-04-alibaba-qwen4-35b-a3b": {
       "changed": "2026-12-05",
       "hash": "0911fe6dd47b6e2d"
@@ -280,6 +284,10 @@
       "changed": "2026-12-05",
       "hash": "9e24a5db7790ba49"
     },
+    "/releases/2026-12-01-soket-ai-eka-1": {
+      "changed": "2026-12-06",
+      "hash": "a4883bcf8dcb1679"
+    },
     "/releases/2026-12-01-mistral-ai-voxtral-transcribe-3": {
       "changed": "2026-12-05",
       "hash": "cf3c0f2c7e08196a"
@@ -315,6 +323,18 @@
     "/releases/2026-12-01-bytedance-doubao-seed-tts-3-0": {
       "changed": "2026-12-01",
       "hash": "caf1aece742adcda"
+    },
+    "/releases/2026-11-30-alibaba-qwen-audio-3-1-live": {
+      "changed": "2026-12-06",
+      "hash": "732389bfcc9afde0"
+    },
+    "/releases/2026-11-30-ibm-granite-docling-v2-2b": {
+      "changed": "2026-12-06",
+      "hash": "9219fe7df666cf39"
+    },
+    "/releases/2026-11-30-mistral-ai-clipstral": {
+      "changed": "2026-12-06",
+      "hash": "13b8d9855174b4e9"
     },
     "/releases/2026-11-30-infix-infix-v1-base": {
       "changed": "2026-12-05",
