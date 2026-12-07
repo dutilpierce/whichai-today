@@ -68,7 +68,7 @@ function visibleRelease(entry) {
   return next;
 }
 
-export function buildPayloads({ models, history, providers, archive, tasks, files, held, guides, audiences, picker, apps, releases, site, blog }) {
+export function buildPayloads({ models, history, providers, archive, tasks, files, held, guides, audiences, picker, apps, releases, site, blog, taskGuides }) {
   const skip = new Set(held?.pages ?? []);
   const pages = {};
   const categories = Object.values(models.categories);
@@ -198,7 +198,8 @@ export function buildPayloads({ models, history, providers, archive, tasks, file
 
   for (const task of tasks?.tasks ?? []) {
     const category = categories.find((item) => item.slug === task.category);
-    put(`/tasks/${task.slug}`, { task, category: category?.slug ?? null });
+    const guide = taskGuides?.guides?.[task.slug];
+    put(`/tasks/${task.slug}`, guide ? { task, category: category?.slug ?? null, guide } : { task, category: category?.slug ?? null });
   }
   if ((tasks?.tasks ?? []).length) put("/tasks", tasks.tasks.map((task) => task.slug));
 
@@ -285,6 +286,7 @@ async function main() {
   const archive = (await readJson(new URL("lib/archive.json", ROOT))) ?? { models: [] };
   const held = (await readJson(new URL("lib/held.json", ROOT))) ?? { pages: [] };
   const tasks = await readJson(new URL("lib/tasks.json", ROOT));
+  const taskGuides = await readJson(new URL("lib/task-guides.json", ROOT));
   const files = {};
   for (const [path, relative] of Object.entries(STATIC_PAGES)) {
     try {
@@ -305,7 +307,7 @@ async function main() {
   const releases = (await readJson(new URL("lib/releases.json", ROOT))) ?? { entries: [] };
   const site = await readJson(new URL("lib/site.json", ROOT));
   const blog = (await readJson(new URL("lib/blog.json", ROOT))) ?? { posts: [] };
-  const payloads = buildPayloads({ models, history, providers, archive, tasks, files, held, guides, audiences, picker, apps, releases, site, blog });
+  const payloads = buildPayloads({ models, history, providers, archive, tasks, files, held, guides, audiences, picker, apps, releases, site, blog, taskGuides });
   const existing = (await readJson(FRESHNESS)) ?? { pages: {} };
   const today = [models.last_updated, releases.last_checked, blog.posts[0]?.updated]
     .filter(Boolean)

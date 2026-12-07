@@ -712,6 +712,14 @@ try {
   add("site", checkFreshness(Object.keys(payloads), freshness, today));
   if (tasks) add("site", checkTasks(tasks, models, providers));
   if (guides) add("site", checkGuides(guides, tasks));
+  // A written guide is what lets a task page into the index, so it must belong to a ranked task.
+  const taskGuides = JSON.parse(await readFile(new URL("../lib/task-guides.json", import.meta.url), "utf8"));
+  add(
+    "site",
+    Object.keys(taskGuides.guides)
+      .filter((slug) => !(tasks?.tasks ?? []).some((task) => task.slug === slug && task.category))
+      .map((slug) => `task guide ${slug} has no ranked task`),
+  );
 } catch (error) {
   add("site", [error instanceof Error ? error.message : "freshness.json is missing"]);
 }

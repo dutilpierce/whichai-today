@@ -6,15 +6,16 @@
 // Google's November 2026 core update (Nov 10-24) took the site from a few impressions a day to none. It hit
 // look-alike pages hardest. Measured on Dec 2: about 90% of each task page's text was the same ranking cards
 // its category page shows, and the ChatGPT/Claude/Gemini matchups were over 90% the same as each other.
+import { taskGuide } from "./task-guides";
+
 export const NOT_INDEXED = { index: false, follow: true } as const;
 
 /**
  * Task pages add a tip and a prompt on top of their category's ranking cards, so the category page is the one to
- * index. Add a task's slug here only once it has guidance of its own that the category page doesn't repeat.
+ * index. A task is indexed once it has a written guide of its own (lib/task-guides.json).
  */
-const INDEXED_TASKS = new Set<string>([]);
 export const taskIndexed = (task: { slug: string; category: string }) =>
-  task.category !== "" && INDEXED_TASKS.has(task.slug);
+  task.category !== "" && taskGuide(task.slug) !== null;
 
 /** App matchups are built from the same app facts and differ by a line or two. Same rule: add a slug once it doesn't. */
 const INDEXED_PAIRS = new Set<string>([]);
