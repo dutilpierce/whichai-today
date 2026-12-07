@@ -1,8 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "ignoreCommand": "node scripts/vercel-ignore.mjs",
   "schedules": {
     "watchdog": {
-      "schedule": "7 * * * *",
+      "schedule": "7 12 * * *",
       "path": "/api/cron/watchdog",
       "requestMethod": "GET"
     }

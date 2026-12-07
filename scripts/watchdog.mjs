@@ -28,9 +28,9 @@ export const JOBS = [
 
 const hoursSince = (now, iso) => (iso ? (now - new Date(iso).getTime()) / HOUR : Infinity);
 
-// Vercel starts this watchdog hourly as "Watchdog (vercel)" (app/api/cron/watchdog). If those runs
+// Vercel starts this watchdog once a day as "Watchdog (vercel)" (app/api/cron/watchdog). If those runs
 // stop, its token has likely expired or been revoked. Nothing to report if it was never set up.
-export const BACKUP_SILENT_HOURS = 24;
+export const BACKUP_SILENT_HOURS = 50;
 
 /** runs: recent watchdog runs, newest first, as { display_title, created_at }. */
 export function backupAlert(now, runs) {
@@ -117,8 +117,12 @@ function selfCheck() {
     backupAlert(now, [run("Watchdog (schedule)", "2026-11-26T11:37:00Z"), run("Watchdog (vercel)", "2026-11-26T11:07:00Z")]) === null,
     "a recent Vercel run is fine",
   );
-  const silent = backupAlert(now, [run("Watchdog (schedule)", "2026-11-26T11:37:00Z"), run("Watchdog (vercel)", "2026-11-25T08:07:00Z")]);
-  assert(silent?.includes("2026-11-25 08:07"), "a Vercel backup silent for over a day is reported");
+  assert(
+    backupAlert(now, [run("Watchdog (schedule)", "2026-11-26T11:37:00Z"), run("Watchdog (vercel)", "2026-11-25T08:07:00Z")]) === null,
+    "a daily backup that ran yesterday is fine",
+  );
+  const silent = backupAlert(now, [run("Watchdog (schedule)", "2026-11-26T11:37:00Z"), run("Watchdog (vercel)", "2026-11-24T08:07:00Z")]);
+  assert(silent?.includes("2026-11-24 08:07"), "a Vercel backup silent for over two days is reported");
   console.log("watchdog self-check ok");
 }
 
