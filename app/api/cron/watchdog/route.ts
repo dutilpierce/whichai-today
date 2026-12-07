@@ -1,7 +1,7 @@
 // Backup timer for the GitHub watchdog. GitHub runs scheduled workflows hours late and skips
-// many hourly runs, so Vercel's schedule (vercel.json) calls this route every hour and it starts
-// the watchdog workflow. The watchdog decides whether any data job needs a restart; this route
-// makes no AI calls and changes no data.
+// many hourly runs, so Vercel's schedule (vercel.json) calls this route once a day, the most the free Hobby plan
+// allows, and it starts the watchdog workflow. The watchdog decides whether any data job needs a restart; this
+// route makes no AI calls and changes no data.
 // Env (set in Vercel, never in code): CRON_SECRET, which Vercel sends as a Bearer token on
 // scheduled calls, and GITHUB_DISPATCH_TOKEN, a fine-grained GitHub token limited to this repo
 // with Actions read and write.
