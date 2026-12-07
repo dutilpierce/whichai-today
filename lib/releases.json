@@ -1,6 +1,24 @@
 {
-  "last_checked": "2026-12-06T18:45:58Z",
+  "last_checked": "2026-12-07T03:33:03Z",
   "entries": [
+    {
+      "id": "2026-12-04-multiverse-computing-ash",
+      "date": "2026-12-04",
+      "added": "2026-12-07",
+      "name": "Ash",
+      "provider": "Multiverse Computing",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Multiverse Computing released Ash, a compact open-weight vision-language-action robotics model compressed from π0.5 using CompactifAI to run on edge hardware.",
+      "features": [
+        "Robotics",
+        "VLA",
+        "Edge AI",
+        "Open weights"
+      ],
+      "evidence": "Ash, a compact VLA built by applying our CompactifAI technology to π0.5, one of the leading open-source robotic models pioneered by Physical Intelligence. It comes in two versions, Ash-Droid and Ash-Libero, both about 60% smaller than the original.",
+      "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+    },
     {
       "id": "2026-12-04-amazon-chronos-3",
       "date": "2026-12-04",
