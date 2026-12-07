@@ -1,6 +1,42 @@
 {
-  "last_checked": "2026-12-07T03:33:03Z",
+  "last_checked": "2026-12-07T23:51:09Z",
   "entries": [
+    {
+      "id": "2026-12-07-cohere-cohere-transcribe-2-0",
+      "date": "2026-12-07",
+      "added": "2026-12-07",
+      "name": "Cohere Transcribe 2.0",
+      "provider": "Cohere",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "An open-weight 2B speech recognition model for 14 languages with word timestamps, language detection, and verbatim or clean transcription modes.",
+      "features": [
+        "Speech recognition",
+        "14 languages",
+        "Word timestamps",
+        "Open weights"
+      ],
+      "evidence": "Cohere Transcribe 2 is an open-weight 2B-parameter speech recognition (ASR) model for 14 languages... It adds word-level timestamps, detects the spoken language, and can produce either verbatim (as spoken) or clean transcripts.",
+      "source_url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+    },
+    {
+      "id": "2026-12-07-inclusionai-ling-3-2-flash",
+      "date": "2026-12-07",
+      "added": "2026-12-07",
+      "name": "Ling-3.2-flash",
+      "provider": "inclusionAI",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "An open multimodal mixture-of-experts model featuring 560B total parameters and 25B active per token across a 1M-token context window.",
+      "features": [
+        "Multimodal",
+        "MoE",
+        "1M context",
+        "Open weights"
+      ],
+      "evidence": "We introduce Ling-3.2-flash, a native multimodal mixture-of-experts model with 560B total parameters and 25B active per token. It supports text, image, and video inputs in a 1M-token context window.",
+      "source_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+    },
     {
       "id": "2026-12-04-multiverse-computing-ash",
       "date": "2026-12-04",
@@ -18,6 +54,24 @@
       ],
       "evidence": "Ash, a compact VLA built by applying our CompactifAI technology to π0.5, one of the leading open-source robotic models pioneered by Physical Intelligence. It comes in two versions, Ash-Droid and Ash-Libero, both about 60% smaller than the original.",
       "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+    },
+    {
+      "id": "2026-12-04-vidraft-darwin-35b-coldweight",
+      "date": "2026-12-04",
+      "added": "2026-12-07",
+      "name": "Darwin-35B-ColdWeight",
+      "provider": "VIDraft",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "An open 35B reasoning mixture-of-experts model activating 3B parameters per token with a 262K context window under Apache 2.0.",
+      "features": [
+        "MoE",
+        "Reasoning",
+        "262K context",
+        "Open weights"
+      ],
+      "evidence": "The reasoning core is a 34.66B-parameter MoE with about 3B active parameters per token, a 262,144-token context and Apache-2.0 weights.",
+      "source_url": "https://huggingface.co/FINAL-Bench/Darwin-35B-ColdWeight"
     },
     {
       "id": "2026-12-04-amazon-chronos-3",
@@ -72,6 +126,60 @@
       ],
       "evidence": "Multimodal MoE with 256 routed experts, ~35B parameters with ~3.8B active, plus ~20.5B per-layer n-gram embeddings. · Modalities & Context: Native text, image, and video inputs → text output, with a 1M token native context window.",
       "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "2026-12-03-black-forest-labs-flux-3-1-image",
+      "date": "2026-12-03",
+      "added": "2026-12-07",
+      "name": "FLUX 3.1 Image",
+      "provider": "Black Forest Labs",
+      "kind": "model",
+      "status": "available",
+      "summary": "A fast image generation and editing model generating 1 MP images in three seconds and scaling up to 16 MP resolution.",
+      "features": [
+        "Image generation",
+        "Image editing",
+        "Up to 16 MP",
+        "Fast generation"
+      ],
+      "evidence": "Generate and edit images in 3 seconds... It generates at resolutions from 1 MP in 3 seconds to 16 MP in under 15 seconds.",
+      "source_url": "https://bfl.ai/blog/flux-3-1"
+    },
+    {
+      "id": "2026-12-03-microsoft-mai-transcribe-2-5",
+      "date": "2026-12-03",
+      "added": "2026-12-07",
+      "name": "MAI-Transcribe-2.5",
+      "provider": "Microsoft",
+      "kind": "model",
+      "status": "preview",
+      "summary": "A multilingual speech recognition model supporting 65 languages, up to 10,000 keyword biases, and speaker diarization with word-level timestamps.",
+      "features": [
+        "Speech-to-text",
+        "65 languages",
+        "Speaker diarization",
+        "Word timestamps"
+      ],
+      "evidence": "MAI-Transcribe-2.5 is now in public preview. It is our most accurate and fastest transcription model to date, with 65 languages, up to 10,000 bias keywords",
+      "source_url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746"
+    },
+    {
+      "id": "2026-12-03-tencent-hy-embodied-apexio-1-0",
+      "date": "2026-12-03",
+      "added": "2026-12-07",
+      "name": "Hy-Embodied-Apexio-1.0",
+      "provider": "Tencent",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "An open-source embodied AI architecture decoupling an on-demand cognition tier from an always-on perception-action core for robotics.",
+      "features": [
+        "Embodied AI",
+        "Robotics",
+        "Open weights",
+        "MoT architecture"
+      ],
+      "evidence": "Hy-Embodied-Apexio-1.0, a stratified embodied architecture for continuous autonomy that decouples an on-demand cognition tier from an always-on perception–action (PerAction) core",
+      "source_url": "https://github.com/Tencent-Hunyuan/Hy-Embodied-Apexio-1.0"
     },
     {
       "id": "2026-12-03-allen-institute-for-ai-molmo-3",
@@ -161,6 +269,42 @@
       ],
       "evidence": "The Interactions API now supports system_input steps (v1beta). Send new system instructions or update function tools (added_tools and removed_tools) mid-conversation without invalidating the prompt cache. Mid-conversation system instructions work with Gemini 4 models",
       "source_url": "https://aistudio.google.com/docs/changelog"
+    },
+    {
+      "id": "2026-12-02-openeurollm-prelude-9b",
+      "date": "2026-12-02",
+      "added": "2026-12-07",
+      "name": "Prelude 9B",
+      "provider": "OpenEuroLLM",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "A dense 9.095B base language model trained on approximately 10 trillion tokens across 35 European languages under Apache 2.0.",
+      "features": [
+        "Dense LLM",
+        "9B parameters",
+        "35 languages",
+        "Open weights"
+      ],
+      "evidence": "Prelude 9B, the first official model from the OpenEuroLLM consortium: a dense, text-only base model... 9.095B parameters... ~10T training tokens... 35 languages... Apache 2.0",
+      "source_url": "https://openeurollm.eu/blog/prelude-announcement"
+    },
+    {
+      "id": "2026-12-02-xiaomi-xiaomi-robotics-u1",
+      "date": "2026-12-02",
+      "added": "2026-12-07",
+      "name": "Xiaomi-Robotics-U1",
+      "provider": "Xiaomi",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "A 34B autoregressive model that generates and edits multi-view observations across a robot's head and wrist cameras from natural language instructions.",
+      "features": [
+        "Embodied AI",
+        "Multi-view editing",
+        "34B parameters",
+        "Open weights"
+      ],
+      "evidence": "Xiaomi-Robotics-U1 is a 34B pure autoregressive model that generates and edits the multi-view observations of a robot: the head camera and both wrist cameras.",
+      "source_url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-U1"
     },
     {
       "id": "2026-12-02-mistral-ai-glm-5-4-on-mistral-cloud",

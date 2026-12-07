@@ -2,11 +2,11 @@
   "pages": {
     "/": {
       "changed": "2026-12-07",
-      "hash": "924106cf9333ad90"
+      "hash": "308c68920d198b91"
     },
     "/releases": {
       "changed": "2026-12-07",
-      "hash": "450558357d1c9c82"
+      "hash": "aac72ef15d6a43e0"
     },
     "/blog/ai-news-week-48-2026": {
       "changed": "2026-12-02",
@@ -244,9 +244,21 @@
       "changed": "2026-11-30",
       "hash": "a3f5273eb41eda64"
     },
+    "/releases/2026-12-07-cohere-cohere-transcribe-2-0": {
+      "changed": "2026-12-07",
+      "hash": "e7903b9b78076d47"
+    },
+    "/releases/2026-12-07-inclusionai-ling-3-2-flash": {
+      "changed": "2026-12-07",
+      "hash": "e46f21b5fcea2ce0"
+    },
     "/releases/2026-12-04-multiverse-computing-ash": {
       "changed": "2026-12-07",
       "hash": "38ba5d708d6d0452"
+    },
+    "/releases/2026-12-04-vidraft-darwin-35b-coldweight": {
+      "changed": "2026-12-07",
+      "hash": "7194c216fdeb706a"
     },
     "/releases/2026-12-04-amazon-chronos-3": {
       "changed": "2026-12-06",
@@ -259,6 +271,18 @@
     "/releases/2026-12-04-alibaba-qwen4-35b-a3b": {
       "changed": "2026-12-05",
       "hash": "0911fe6dd47b6e2d"
+    },
+    "/releases/2026-12-03-black-forest-labs-flux-3-1-image": {
+      "changed": "2026-12-07",
+      "hash": "3a3094cbc27b7223"
+    },
+    "/releases/2026-12-03-microsoft-mai-transcribe-2-5": {
+      "changed": "2026-12-07",
+      "hash": "e76a31e4da0cdac7"
+    },
+    "/releases/2026-12-03-tencent-hy-embodied-apexio-1-0": {
+      "changed": "2026-12-07",
+      "hash": "b0f3989c9c7330d9"
     },
     "/releases/2026-12-03-allen-institute-for-ai-molmo-3": {
       "changed": "2026-12-05",
@@ -275,6 +299,14 @@
     "/releases/2026-12-03-salesforce-sov-omni-1-mini": {
       "changed": "2026-12-05",
       "hash": "d7c012a9647f2f99"
+    },
+    "/releases/2026-12-02-openeurollm-prelude-9b": {
+      "changed": "2026-12-07",
+      "hash": "353dd88e076b5e30"
+    },
+    "/releases/2026-12-02-xiaomi-xiaomi-robotics-u1": {
+      "changed": "2026-12-07",
+      "hash": "414b6495f5a0a199"
     },
     "/releases/2026-12-02-allen-institute-for-ai-molmoweb-2": {
       "changed": "2026-12-05",
