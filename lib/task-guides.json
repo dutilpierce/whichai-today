@@ -1,0 +1,243 @@
+{
+  "guides": {
+    "explain-a-mortgage": {
+      "updated": "2026-12-06",
+      "intro": [
+        "A chat assistant is good at one part of getting a mortgage: turning the lender's paperwork into plain language and a list of questions. It is bad at the part people most want from it, which is telling you whether to sign. It cannot see your full finances, it does not know today's rates unless it searches, and it can get a payment calculation wrong while sounding sure.",
+        "So use it as a translator and a checklist writer. The lender's documents and your own calculator stay the final word."
+      ],
+      "sections": [
+        {
+          "heading": "What to give the assistant",
+          "paragraphs": [
+            "In the US, the two documents that matter are the Loan Estimate, which lenders must send within three business days of your application, and the Closing Disclosure, which you get at least three business days before closing. Other countries have their own standard key-facts sheet. Paste or upload the one you have, not a summary from memory."
+          ],
+          "list": [
+            "Remove your name, address, loan number, and any account or ID numbers first. The assistant does not need them to explain the terms.",
+            "Add the two or three things it cannot see: how long you expect to keep the home, whether you could handle a higher payment later, and what you have saved for closing.",
+            "If you have two offers, give both in the same chat, labeled Offer A and Offer B."
+          ]
+        },
+        {
+          "heading": "The terms worth asking about",
+          "paragraphs": [
+            "These are the words that change what you pay. Ask the assistant to find each one in your document and say what it means for you, with the page and line it came from."
+          ],
+          "list": [
+            "Interest rate and APR. The rate sets your monthly payment. The APR folds in some fees, such as points and origination charges, so it is the better number for comparing two offers with the same term.",
+            "Points. A discount point is an upfront fee of one percent of the loan amount, paid to lower the rate. It only pays off if you keep the loan long enough.",
+            "Fixed or adjustable. On an adjustable loan such as a 5/6 ARM, the rate is fixed for five years and then can change every six months. Ask for the caps: how much it can rise at the first change, at each later change, and over the life of the loan.",
+            "Mortgage insurance. Conventional loans usually carry private mortgage insurance when the down payment is under twenty percent. Ask when it can be removed.",
+            "Escrow. Many lenders collect property tax and homeowners insurance with your payment. Your total monthly cost is higher than principal and interest alone.",
+            "Prepayment penalty and balloon payment. The Loan Estimate says yes or no to each on its first page. Either one is worth a direct question to the lender."
+          ]
+        },
+        {
+          "heading": "Check the math yourself",
+          "paragraphs": [
+            "Ask the assistant to show the formula and the inputs, not just the answer, then check the result with a mortgage calculator or a spreadsheet. A worked example you can test it on: a $300,000 loan at 6.5% fixed for 30 years has a principal and interest payment of $1,896.20 a month. Over 30 years that is about $682,633 in payments, of which about $382,633 is interest.",
+            "Points are where the math matters most. Say one point, $3,000 on that loan, lowers the rate to 6.25%. The payment drops to $1,847.15, which saves $49.05 a month. It takes about 61 months, a little over five years, for the savings to cover the fee. If you expect to sell or refinance sooner, the point costs you money. An assistant that gets this right should show the same break-even idea."
+          ]
+        },
+        {
+          "heading": "Where an assistant goes wrong",
+          "list": [
+            "It quotes rates. Unless it searched the web in that chat and shows the source, a rate it mentions is from its training data and may be months old.",
+            "It answers a question you did not ask. If you ask which offer is better, it will pick one using only what you pasted. Ask what to compare and what to ask the lender instead.",
+            "It fills gaps. If a fee is not on the page, it may assume a typical amount. Ask it to say 'not in the document' rather than guess.",
+            "It mixes up countries. Rules on disclosures, insurance, and penalties differ. Tell it where the home is."
+          ]
+        },
+        {
+          "heading": "Questions to bring to the lender",
+          "paragraphs": [
+            "End every session by asking the assistant for a short list of questions for the lender, based only on your document. Good ones are specific: which fees can change before closing, when the rate lock expires and what an extension costs, what happens to the payment at the first adjustment, and what it would take to remove mortgage insurance. The lender's written answer, not the chat, is what you rely on."
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Explain the document",
+          "text": "I am attaching a mortgage Loan Estimate with personal details removed. Explain each term in plain language, in the order it appears. For each, quote the line you are reading. If something I would expect is missing, say 'not in the document' instead of guessing. Do not tell me whether to take the loan."
+        },
+        {
+          "label": "Compare two offers",
+          "text": "Here are two mortgage offers, labeled A and B. Make a table of the rate, APR, points, lender fees, cash to close, and monthly payment including escrow. Then list the differences that would matter if I keep the loan for [number] years. Show any calculation with its formula. Do not pick one for me."
+        },
+        {
+          "label": "Questions for the lender",
+          "text": "Based only on this document, write the ten most useful questions to ask my lender before I sign, starting with anything that could change my payment or my cash to close."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Is it safe to upload a mortgage document to an AI chat?",
+          "answer": "Remove your name, address, loan number, and account or ID numbers first. Then check whether the app uses your chats for training and turn that off if you can. The terms and fees are what the assistant needs, not your identity."
+        },
+        {
+          "question": "Can an AI tell me if a mortgage rate is good?",
+          "answer": "Only if it searches current rates in that chat and shows its sources, and even then it cannot see your credit or the lender's fees. Use it to understand the offer, and compare real quotes from several lenders."
+        },
+        {
+          "question": "Which number should I use to compare two mortgage offers?",
+          "answer": "Compare the APR for offers with the same term, then the cash to close and the monthly payment including escrow. Points and fees only make sense against how long you expect to keep the loan."
+        }
+      ]
+    },
+    "compare-a-loan": {
+      "updated": "2026-12-06",
+      "intro": [
+        "Most people compare loans by the monthly payment, and that is the number lenders and car dealers are happiest to talk about. An AI assistant is useful here because it will patiently lay several offers side by side and add up what each one costs in total. It is not useful for finding the best rate today unless it searches the web and shows where each number came from.",
+        "This works for personal loans, car loans, and other fixed-payment loans. For a home loan, see the mortgage guide."
+      ],
+      "sections": [
+        {
+          "heading": "Collect the same facts for every offer",
+          "paragraphs": [
+            "An offer is only comparable if you have the same details for each one. Ask each lender, or read the offer, for these and paste them into the chat. Leave out your name, account numbers, and anything that identifies you."
+          ],
+          "list": [
+            "The amount you borrow and the amount you actually receive. An origination fee taken out of the loan means you get less than you owe.",
+            "The APR, which includes required fees, and whether the rate is fixed or can change.",
+            "The term in months and the monthly payment.",
+            "Any fee to pay the loan off early, late fees, and any required add-ons.",
+            "For car loans, the price of the car on its own, separate from the financing. Dealers sometimes trade a lower rate for a higher price or for add-ons such as extended warranties and GAP coverage."
+          ]
+        },
+        {
+          "heading": "Total cost beats the monthly payment",
+          "paragraphs": [
+            "Ask the assistant to work out the total of all payments plus any upfront fees for each offer, and to show the formula. Here is an example you can use to test it. On a $20,000 car loan:",
+            "At 7% for 36 months the payment is $617.54 and you pay $22,231.51 in total, or $2,231.51 in interest. At 6.5% for 60 months the payment drops to $391.32, but you pay $23,479.38 in total, or $3,479.38 in interest. The offer with the lower rate and the lower payment costs about $1,248 more, because you borrow the money for two more years.",
+            "Neither answer is wrong. The longer loan may be the right choice if the lower payment keeps your budget safe. The point is to see the trade before you sign, not after."
+          ]
+        },
+        {
+          "heading": "Shop without hurting your credit",
+          "paragraphs": [
+            "Many lenders offer prequalification with a soft credit check, which does not affect your score. A full application usually means a hard inquiry. In the US, credit scoring models treat several car or mortgage inquiries within a short shopping window, often 14 to 45 days depending on the model, much like a single inquiry. Rules differ for other loan types and other countries, so ask the lender which check it uses before you apply."
+          ]
+        },
+        {
+          "heading": "Where an assistant goes wrong",
+          "list": [
+            "It picks a winner from partial facts. If one offer is missing its fees, the assistant may compare it as if there were none. Ask it to list what is missing for each offer first.",
+            "It quotes rates from memory. A rate it gives without a linked source may be out of date.",
+            "It does the arithmetic in its head. Ask for the formula and check one result with a loan calculator.",
+            "It ignores your situation. It does not know your job security or savings unless you say so, and it should not be the one deciding how much risk you take."
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Build the comparison table",
+          "text": "Here are [number] loan offers, labeled A, B, and C, with personal details removed. First list anything missing from each offer that I need to ask the lender. Then make a table with the amount borrowed, amount received, APR, term, monthly payment, total of payments, and total cost including fees. Show the formula you used. Do not tell me which loan to take."
+        },
+        {
+          "label": "Check a dealer offer",
+          "text": "A car dealer offered me this financing. List every number in the offer, separate the price of the car from the cost of the loan and any add-ons, and write the questions I should ask before I sign."
+        },
+        {
+          "label": "Questions for the lender",
+          "text": "Write the questions I should ask a lender to compare this loan fairly with others: fees taken from the loan, early payoff charges, whether the rate can change, and what type of credit check the application uses."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Can AI compare loans for me?",
+          "answer": "It can line up offers you give it and add up the total cost of each, which is the comparison most people skip. It cannot see current rates or your credit unless you provide them, so get real quotes from lenders and treat the assistant's table as a worksheet."
+        },
+        {
+          "question": "Is the lowest APR always the cheapest loan?",
+          "answer": "Not when the terms differ. A lower APR over a longer term can cost more in total, because you pay interest for longer. Compare the total of payments plus fees for the same amount."
+        },
+        {
+          "question": "What should I not paste into an AI chat about a loan?",
+          "answer": "Your name, address, account numbers, and government ID numbers. The amounts, rates, terms, and fees are enough for a comparison."
+        }
+      ]
+    },
+    "linkedin-post": {
+      "updated": "2026-12-06",
+      "intro": [
+        "Readers on LinkedIn have learned to spot posts an AI wrote alone: a one-line hook, a story that sounds made up, a list of lessons, and a question at the end. The fix is not to avoid AI. It is to give the assistant the one thing it cannot invent, which is what actually happened to you or what you actually think, and to use it for structure and cutting rather than for ideas."
+      ],
+      "sections": [
+        {
+          "heading": "Start with your material, not a topic",
+          "paragraphs": [
+            "'Write a LinkedIn post about leadership' gets you a post anyone could have written. Instead, paste rough notes: the specific thing that happened, the number or detail that made it surprising, what you changed your mind about, and who you want to read it. Bullet points are fine. The assistant is good at turning messy notes into a clear order. It is bad at supplying the details that make a post worth reading."
+          ],
+          "list": [
+            "One point per post. If your notes have three points, ask the assistant which one is strongest and save the others.",
+            "Name the reader. A post for hiring managers and a post for new graduates should not read the same.",
+            "Keep real details real. Ask the assistant not to add any event, quote, or number that is not in your notes."
+          ]
+        },
+        {
+          "heading": "Let it interview you first",
+          "paragraphs": [
+            "If you only have a vague idea, ask the assistant to ask you questions before it writes anything, one at a time. Five questions about what happened and why it mattered usually produce better material than any draft. Answer in your own words, then ask it to draft from your answers."
+          ]
+        },
+        {
+          "heading": "Make the opening do the work",
+          "paragraphs": [
+            "Only the first two or three lines show in the feed before 'see more', so the opening decides whether anyone reads the rest. Ask for three different first lines and pick one yourself. Good openings state the specific thing plainly. Weak ones are a vague tease or a dramatic one-word line.",
+            "Posts can run to 3,000 characters, but most good ones are far shorter. Ask the assistant to cut the draft by a third, then read it out loud. Anything you would not say to a colleague goes."
+          ]
+        },
+        {
+          "heading": "Remove the parts that sound generated",
+          "list": [
+            "Stock openers such as 'I'm thrilled to announce' or 'In today's fast-paced world'.",
+            "Stories with no names, places, or numbers. If it really happened, one concrete detail makes it believable.",
+            "Long lists of lessons. One lesson you can defend beats five you cannot.",
+            "A wall of hashtags. Two or three relevant ones are plenty, and many good posts use none.",
+            "An engagement question bolted on at the end. Ask one only if you want the answers."
+          ]
+        },
+        {
+          "heading": "Make it sound like you",
+          "paragraphs": [
+            "Paste two or three posts or messages you wrote yourself and ask the assistant to match their sentence length and tone, then to point out any line in the draft that does not sound like the samples. Then edit by hand. The last pass should always be yours."
+          ]
+        },
+        {
+          "heading": "Keep work details private",
+          "paragraphs": [
+            "Posts about work often start from client names, internal numbers, or a colleague's mistake. Leave those out of the chat as well as the post if the app trains on your chats by default, and check with your employer before sharing anything that is not public."
+          ]
+        }
+      ],
+      "prompts": [
+        {
+          "label": "Interview me first",
+          "text": "I want to write a LinkedIn post for [reader]. Before you write anything, ask me five questions, one at a time, about what happened and why it matters. Then draft a post from my answers only."
+        },
+        {
+          "label": "Draft from my notes",
+          "text": "Here are my rough notes. Write a LinkedIn post of under 1,200 characters for [reader] that makes one point. Use only the facts in my notes and do not add any event, quote, or number. Give me three different opening lines to choose from. Use no more than two hashtags."
+        },
+        {
+          "label": "Make it sound like me",
+          "text": "Here are three things I wrote myself, then a draft. Rewrite the draft to match my sentence length and tone, cut it by a third, and list any line that still sounds unlike my samples."
+        }
+      ],
+      "faq": [
+        {
+          "question": "Can people tell a LinkedIn post was written with AI?",
+          "answer": "Often, when the assistant wrote it from a topic alone: generic stories, lists of lessons, and stock phrases give it away. Posts built from your own notes and edited by you read as yours."
+        },
+        {
+          "question": "How long should a LinkedIn post be?",
+          "answer": "LinkedIn allows up to 3,000 characters, but only the first few lines show before 'see more'. Most strong posts make one point in well under half the limit."
+        },
+        {
+          "question": "Which AI is best for LinkedIn posts?",
+          "answer": "Any of the top writing models can draft a good post if you give it real material. The picks on this page follow the writing rankings, which measure which model's writing people prefer, not how many likes a post gets."
+        }
+      ]
+    }
+  }
+}
