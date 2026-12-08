@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T12:00:00Z",
+  "last_updated": "2026-12-08T12:00:00Z",
   "categories": {
     "coding": {
       "display_name": "Coding & Software",
@@ -41,8 +41,8 @@
       "leader": {
         "name": "Claude Fable 5.2",
         "provider": "Anthropic",
-        "why": "Voters preferred its web apps most often, though its lead over Claude Opus is narrow.",
-        "benchmark_context": "LMArena Code (WebDev Overall), November 23, 2026: Fable scored 1,822 at xHigh effort, just ahead of Claude Opus 5.5 (Max) at 1,820.",
+        "why": "Voters preferred its web apps most often, sharing first place on the coding leaderboard with Claude Opus.",
+        "benchmark_context": "LMArena Code (WebDev Overall), December 4, 2026: Fable scored 1,818 at xHigh effort, tied for first with Claude Opus 5.5 (Max).",
         "direct_link": "https://claude.ai",
         "where_to_get": "In the Claude app, enable usage credits on Pro and select Fable 5.2, or select it on Max with included usage.",
         "access": "paid",
@@ -54,33 +54,33 @@
         "pick_if": "Pick this when you want the highest-rated model for turning a specification into a working web app.",
         "sources_agreeing": 1,
         "sources_checked": 1,
-        "primary_score": 1822,
-        "checked": "2026-12-03"
+        "primary_score": 1818,
+        "checked": "2026-12-08"
       },
       "runner_up": {
-        "name": "Gemini 4 Carbon",
-        "provider": "Google",
-        "why": "It is the highest-ranked non-Anthropic model for building web apps.",
-        "benchmark_context": "LMArena Code (WebDev Overall), November 23, 2026: Carbon scored 1,769 with High thinking, ranking fourth overall behind three Anthropic models.",
-        "direct_link": "https://gemini.google.com",
-        "where_to_get": "In the Gemini app on Google AI Ultra, select Carbon and set thinking to High to match the benchmark.",
+        "name": "GPT-6.2 Astra",
+        "provider": "OpenAI",
+        "why": "It is the highest-ranked non-Anthropic model for building and editing software applications.",
+        "benchmark_context": "LMArena Code (WebDev Overall), December 4, 2026: GPT-6.2 Astra scored 1,771 at Max effort, ranking fourth overall behind three Anthropic models.",
+        "direct_link": "https://chatgpt.com",
+        "where_to_get": "In ChatGPT Work or Codex, select GPT-6.2 Astra on a Plus or Pro plan.",
         "access": "paid",
-        "cost": "Google AI Ultra starts at $99.99/month in the United States.",
-        "free_tier": "No. The free Gemini app uses Auto and does not offer Carbon.",
-        "when_not": "Skip the Ultra upgrade if you only need occasional help with small code changes.",
+        "cost": "ChatGPT Plus is $20/month; Pro plans start at $100/month. Standard API pricing is $8 per million input and $40 per million output tokens.",
+        "free_tier": "No. Free ChatGPT does not include GPT-6.2 Astra.",
+        "when_not": "Skip it if you need an editor integration without using Codex or paying for API usage.",
         "starter_prompt": "Fix the stale search results in this React component and add a test for out-of-order responses.",
         "source_url": "https://arena.ai/leaderboard/code/webdev",
-        "pick_if": "Pick this when you want a second implementation from a different provider to compare with Claude’s.",
+        "pick_if": "Pick this when you want a top-tier alternative outside the Claude ecosystem to generate or refactor code.",
         "sources_agreeing": 1,
         "sources_checked": 1,
-        "primary_score": 1769,
-        "checked": "2026-12-03"
+        "primary_score": 1771,
+        "checked": "2026-12-08"
       },
       "open_source_pick": {
         "name": "Kimi K3.1 Pro",
         "provider": "Moonshot AI",
         "why": "It is the highest-ranked WebDev model with downloadable weights, so you can run it without sending code to a hosted service.",
-        "benchmark_context": "LMArena Code (WebDev Overall), November 23, 2026: Kimi scored 1,683 at Max effort, ranking seventeenth overall and first among models with downloadable weights.",
+        "benchmark_context": "LMArena Code (WebDev Overall), December 4, 2026: Kimi scored 1,683 at Max effort, ranking seventeenth overall and first among models with downloadable weights.",
         "direct_link": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
         "where_to_get": "Download Kimi K3.1 Pro from Moonshot AI on Hugging Face, or select K3.1 Pro in Kimi Code on Plus or higher.",
         "access": "free_limited",
@@ -93,7 +93,7 @@
         "sources_agreeing": 1,
         "sources_checked": 1,
         "primary_score": 1683,
-        "checked": "2026-12-03"
+        "checked": "2026-12-08"
       },
       "slug": "coding",
       "primary_signal": "LMArena Code",
@@ -154,7 +154,7 @@
         "name": "Claude Fable 5.1",
         "provider": "Anthropic",
         "why": "Superior reasoning and long-context performance make it the most reliable model for drafting and reviewing complex legal documents.",
-        "benchmark_context": "Vals LegalBench 88.5% (top-tier performance on dense legal analysis)",
+        "benchmark_context": "Vals LegalBench 88.51% (top-tier performance on dense legal analysis)",
         "direct_link": "https://claude.ai",
         "where_to_get": "Claude app, Pro plan, choose Fable 5.1.",
         "access": "paid",
@@ -163,11 +163,11 @@
         "when_not": "Do not use it as a substitute for professional legal judgment or advice.",
         "starter_prompt": "Analyze this contract for unusual indemnity clauses and summarize all key expiration dates.",
         "source_url": "https://www.vals.ai/benchmarks/legal_bench",
-        "pick_if": "Pick this for high-stakes drafting, deep-document review, and complex legal reasoning tasks.",
+        "pick_if": "Pick this when handling high-stakes drafting, deep-document review, or complex legal reasoning tasks.",
         "sources_agreeing": 1,
         "sources_checked": 1,
-        "primary_score": 88.5,
-        "checked": "2026-12-03"
+        "primary_score": 88.51,
+        "checked": "2026-12-08"
       },
       "runner_up": {
         "name": "Gemini 4 Argon",
@@ -177,7 +177,7 @@
         "direct_link": "https://aistudio.google.com/prompts/new_chat?model=gemini-4-argon",
         "where_to_get": "Open Google AI Studio, connect a paid Gemini API key, and select “Gemini 4 Argon.”",
         "access": "paid",
-        "cost": "Standard API pricing per million tokens: $2 input and $10 output through November 30, 2026; $4 input and $20 output starting December 1, 2026.",
+        "cost": "Standard API pricing is $4 per million input tokens and $20 per million output tokens.",
         "free_tier": "No. Argon is unavailable on the Gemini API free tier; paid output includes thinking tokens.",
         "when_not": "Avoid uploading privileged documents unless your organization has approved the service and its data terms.",
         "starter_prompt": "Compare these lease drafts and quote each change that shifts a cost, deadline, or obligation to the tenant.",
@@ -186,7 +186,7 @@
         "sources_agreeing": 1,
         "sources_checked": 1,
         "primary_score": 88.3,
-        "checked": "2026-12-03"
+        "checked": "2026-12-08"
       },
       "open_source_pick": {
         "name": "Kimi K3",
@@ -205,7 +205,7 @@
         "sources_agreeing": 1,
         "sources_checked": 1,
         "primary_score": 86.21,
-        "checked": "2026-12-03"
+        "checked": "2026-12-08"
       },
       "slug": "legal",
       "primary_signal": "Vals LegalBench",
@@ -213,11 +213,7 @@
         "Vals LegalBench",
         "LegalBench",
         "BigLaw Bench"
-      ],
-      "pending_leader": {
-        "name": "Claude Fable 5",
-        "since": "2026-11-30"
-      }
+      ]
     },
     "writing_creative": {
       "display_name": "Writing & Marketing",
@@ -283,7 +279,7 @@
         "sources_agreeing": 1,
         "sources_checked": 3,
         "primary_score": 1525,
-        "checked": "2026-12-03"
+        "checked": "2026-12-08"
       },
       "runner_up": {
         "name": "Gemini 4 Argon",
@@ -302,7 +298,7 @@
         "sources_agreeing": 1,
         "sources_checked": 3,
         "primary_score": 1521,
-        "checked": "2026-12-03"
+        "checked": "2026-12-08"
       },
       "open_source_pick": {
         "name": "Kimi K3",
@@ -321,7 +317,7 @@
         "sources_agreeing": 2,
         "sources_checked": 3,
         "primary_score": 1461,
-        "checked": "2026-12-03"
+        "checked": "2026-12-08"
       },
       "slug": "writing",
       "primary_signal": "LMArena Creative Writing",
@@ -391,7 +387,7 @@
         "sources_agreeing": 3,
         "sources_checked": 4,
         "primary_score": 74.3,
-        "checked": "2026-12-03"
+        "checked": "2026-12-08"
       },
       "runner_up": {
         "name": "GPT-6 Astra",
@@ -410,7 +406,7 @@
         "sources_agreeing": 2,
         "sources_checked": 4,
         "primary_score": 57.2,
-        "checked": "2026-12-03"
+        "checked": "2026-12-08"
       },
       "open_source_pick": {
         "name": "Kimi K3.1 Pro",
@@ -429,7 +425,7 @@
         "sources_agreeing": 2,
         "sources_checked": 4,
         "primary_score": 51.1,
-        "checked": "2026-12-03"
+        "checked": "2026-12-08"
       },
       "slug": "reasoning",
       "primary_signal": "Humanity's Last Exam",
@@ -481,7 +477,7 @@
         "sources_agreeing": 1,
         "sources_checked": 1,
         "primary_score": 412,
-        "checked": "2026-12-03"
+        "checked": "2026-12-08"
       },
       "runner_up": {
         "name": "Claude Haiku 5.5",
@@ -500,7 +496,7 @@
         "sources_agreeing": 1,
         "sources_checked": 1,
         "primary_score": 237,
-        "checked": "2026-12-03"
+        "checked": "2026-12-08"
       },
       "open_source_pick": {
         "name": "Beam 1.0",
@@ -519,7 +515,7 @@
         "sources_agreeing": 1,
         "sources_checked": 1,
         "primary_score": 382,
-        "checked": "2026-12-03"
+        "checked": "2026-12-08"
       },
       "slug": "speed",
       "primary_signal": "Artificial Analysis output speed",
@@ -527,11 +523,7 @@
         "Artificial Analysis output speed",
         "Artificial Analysis latency",
         "Artificial Analysis price"
-      ],
-      "pending_leader": {
-        "name": "Celeris-1",
-        "since": "2026-11-30"
-      }
+      ]
     },
     "general": {
       "display_name": "General & Everyday",
@@ -576,7 +568,7 @@
         "sources_agreeing": 2,
         "sources_checked": 2,
         "primary_score": 1527,
-        "checked": "2026-12-03"
+        "checked": "2026-12-08"
       },
       "runner_up": {
         "name": "Muse Wonder",
@@ -595,7 +587,7 @@
         "sources_agreeing": 2,
         "sources_checked": 2,
         "primary_score": 1512,
-        "checked": "2026-12-03"
+        "checked": "2026-12-08"
       },
       "open_source_pick": {
         "name": "Kimi K3",
@@ -614,7 +606,7 @@
         "sources_agreeing": 2,
         "sources_checked": 2,
         "primary_score": 1488,
-        "checked": "2026-12-03"
+        "checked": "2026-12-08"
       },
       "slug": "general",
       "primary_signal": "LMArena Text overall",
@@ -660,7 +652,7 @@
         "sources_agreeing": 1,
         "sources_checked": 1,
         "primary_score": 1430,
-        "checked": "2026-12-03"
+        "checked": "2026-12-08"
       },
       "runner_up": {
         "name": "MAI-Image-2.7",
@@ -679,7 +671,7 @@
         "sources_agreeing": 1,
         "sources_checked": 1,
         "primary_score": 1378,
-        "checked": "2026-12-03"
+        "checked": "2026-12-08"
       },
       "open_source_pick": {
         "name": "Qwen-Image-2.1",
@@ -698,7 +690,7 @@
         "sources_agreeing": 1,
         "sources_checked": 1,
         "primary_score": 1227,
-        "checked": "2026-12-03"
+        "checked": "2026-12-08"
       }
     },
     "video": {
@@ -733,7 +725,7 @@
         "sources_agreeing": 1,
         "sources_checked": 1,
         "primary_score": 1540,
-        "checked": "2026-12-03"
+        "checked": "2026-12-08"
       },
       "runner_up": {
         "name": "Grok Imagine Video 1.5",
@@ -752,7 +744,7 @@
         "sources_agreeing": 1,
         "sources_checked": 1,
         "primary_score": 1488,
-        "checked": "2026-12-03"
+        "checked": "2026-12-08"
       },
       "open_source_pick": {
         "name": "MiniMax H3",
@@ -771,7 +763,7 @@
         "sources_agreeing": 1,
         "sources_checked": 1,
         "primary_score": 1456,
-        "checked": "2026-12-03"
+        "checked": "2026-12-08"
       }
     },
     "research": {
@@ -806,7 +798,7 @@
         "sources_agreeing": 1,
         "sources_checked": 1,
         "primary_score": 1261,
-        "checked": "2026-12-03"
+        "checked": "2026-12-08"
       },
       "runner_up": {
         "name": "GPT-5.6 Sol (xHigh)",
@@ -825,7 +817,7 @@
         "sources_agreeing": 1,
         "sources_checked": 1,
         "primary_score": 1256,
-        "checked": "2026-12-03"
+        "checked": "2026-12-08"
       },
       "open_source_pick": {
         "name": "Diffbot-Small-XL",
@@ -844,7 +836,7 @@
         "sources_agreeing": 1,
         "sources_checked": 1,
         "primary_score": 1022,
-        "checked": "2026-12-03"
+        "checked": "2026-12-08"
       }
     }
   }
