@@ -1,10 +1,4 @@
 {
   "pages": [],
-  "facts": [
-    {
-      "kind": "cost",
-      "model": "GPT-5.6 Sol (xHigh)",
-      "reason": "The promotional API pricing of $4/$20 expired on November 30, 2026; current standard pricing is $5 input and $30 output per million tokens."
-    }
-  ]
+  "facts": []
 }
