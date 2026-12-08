@@ -1221,8 +1221,8 @@
       "hash": "7611666f1d099546"
     },
     "/apps/chatgpt": {
-      "changed": "2026-12-02",
-      "hash": "30989c9e8dd60e56"
+      "changed": "2026-12-08",
+      "hash": "01693bfc44969fdb"
     },
     "/apps/claude": {
       "changed": "2026-12-02",
@@ -1237,24 +1237,24 @@
       "hash": "03b8d940c0291333"
     },
     "/apps/perplexity": {
-      "changed": "2026-12-02",
-      "hash": "c169948e3903309e"
+      "changed": "2026-12-08",
+      "hash": "9db0150164090c54"
     },
     "/apps/cursor": {
-      "changed": "2026-12-02",
-      "hash": "06afe0e01f5227ec"
+      "changed": "2026-12-08",
+      "hash": "3be22eeebc69eb8c"
     },
     "/apps/github-copilot": {
-      "changed": "2026-12-02",
-      "hash": "5d19ad29d711aa3d"
+      "changed": "2026-12-08",
+      "hash": "c00736a9d26e924d"
     },
     "/apps/claude-code": {
       "changed": "2026-12-02",
       "hash": "961736f3780ce6d4"
     },
     "/apps/codex": {
-      "changed": "2026-12-02",
-      "hash": "3470309d695c6eb6"
+      "changed": "2026-12-08",
+      "hash": "b7bfc00923432cc2"
     },
     "/apps/midjourney": {
       "changed": "2026-12-02",
