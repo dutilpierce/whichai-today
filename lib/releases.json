@@ -1,6 +1,75 @@
 {
-  "last_checked": "2026-12-07T23:51:09Z",
+  "last_checked": "2026-12-08T15:53:14Z",
   "entries": [
+    {
+      "id": "2026-12-07-allen-institute-for-ai-vernier",
+      "date": "2026-12-07",
+      "added": "2026-12-08",
+      "name": "Vernier",
+      "provider": "Allen Institute for AI",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Vernier turns NOAA forecasts into 100-meter maps of wind, temperature, and humidity, showing how weather can vary from block to block.",
+      "features": [
+        "Weather forecasting",
+        "100-meter resolution",
+        "Open weights"
+      ],
+      "evidence": "Ai2 released code and weights for a model that refines NOAA forecasts to 100-meter squares and maps wind, temperature, and dew point.",
+      "source_url": "https://allenai.org/blog/weather-downscaling"
+    },
+    {
+      "id": "2026-12-07-amazon-web-services-amazon-bedrock-console",
+      "date": "2026-12-07",
+      "added": "2026-12-08",
+      "name": "Amazon Bedrock console",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Bedrock’s new console lets developers compare models before writing code, connect applications through an API, and monitor usage in one place.",
+      "features": [
+        "Model comparison",
+        "API access",
+        "Usage monitoring"
+      ],
+      "evidence": "The new console combines the model catalog, Workbench comparisons, API access, and a usage dashboard across all commercial AWS Regions.",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/"
+    },
+    {
+      "id": "2026-12-07-anthropic-claude-tag-read-only-github-access",
+      "date": "2026-12-07",
+      "added": "2026-12-08",
+      "name": "Claude Tag read-only GitHub access",
+      "provider": "Anthropic",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Team and Enterprise admins can let people ask Claude about repository code in Slack without granting permission to change it.",
+      "features": [
+        "GitHub",
+        "Slack",
+        "Read-only access"
+      ],
+      "evidence": "Admins can grant Claude Tag read-only repository access for Slack questions without granting permission to push changes or open pull requests.",
+      "source_url": "https://claude.com/changelog/claude-tag-read-only-github-access"
+    },
+    {
+      "id": "2026-12-07-cursor-grok-build-multiplayer-agents",
+      "date": "2026-12-07",
+      "added": "2026-12-08",
+      "name": "Grok Build multiplayer agents",
+      "provider": "Cursor",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Teammates can steer the same running coding agent from Slack, Microsoft Teams, or a GitHub pull request using their own permissions.",
+      "features": [
+        "Shared agents",
+        "Slack",
+        "Microsoft Teams",
+        "GitHub"
+      ],
+      "evidence": "Teammates can join a running agent in a channel, thread, or pull request; each person's own access controls apply when they steer it.",
+      "source_url": "https://cursor.com/changelog/multiplayer-slack"
+    },
     {
       "id": "2026-12-07-cohere-cohere-transcribe-2-0",
       "date": "2026-12-07",
@@ -36,6 +105,40 @@
       ],
       "evidence": "We introduce Ling-3.2-flash, a native multimodal mixture-of-experts model with 560B total parameters and 25B active per token. It supports text, image, and video inputs in a 1M-token context window.",
       "source_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+    },
+    {
+      "id": "2026-12-04-amazon-web-services-glm-5-4-on-amazon-bedrock",
+      "date": "2026-12-04",
+      "added": "2026-12-08",
+      "name": "GLM 5.4 on Amazon Bedrock",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Eligible enterprise customers can now use Z.ai’s GLM 5.4 through Bedrock with a million-token context window and adjustable reasoning.",
+      "features": [
+        "1M context",
+        "Reasoning controls",
+        "Bedrock API"
+      ],
+      "evidence": "AWS made GLM 5.4 available through the console and APIs with a 1-million-token window and Low, High, or Highest reasoning settings.",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-glm-5-4/"
+    },
+    {
+      "id": "2026-12-04-openai-composer-predictions-for-chatgpt-pro",
+      "date": "2026-12-04",
+      "added": "2026-12-08",
+      "name": "Composer predictions for ChatGPT Pro",
+      "provider": "OpenAI",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Suggested follow-up messages graduated from beta and are rolling out to more Codex threads and ChatGPT Work for eligible Pro users.",
+      "features": [
+        "Suggested replies",
+        "ChatGPT Work",
+        "Codex"
+      ],
+      "evidence": "Pro users can edit a predicted next message before sending it; access is expanding beyond local and SSH threads to Codex cloud and Work.",
+      "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
     },
     {
       "id": "2026-12-04-multiverse-computing-ash",
@@ -126,6 +229,73 @@
       ],
       "evidence": "Multimodal MoE with 256 routed experts, ~35B parameters with ~3.8B active, plus ~20.5B per-layer n-gram embeddings. · Modalities & Context: Native text, image, and video inputs → text output, with a 1M token native context window.",
       "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "2026-12-03-anthropic-anthropic-terraform-provider",
+      "date": "2026-12-03",
+      "added": "2026-12-08",
+      "name": "Anthropic Terraform provider",
+      "provider": "Anthropic",
+      "kind": "feature",
+      "status": "preview",
+      "summary": "Teams can now use Terraform to define and manage Claude workspaces, service accounts, and managed agents alongside their other infrastructure.",
+      "features": [
+        "Infrastructure as code",
+        "Managed agents",
+        "Terraform"
+      ],
+      "evidence": "The official beta provider covers Claude organization resources as well as agents, environments, vaults, and skills.",
+      "source_url": "https://claude.com/changelog/manage-claude-platform-with-terraform"
+    },
+    {
+      "id": "2026-12-03-openai-tax-checkup-in-chatgpt",
+      "date": "2026-12-03",
+      "added": "2026-12-08",
+      "name": "Tax Checkup in ChatGPT",
+      "provider": "OpenAI",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Eligible U.S. users can estimate a tax bill or refund and explore possible tax breaks without linking a bank account.",
+      "features": [
+        "Tax estimates",
+        "U.S. rollout"
+      ],
+      "evidence": "Tax Checkup is rolling out in U.S. chats and can estimate what users owe or might receive without tax documents or a connected account.",
+      "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+      "id": "2026-12-03-openbmb-minicpm5-15b-a2-5b",
+      "date": "2026-12-03",
+      "added": "2026-12-08",
+      "name": "MiniCPM5-15B-A2.5B",
+      "provider": "OpenBMB",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "OpenBMB released a language model for on-device agents with downloadable weights and tools for deployment and fine-tuning.",
+      "features": [
+        "Open weights",
+        "On-device agents",
+        "Mixture of experts"
+      ],
+      "evidence": "The December 3 changelog introduces the sparse mixture-of-experts model with deployment and fine-tuning skills; the repository links downloadable checkpoints.",
+      "source_url": "https://github.com/OpenBMB/MiniCPM/"
+    },
+    {
+      "id": "2026-12-03-perplexity-code-mode-in-the-agent-api",
+      "date": "2026-12-03",
+      "added": "2026-12-08",
+      "name": "Code Mode in the Agent API",
+      "provider": "Perplexity",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Agents can write JavaScript that calls multiple tools in parallel and filters their results before passing them back to the model.",
+      "features": [
+        "Parallel tool calls",
+        "JavaScript",
+        "Research agents"
+      ],
+      "evidence": "Code Mode runs model-written JavaScript inside the agent loop, letting it call enabled tools concurrently and return only the results it needs.",
+      "source_url": "https://www.perplexity.ai/en-GB/hub/blog/introducing-code-mode-in-the-agent-api"
     },
     {
       "id": "2026-12-03-black-forest-labs-flux-3-1-image",
@@ -269,6 +439,74 @@
       ],
       "evidence": "The Interactions API now supports system_input steps (v1beta). Send new system instructions or update function tools (added_tools and removed_tools) mid-conversation without invalidating the prompt cache. Mid-conversation system instructions work with Gemini 4 models",
       "source_url": "https://aistudio.google.com/docs/changelog"
+    },
+    {
+      "id": "2026-12-02-anthropic-claude-science-in-claude",
+      "date": "2026-12-02",
+      "added": "2026-12-08",
+      "name": "Claude Science in Claude",
+      "provider": "Anthropic",
+      "kind": "feature",
+      "status": "preview",
+      "summary": "A plugin brings the standalone Claude Science workbench into Claude on web and desktop, starting with Pro, Max, and Ultra subscribers.",
+      "features": [
+        "Research workbench",
+        "Claude plugin",
+        "Web and desktop"
+      ],
+      "evidence": "The Claude Science beta is moving into the main web and desktop apps through a plugin, with individual paid plans receiving access first.",
+      "source_url": "https://claude.com/changelog/claude-science-moving-into-claude"
+    },
+    {
+      "id": "2026-12-02-graswald-ai-and-black-forest-labs-textur-1",
+      "date": "2026-12-02",
+      "added": "2026-12-08",
+      "name": "TEXTUR 1",
+      "provider": "Graswald AI and Black Forest Labs",
+      "kind": "model",
+      "status": "available",
+      "summary": "This fashion image model generates 4K photos that preserve garment details and keep the same virtual model across a shoot.",
+      "features": [
+        "Image generation",
+        "4K output",
+        "Fashion photography"
+      ],
+      "evidence": "Black Forest Labs says TEXTUR 1 preserves logos, graphics, and fabric at 4K, keeps the avatar consistent, and is available through Graswald AI.",
+      "source_url": "https://bfl.ai/blog/textur1-graswald"
+    },
+    {
+      "id": "2026-12-02-openai-1password-sign-in-for-chatgpt-work-and-dots",
+      "date": "2026-12-02",
+      "added": "2026-12-08",
+      "name": "1Password sign-in for ChatGPT Work and dots",
+      "provider": "OpenAI",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Users can approve website sign-ins from a connected 1Password vault without showing the saved password to the AI model.",
+      "features": [
+        "1Password",
+        "Browser sign-in",
+        "User approval"
+      ],
+      "evidence": "ChatGPT Work and dots can request a saved login from 1Password; the user chooses and approves it, and the model never sees the password.",
+      "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+      "id": "2026-12-02-openai-salesforce-workflows-in-chatgpt",
+      "date": "2026-12-02",
+      "added": "2026-12-08",
+      "name": "Salesforce workflows in ChatGPT",
+      "provider": "OpenAI",
+      "kind": "feature",
+      "status": "preview",
+      "summary": "The updated Salesforce plugin lets teams review deals, draft campaigns, and prepare quotes for approval inside ChatGPT.",
+      "features": [
+        "Salesforce",
+        "Campaign drafting",
+        "Quote preparation"
+      ],
+      "evidence": "The beta adds Sales Cloud deal reviews, Marketing Cloud campaign drafting, and Revenue Cloud quote preparation using the connected Salesforce account’s permissions.",
+      "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
     },
     {
       "id": "2026-12-02-openeurollm-prelude-9b",

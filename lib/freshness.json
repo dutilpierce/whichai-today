@@ -2,15 +2,15 @@
   "pages": {
     "/": {
       "changed": "2026-12-08",
-      "hash": "a17ef6f525b02635"
+      "hash": "1999bc4dc099f02f"
     },
     "/releases": {
-      "changed": "2026-12-07",
-      "hash": "aac72ef15d6a43e0"
+      "changed": "2026-12-08",
+      "hash": "9ae4f969b478d5dc"
     },
     "/blog/ai-news-week-49-2026": {
       "changed": "2026-12-08",
-      "hash": "362108d12b574ab8"
+      "hash": "c5db312cb56d1e9c"
     },
     "/blog/ai-news-week-48-2026": {
       "changed": "2026-12-02",
@@ -248,6 +248,10 @@
       "changed": "2026-12-08",
       "hash": "e5fe4af4beb8f484"
     },
+    "/releases/2026-12-07-allen-institute-for-ai-vernier": {
+      "changed": "2026-12-08",
+      "hash": "e9def2b3cc470307"
+    },
     "/releases/2026-12-07-cohere-cohere-transcribe-2-0": {
       "changed": "2026-12-07",
       "hash": "e7903b9b78076d47"
@@ -276,6 +280,10 @@
       "changed": "2026-12-05",
       "hash": "0911fe6dd47b6e2d"
     },
+    "/releases/2026-12-03-openbmb-minicpm5-15b-a2-5b": {
+      "changed": "2026-12-08",
+      "hash": "7c73ed543d8509a4"
+    },
     "/releases/2026-12-03-black-forest-labs-flux-3-1-image": {
       "changed": "2026-12-07",
       "hash": "3a3094cbc27b7223"
@@ -303,6 +311,10 @@
     "/releases/2026-12-03-salesforce-sov-omni-1-mini": {
       "changed": "2026-12-05",
       "hash": "d7c012a9647f2f99"
+    },
+    "/releases/2026-12-02-graswald-ai-and-black-forest-labs-textur-1": {
+      "changed": "2026-12-08",
+      "hash": "87cf472726627271"
     },
     "/releases/2026-12-02-openeurollm-prelude-9b": {
       "changed": "2026-12-07",
