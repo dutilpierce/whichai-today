@@ -6,11 +6,11 @@
     },
     "/releases": {
       "changed": "2026-12-08",
-      "hash": "9ae4f969b478d5dc"
+      "hash": "8747e1b813ee6cef"
     },
     "/blog/ai-news-week-49-2026": {
       "changed": "2026-12-08",
-      "hash": "c5db312cb56d1e9c"
+      "hash": "6acc8bcfc0465f0e"
     },
     "/blog/ai-news-week-48-2026": {
       "changed": "2026-12-02",
@@ -339,6 +339,10 @@
     "/releases/2026-12-02-google-gemini-4-live-and-gemini-4-live-translate": {
       "changed": "2026-12-05",
       "hash": "9e24a5db7790ba49"
+    },
+    "/releases/2026-12-01-amazon-amazon-ergo": {
+      "changed": "2026-12-08",
+      "hash": "d6afd6d420f37926"
     },
     "/releases/2026-12-01-soket-ai-eka-1": {
       "changed": "2026-12-06",

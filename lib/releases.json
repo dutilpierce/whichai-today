@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-08T15:53:14Z",
+  "last_checked": "2026-12-08T21:57:41Z",
   "entries": [
     {
       "id": "2026-12-07-allen-institute-for-ai-vernier",
@@ -755,6 +755,24 @@
       ],
       "evidence": "Amazon Bedrock Managed Agents for OpenAI is available in public preview to help teams build agents that maintain context across longer tasks... We're also bringing OpenAI models to customers' own data centers through Amazon Bedrock via AWS AI Factories.",
       "source_url": "https://openai.com/index/openai-aws-reinvent-2026/"
+    },
+    {
+      "id": "2026-12-01-amazon-amazon-ergo",
+      "date": "2026-12-01",
+      "added": "2026-12-08",
+      "name": "Amazon Ergo",
+      "provider": "Amazon",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Amazon released Ergo, an open-weights mixture-of-experts reasoning model with 1.1 trillion total parameters for software engineering and agentic workflows.",
+      "features": [
+        "Open weights",
+        "1.1T parameters",
+        "Agentic coding",
+        "1M context"
+      ],
+      "evidence": "Amazon Ergo, an open weight foundation model for software engineering and agentic AI workflows, is now available on Amazon Bedrock... It is a mixture-of-experts transformer with 1.1 trillion total parameters and 55 billion active for each token.",
+      "source_url": "https://www.aboutamazon.com/amazon-ergo"
     },
     {
       "id": "2026-12-01-soket-ai-eka-1",
