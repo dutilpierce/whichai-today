@@ -8,6 +8,10 @@
       "changed": "2026-12-07",
       "hash": "aac72ef15d6a43e0"
     },
+    "/blog/ai-news-week-49-2026": {
+      "changed": "2026-12-08",
+      "hash": "362108d12b574ab8"
+    },
     "/blog/ai-news-week-48-2026": {
       "changed": "2026-12-02",
       "hash": "5db0fc9b659693c2"
@@ -29,8 +33,8 @@
       "hash": "45bec1f7516c4c81"
     },
     "/blog": {
-      "changed": "2026-12-01",
-      "hash": "537197c7ea71d8af"
+      "changed": "2026-12-08",
+      "hash": "a5f276bea9d31414"
     },
     "/coding": {
       "changed": "2026-12-08",

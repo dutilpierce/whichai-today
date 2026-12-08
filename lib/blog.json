@@ -1,6 +1,303 @@
 {
   "posts": [
     {
+      "week": "2026-W49",
+      "slug": "ai-news-week-49-2026",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "published": "2026-12-08",
+      "updated": "2026-12-08",
+      "title": "AWS Brings Claude and OpenAI Into Customer Data Centers (Nov 30–Dec 6, 2026)",
+      "description": "AWS brought Claude and OpenAI models into customer data centers. The week’s 70 releases also included Gemini 4 Live, MiniMax M4 and open-weight Qwen4.",
+      "takeaways": [
+        "On Dec 2, [AWS AI Factories](https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/) made Anthropic Claude and OpenAI models available through Bedrock on dedicated infrastructure in customers’ own data centers.",
+        "Google released [Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) on Dec 2, with live speech translation covering more than 70 languages.",
+        "On Dec 4, [MiniMax M4](https://www.minimax.io/blog/m4) and Alibaba’s open-weight [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) both arrived with native multimodal input and a one-million-token context window.",
+        "On Nov 30, [Shared Kiro Crew](https://kiro.dev/blog/crew-for-teams/) let teammates reuse an agent’s memory, skills and corrections across a shared workspace.",
+        "IBM released [Granite Docling V2](https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work) on Nov 30 in two downloadable sizes, 500 million and 2 billion parameters, for converting page images into structured documents.",
+        "The week’s [only ranking change](/changes/2026-11-30-writing) put Claude Fable 5.2 first for Writing & Marketing at 1,525, four points ahead of Gemini 4 Argon."
+      ],
+      "sections": [
+        {
+          "id": "aws-brings-claude-and-openai-models-into-customer-data-cente",
+          "heading": "AWS brings Claude and OpenAI models into customer data centers",
+          "paragraphs": [
+            "On Dec 2, Amazon Web Services made Anthropic Claude and OpenAI models available through [AWS AI Factories](https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/). Customers use Amazon Bedrock, but the machines that process their requests run in their own data centers. For an organization whose choice of AI tool starts with where its documents can be processed, that changes the shortlist without requiring it to run a model on its own.",
+            "The distinction is between choosing the location and operating the model. AI Factories offers dedicated, managed infrastructure; it does not give customers downloadable copies of Claude or OpenAI models. For teams that want to operate a model themselves, AWS released a different product on Dec 1: [Amazon Ergo-1.0](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html), available through Bedrock and as downloadable weights, with room for one million tokens in a request.",
+            "A third choice concerns who runs an agent over the course of a job. [Claude Managed Agents for Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/) entered preview on Dec 1, followed by [Bedrock Managed Agents for OpenAI](https://openai.com/index/openai-aws-reinvent-2026/) in public preview on Dec 2. These services are designed for work that takes several steps, such as keeping track of what an agent has already checked. Their preview status is separate from the availability of on-premises inference.",
+            "AWS also drew a useful line between seeing a bill and limiting it. Its generally available [AI cost governance](https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance/) feature, released Dec 1, shows spending across Bedrock, Quick and Kiro and can send an alert at a chosen threshold. Per-user spending limits and automatic routing of simpler requests to cheaper models were part of the [Bedrock Gateway gated preview](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/) that day. A budget notification should not be mistaken for a hard cap."
+          ]
+        },
+        {
+          "id": "minimax-and-alibaba-make-different-bets-on-a-million-tokens",
+          "heading": "MiniMax and Alibaba make different bets on a million tokens",
+          "paragraphs": [
+            "The two major model releases on Dec 4 shared a headline specification but little else about their scale. [MiniMax M4](https://www.minimax.io/blog/m4) has 2.74 trillion parameters, of which 66 billion are active for each token it processes. Alibaba’s [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) activates about 3.8 billion per token and accepts text, images and video in its native one-million-token window. Qwen produces text and has downloadable weights.",
+            "Both are mixture-of-experts models: the model uses only part of its network for any given token. That is why M4’s 2.74 trillion and Qwen4’s 3.8 billion should not be set side by side as if they measure the same thing. Even the comparable figures, 66 billion active versus roughly 3.8 billion active, do not tell a buyer which model will correctly reconcile a contract appendix with a table in the main document.",
+            "A third option was already available by the time those two arrived. On Nov 30, StepFun released [Step 5](https://platform.stepfun.ai/docs/en/guides/models/step-5), which can use tools and consider documents, images and video together in a single one-million-token window. For a team reviewing a training video against a written manual, the significant detail is that both can go into the same request. The context limit describes how much fits, not whether the model notices the one instruction the presenter skipped.",
+            "A useful comparison would give each model the same manual and recording, then ask for the exact passage and scene behind every reported discrepancy. Score the evidence as well as the answer. That test separates the purchasing questions the announcements leave open: whether a model accepts the material, whether it can find a small but consequential difference, and whether a colleague can verify what it found."
+          ]
+        },
+        {
+          "id": "live-translation-call-handling-and-transcription-get-separat",
+          "heading": "Live translation, call handling and transcription get separate upgrades",
+          "paragraphs": [
+            "Google’s [Gemini 4 Live and Gemini 4 Live Translate](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/) arrived on Dec 2 for real-time conversation and spoken translation. Google reports more than 70 languages and more than 2,000 expressive voices. For a multilingual call, translation coverage is the first figure to check. Voice selection is a separate consideration, and neither number measures how accurately the system handles a particular language pair or a specialist term.",
+            "Alibaba addressed a familiar pause in service calls on Nov 30. Its [Qwen-Audio-3.1-Live](https://www.qwencloud.com/models/qwen-audio-3.1-live?region=ap-southeast-1) can keep listening and speaking while a separate system carries out a task. Consider a caller who adds a correction while an application looks up a booking: the conversation can continue before the lookup returns. That full-duplex behavior is a more relevant feature for this job than the number of voices available to read the result.",
+            "Fish Audio released the two sides of a call separately on Dec 2. [Transcribe Stream 2](https://fish.audio/blog/fish-audio-transcribe-2/) listens for the end of a speaker’s turn; Fish Audio reported a median of 293 milliseconds to its first end-of-turn signal. [S3 Pro](https://fish.audio/blog/fish-audio-s3-pro/) generates the spoken reply in 68 languages. The 293-millisecond figure measures a signal from the listening model, not the full wait between a customer finishing a sentence and hearing an answer.",
+            "For teams that need a written record rather than a speaking assistant, Mistral AI released [Voxtral Transcribe 3](https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/) on Dec 1 with 53 languages, speaker separation and hints for recognizing terms in context. Microsoft’s [MAI-Transcribe-2.5](https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746) entered public preview on Dec 3 with 65 languages, word-level timestamps and up to 10,000 keyword hints. As Google’s [speaker diarization guide](https://docs.cloud.google.com/speech-to-text/docs/v1/multiple-voices?hl=en) explains, separating voices means assigning speech to distinct speakers. For meeting minutes, test whether the system attributes a commitment to the right person, not just whether it gets the words right."
+          ]
+        },
+        {
+          "id": "kiro-shares-team-corrections-while-ops-agent-checks-producti",
+          "heading": "Kiro shares team corrections, while Ops Agent checks production risk",
+          "paragraphs": [
+            "On Nov 30, AWS gave Kiro two kinds of memory with different audiences. [Cross-device memory](https://kiro.dev/blog/memory/) carries a person’s preferences and project conventions between the editor, terminal, web and mobile clients through their Kiro account. [Shared Kiro Crew](https://kiro.dev/blog/crew-for-teams/) gives colleagues a common workspace with shared memory, skills, schedules and sessions. A correction made by one teammate can therefore affect how the crew approaches another teammate’s task.",
+            "A personal preference about how to format an explanation belongs in a different place from a team rule about which tests to run. The companion [Kiro enterprise governance release](https://kiro.dev/blog/enterprise-management/) made that distinction more consequential on Nov 30: administrators can express rules as code, restrict models and tools, and monitor usage and cost. A remembered instruction tells an agent how a team likes to work. An access rule determines whether it is allowed to use a particular tool at all.",
+            "The [Quick integration with Kiro](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/) entered preview on Nov 30. It turns research in Quick into a coding brief, starts a Kiro session on the user’s computer and lets the user steer several sessions. That is a concrete handoff for someone who has spent a morning documenting a bug: the investigation can become the starting brief instead of having to be reconstructed in the editor. Unlike shared memory, this integration was not generally available during the week.",
+            "On Dec 2, AWS moved its attention from writing code to deciding whether to deploy it. [Ops Agent code change risk analysis](https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/) became generally available, reviewing proposed changes against production context such as application dependencies, permissions and alarms. After an incident, [directed mitigation plans](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/) let operators define and approve actions before execution and check whether the issue is resolved. Reviewing a proposed change and authorizing a production action remain separate decisions."
+          ]
+        },
+        {
+          "id": "open-models-tackle-the-fine-print-in-documents-and-images",
+          "heading": "Open models tackle the fine print in documents and images",
+          "paragraphs": [
+            "A document search can go wrong before a language model writes a single word. A table can lose its column headings, two columns of text can be read in the wrong order, or the right page can sit below a dozen weaker matches. On Nov 30, [IBM’s Granite document release](https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work) addressed those problems with different models for converting pages, finding them and extracting information from charts.",
+            "[Granite Docling V2 2B](https://huggingface.co/ibm-granite/granite-docling-v2-2b) converts page images into DocLang, a format that records each element’s content, position, type and reading order. IBM also released a 500-million-parameter version. For an analyst rebuilding a table from a scanned report, preserving the relationship between a number and its heading is the point: a text extraction that captures every digit but puts revenue under the wrong year is still wrong.",
+            "For a different task, finding which page to open, IBM’s Granite Embedding 748M Vision R2 searches page images without first extracting and splitting their text. Granite Vision 5.0 4B adds multi-panel chart support and improved multilingual chart and table extraction. The difference is apparent in a request such as “find the regional sales chart and give me the number for the western region.” Finding the chart is one result; correctly reading the relevant panel is another.",
+            "Mistral AI’s Nov 30 release, [Mistral Multimodal Embed, also called Clipstral](https://mistral.ai/news/mistral-multimodal-embed/), extends search across images, video clips and multilingual text. Its [model card](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B) describes a 1.24-billion-parameter model that represents all three in the same 1,024-dimensional space. A picture can serve as the query rather than just the result. For someone searching a media archive with a reference still but no reliable caption, that changes where the search can begin.",
+            "NVIDIA’s [Nemotron-3.5-Rerank-1B](https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-BF16), also released Nov 30, handles the next decision: which retrieved text or page image best matches a question. As the [Bedrock reranking guide](https://docs.aws.amazon.com/bedrock/latest/userguide/rerank.html) explains, a reranker can reorder candidates returned by an initial search. To diagnose a poor answer, inspect that candidate list first. If the correct page is present but buried, ranking is a sensible place to investigate; if it never appears, rearranging the list cannot recover it."
+          ]
+        },
+        {
+          "id": "specialist-releases-give-designers-and-forecasters-more-cont",
+          "heading": "Specialist releases give designers and forecasters more control",
+          "paragraphs": [
+            "Black Forest Labs released [FLUX 3.1 Image](https://bfl.ai/blog/flux-3-1) on Dec 3 for image generation and editing. The company reports three seconds for a one-megapixel image and under 15 seconds for a 16-megapixel image. Those are two operating points, not a claim that the highest-resolution image takes three seconds. For a designer, the useful comparison is between time spent iterating on a small draft and time spent producing the selected image at delivery resolution.",
+            "ByteDance announced [Seed Audio 1.5](https://seed.bytedance.com/en/seedaudio1_5) on Nov 30 for a different production task: generating up to six minutes of audio from a reference video. It described timestamp controls and separate tracks for dialogue, effects and ambience. Separate tracks would let an editor lower the background sound without also lowering a line of dialogue. The status matters for anyone scheduling a project: this was an announcement, not a confirmed generally available release that week.",
+            "For a script that needs spoken delivery rather than a complete soundtrack, ByteDance’s [Doubao Seed TTS 3.0](https://docs.volcengine.com/docs/doubao-voice/product-overview-13?lang=zh) was available on Dec 1. Authors can put instructions inside the script to change emotion or delivery at a specific point, including laughter and sighs. That gives a producer a more precise revision to request than “make the whole recording sound warmer” when only one line needs another take.",
+            "Amazon’s [Chronos-3](https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language), released Dec 4 with open weights under Apache 2.0, uses written context to steer a time-series forecast. A planned closure, for example, is information an analyst might know even when it does not appear in historical demand figures. A useful evaluation would compare forecasts with and without a note about a past closure, then check both against what actually happened. The ability to supply context is the new feature; whether a particular note improves a forecast is measurable."
+          ]
+        },
+        {
+          "id": "claude-fable-5-2-takes-the-writing-lead-by-four-points",
+          "heading": "Claude Fable 5.2 takes the writing lead by four points",
+          "paragraphs": [
+            "WhichAI.today recorded [one change of category leader](/changes/2026-11-30-writing) among the week’s 70 release entries. On Nov 30, Claude Fable 5.2 replaced Gemini 4 Argon for [Writing & Marketing](/writing). The result behind the change predates the roundup: on Nov 22, Claude Fable 5.2 at Max effort scored 1,525 on LMArena Creative Writing, ahead of Gemini 4 Argon at 1,521. Nov 30 is the date of the ranking update, not the date of a new Claude release.",
+            "The four-point difference is a preference score, not a four-percentage-point improvement in the quality of a draft. It gives an editorial team a reason to include [Claude Fable 5.2](/models/claude-fable-5-2) in a writing trial, especially where voice matters. A fair comparison would give both models the same brief and style guide, remove the model names from the drafts, and assess the amount of editing needed before publication.",
+            "The writing result did not displace the leaders in other categories. Gemini 4 Carbon remained first in [General & Everyday](/general) at 1,527 on LMArena Text overall, while Claude Fable 5.1, not 5.2, remained first in [Legal & Long Documents](/legal) at 88.51 on Vals LegalBench. For teams choosing between drafting campaign copy and reviewing a long agreement, the task is a better starting point than the version number."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can companies run Claude and OpenAI models in their own data centers?",
+          "answer": "Yes. On Dec 2, 2026, AWS AI Factories made models from both providers available through Amazon Bedrock on dedicated, managed infrastructure in customer data centers. That is an on-premises inference option, not a release of downloadable model weights."
+        },
+        {
+          "question": "Which AI models offered a one-million-token context window this week?",
+          "answer": "Step 5 arrived on Nov 30, Amazon Ergo-1.0 on Dec 1, and MiniMax M4 and Qwen4-35B-A3B on Dec 4, all with one-million-token windows. Ergo and Qwen4 also offered downloadable weights; Qwen4 explicitly supports text, image and video input."
+        },
+        {
+          "question": "Which new AI tools translate live speech or transcribe meetings?",
+          "answer": "Google released Gemini 4 Live Translate on Dec 2 for live speech translation in more than 70 languages. For written transcripts with separate speakers, Mistral released Voxtral Transcribe 3 with 53 languages on Dec 1, and Microsoft put MAI-Transcribe-2.5 into public preview with 65 languages on Dec 3."
+        },
+        {
+          "question": "Which AI ranked first for writing from Nov 30 to Dec 6, 2026?",
+          "answer": "Claude Fable 5.2 moved into first place for Writing & Marketing on Nov 30. The change was based on a Nov 22 LMArena Creative Writing result: 1,525 at Max effort versus 1,521 for Gemini 4 Argon."
+        }
+      ],
+      "companies": [
+        {
+          "name": "Amazon Web Services",
+          "url": "https://aws.amazon.com/"
+        },
+        {
+          "name": "Amazon",
+          "url": "https://www.amazon.com/"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/"
+        },
+        {
+          "name": "MiniMax",
+          "url": "https://www.minimax.io/"
+        },
+        {
+          "name": "Alibaba",
+          "url": "https://www.alibabagroup.com/"
+        },
+        {
+          "name": "StepFun",
+          "url": "https://platform.stepfun.ai/"
+        },
+        {
+          "name": "Google",
+          "url": "https://about.google/"
+        },
+        {
+          "name": "Fish Audio",
+          "url": "https://fish.audio/"
+        },
+        {
+          "name": "Mistral AI",
+          "url": "https://mistral.ai/"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://www.microsoft.com/"
+        },
+        {
+          "name": "NVIDIA",
+          "url": "https://www.nvidia.com/"
+        },
+        {
+          "name": "Black Forest Labs",
+          "url": "https://bfl.ai/"
+        },
+        {
+          "name": "ByteDance",
+          "url": "https://www.bytedance.com/"
+        }
+      ],
+      "sources": [
+        {
+          "name": "AWS AI Factories for Anthropic and OpenAI",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
+        },
+        {
+          "name": "Amazon Ergo-1.0 model card",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html"
+        },
+        {
+          "name": "Claude Managed Agents for Amazon Bedrock preview",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/"
+        },
+        {
+          "name": "OpenAI at AWS re:Invent 2026",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+        },
+        {
+          "name": "AWS AI cost governance",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-cost-governance/"
+        },
+        {
+          "name": "Amazon Bedrock Gateway and smart routing gated preview",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/"
+        },
+        {
+          "name": "MiniMax M4",
+          "url": "https://www.minimax.io/blog/m4"
+        },
+        {
+          "name": "Qwen4-35B-A3B model card",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+        },
+        {
+          "name": "Step 5 model guide",
+          "url": "https://platform.stepfun.ai/docs/en/guides/models/step-5"
+        },
+        {
+          "name": "Gemini 4 Live and Gemini 4 Live Translate",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        },
+        {
+          "name": "Qwen-Audio-3.1-Live",
+          "url": "https://www.qwencloud.com/models/qwen-audio-3.1-live?region=ap-southeast-1"
+        },
+        {
+          "name": "Fish Audio Transcribe 2",
+          "url": "https://fish.audio/blog/fish-audio-transcribe-2/"
+        },
+        {
+          "name": "Fish Audio S3 Pro",
+          "url": "https://fish.audio/blog/fish-audio-s3-pro/"
+        },
+        {
+          "name": "Voxtral Transcribe 3 technical overview",
+          "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
+        },
+        {
+          "name": "MAI-Transcribe-2.5 public preview",
+          "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10-per-hour-of-audi/4578746"
+        },
+        {
+          "name": "Detect different speakers in an audio recording",
+          "url": "https://docs.cloud.google.com/speech-to-text/docs/v1/multiple-voices?hl=en"
+        },
+        {
+          "name": "Kiro cross-device memory",
+          "url": "https://kiro.dev/blog/memory/"
+        },
+        {
+          "name": "Kiro Crew for teams",
+          "url": "https://kiro.dev/blog/crew-for-teams/"
+        },
+        {
+          "name": "Kiro enterprise management",
+          "url": "https://kiro.dev/blog/enterprise-management/"
+        },
+        {
+          "name": "AWS Quick integration with Kiro",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/"
+        },
+        {
+          "name": "AWS Ops Agent code change risk analysis",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/"
+        },
+        {
+          "name": "AWS Ops Agent directed mitigation plans",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/"
+        },
+        {
+          "name": "New Granite models help agents put enterprise documents to work",
+          "url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work"
+        },
+        {
+          "name": "Granite Docling V2 2B model card",
+          "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
+        },
+        {
+          "name": "Mistral Multimodal Embed",
+          "url": "https://mistral.ai/news/mistral-multimodal-embed/"
+        },
+        {
+          "name": "Mistral Multimodal Embed 1B model card",
+          "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
+        },
+        {
+          "name": "Nemotron-3.5-Rerank-1B-BF16 model card",
+          "url": "https://huggingface.co/nvidia/Nemotron-3.5-Rerank-1B-BF16"
+        },
+        {
+          "name": "Improve the relevance of query responses with a reranker model in Amazon Bedrock",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/rerank.html"
+        },
+        {
+          "name": "FLUX 3.1 Image",
+          "url": "https://bfl.ai/blog/flux-3-1"
+        },
+        {
+          "name": "Seed Audio 1.5",
+          "url": "https://seed.bytedance.com/en/seedaudio1_5"
+        },
+        {
+          "name": "Doubao Seed TTS 3.0 product overview",
+          "url": "https://docs.volcengine.com/docs/doubao-voice/product-overview-13?lang=zh"
+        },
+        {
+          "name": "Introducing Chronos-3: Steering forecasts with natural language",
+          "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language"
+        }
+      ],
+      "writer": "openai:gpt-6.2-astra"
+    },
+    {
       "week": "2026-W48",
       "slug": "ai-news-week-48-2026",
       "start": "2026-11-23",
