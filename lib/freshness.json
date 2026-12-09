@@ -1,16 +1,16 @@
 {
   "pages": {
     "/": {
-      "changed": "2026-12-08",
-      "hash": "1999bc4dc099f02f"
+      "changed": "2026-12-09",
+      "hash": "689812c6d34c7bd1"
     },
     "/releases": {
-      "changed": "2026-12-08",
-      "hash": "8747e1b813ee6cef"
+      "changed": "2026-12-09",
+      "hash": "ce35b0a7bbfc3e12"
     },
     "/blog/ai-news-week-49-2026": {
-      "changed": "2026-12-08",
-      "hash": "6acc8bcfc0465f0e"
+      "changed": "2026-12-09",
+      "hash": "f9f294c537bb2dd4"
     },
     "/blog/ai-news-week-48-2026": {
       "changed": "2026-12-02",
@@ -248,6 +248,18 @@
       "changed": "2026-12-08",
       "hash": "e5fe4af4beb8f484"
     },
+    "/releases/2026-12-08-alibaba-happywan": {
+      "changed": "2026-12-09",
+      "hash": "bb2c4a282032086f"
+    },
+    "/releases/2026-12-08-google-nano-banana-3": {
+      "changed": "2026-12-09",
+      "hash": "485b248283d19fe1"
+    },
+    "/releases/2026-12-08-meta-muse-ember-1-1": {
+      "changed": "2026-12-09",
+      "hash": "7935b53947b72269"
+    },
     "/releases/2026-12-07-allen-institute-for-ai-vernier": {
       "changed": "2026-12-08",
       "hash": "e9def2b3cc470307"
@@ -279,6 +291,18 @@
     "/releases/2026-12-04-alibaba-qwen4-35b-a3b": {
       "changed": "2026-12-05",
       "hash": "0911fe6dd47b6e2d"
+    },
+    "/releases/2026-12-03-baidu-paddleocr-vl-1-8": {
+      "changed": "2026-12-09",
+      "hash": "c62c0a5bc0873e0a"
+    },
+    "/releases/2026-12-03-black-forest-labs-flung-8b": {
+      "changed": "2026-12-09",
+      "hash": "f4fd6863de2e390e"
+    },
+    "/releases/2026-12-03-tether-ai-research-visionpsy2-850m-and-visionpsy2-490m": {
+      "changed": "2026-12-09",
+      "hash": "1d9a2c8673908a58"
     },
     "/releases/2026-12-03-openbmb-minicpm5-15b-a2-5b": {
       "changed": "2026-12-08",

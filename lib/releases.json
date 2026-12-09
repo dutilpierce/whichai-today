@@ -1,6 +1,156 @@
 {
-  "last_checked": "2026-12-08T21:57:41Z",
+  "last_checked": "2026-12-09T06:48:25Z",
   "entries": [
+    {
+      "id": "2026-12-08-alibaba-happywan",
+      "date": "2026-12-08",
+      "added": "2026-12-09",
+      "name": "HappyWan",
+      "provider": "Alibaba",
+      "kind": "model",
+      "status": "available",
+      "summary": "HappyWan generates videos up to 45 seconds long in one pass, guided by up to 70 image, video, or audio references.",
+      "features": [
+        "Video generation",
+        "45-second clips",
+        "70 reference inputs"
+      ],
+      "evidence": "Alibaba says HappyWan can produce a continuous 45-second clip in a single pass and accept as many as 70 reference images, videos, or audio files.",
+      "source_url": "https://www.alibabacloud.com/blog/alibabas-new-video-model-can-generate-up-to-50%25-longer-outputs_603855"
+    },
+    {
+      "id": "2026-12-08-google-gemini-image-gallery-and-custom-styles",
+      "date": "2026-12-08",
+      "added": "2026-12-09",
+      "name": "Gemini image gallery and custom styles",
+      "provider": "Google",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Gemini users can start from gallery templates or save a visual style from reference images for use across projects.",
+      "features": [
+        "Template gallery",
+        "Reusable styles"
+      ],
+      "evidence": "Google’s redesigned Gemini image editor offers ready-made templates and lets users build reusable styles from uploaded images, colors, and fonts.",
+      "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+    },
+    {
+      "id": "2026-12-08-google-google-flow-image-editor",
+      "date": "2026-12-08",
+      "added": "2026-12-09",
+      "name": "Google Flow image editor",
+      "provider": "Google",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Flow’s new web editor lets users edit up to five images together, separate layers, and extract vector artwork.",
+      "features": [
+        "Batch editing",
+        "Layer separation",
+        "SVG extraction"
+      ],
+      "evidence": "Google says the web editor supports batches of up to five images; its new Flow Tools can separate layers and extract SVG vectors.",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+    },
+    {
+      "id": "2026-12-08-google-nano-banana-3",
+      "date": "2026-12-08",
+      "added": "2026-12-09",
+      "name": "Nano Banana 3",
+      "provider": "Google",
+      "kind": "model",
+      "status": "available",
+      "summary": "Google’s image model can edit one object without changing the surrounding scene, separate an image into layers, and create transparent backgrounds.",
+      "features": [
+        "Object editing",
+        "Layer separation",
+        "Transparent backgrounds"
+      ],
+      "evidence": "Google says users can isolate an object for editing, split a flat image into background, objects, and text, or remove the background entirely.",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+      "id": "2026-12-08-intuit-and-anthropic-intuit-accountant-suite-in-claude",
+      "date": "2026-12-08",
+      "added": "2026-12-09",
+      "name": "Intuit Accountant Suite in Claude",
+      "provider": "Intuit and Anthropic",
+      "kind": "feature",
+      "status": "preview",
+      "summary": "A separate Claude plugin lets accounting firms manage multiple clients’ books in one place using the firm’s own practices.",
+      "features": [
+        "Client bookkeeping",
+        "Firm workflows"
+      ],
+      "evidence": "Intuit says the Accountant Suite plugin brings clients together in Claude and lets accountants apply their firm’s standards across those clients.",
+      "source_url": "https://quickbooks.intuit.com/r/news/intuit-and-anthropic-announce-quickbooks-in-claude/"
+    },
+    {
+      "id": "2026-12-08-intuit-and-anthropic-quickbooks-in-claude",
+      "date": "2026-12-08",
+      "added": "2026-12-09",
+      "name": "QuickBooks in Claude",
+      "provider": "Intuit and Anthropic",
+      "kind": "feature",
+      "status": "available",
+      "summary": "U.S. Claude users can categorize QuickBooks transactions, match bills to invoices, and reconcile accounts against bank statements from chat.",
+      "features": [
+        "Bookkeeping",
+        "Bank reconciliation"
+      ],
+      "evidence": "Anthropic says the plugin is available on every U.S. plan and can categorize transactions, match them to invoices and bills, and reconcile accounts.",
+      "source_url": "https://claude.com/changelog/intuit-quickbooks-in-claude"
+    },
+    {
+      "id": "2026-12-08-meta-muse-ember-1-1",
+      "date": "2026-12-08",
+      "added": "2026-12-09",
+      "name": "Muse Ember 1.1",
+      "provider": "Meta",
+      "kind": "update",
+      "status": "available",
+      "summary": "Meta updated its coding and agent model, cutting input and output prices by 30% and removing the surcharge for long prompts.",
+      "features": [
+        "Coding",
+        "Agent tasks",
+        "1M context"
+      ],
+      "evidence": "Meta reports improved coding and agent performance, a million-token context window, and rates for new input and output tokens 30% below Ember 1.0.",
+      "source_url": "https://research.meta.ai/blog/muse-ember-1-1"
+    },
+    {
+      "id": "2026-12-08-openai-email-your-dot",
+      "date": "2026-12-08",
+      "added": "2026-12-09",
+      "name": "Email your dot",
+      "provider": "OpenAI",
+      "kind": "feature",
+      "status": "available",
+      "summary": "ChatGPT dots can receive tasks, threads, and attachments at a dedicated email address and reply without needing access to the user’s inbox.",
+      "features": [
+        "Email tasks",
+        "Attachment handling",
+        "Email updates"
+      ],
+      "evidence": "OpenAI says Pro and Business users can give a dot an address, forward it messages or attachments, and receive replies without connecting their inbox.",
+      "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+      "id": "2026-12-08-openai-real-estate-agent-in-chatgpt",
+      "date": "2026-12-08",
+      "added": "2026-12-09",
+      "name": "Real Estate Agent in ChatGPT",
+      "provider": "OpenAI",
+      "kind": "feature",
+      "status": "available",
+      "summary": "A ChatGPT plugin helps residential agents draft listings, compare properties, track deal deadlines, and prepare client follow-ups.",
+      "features": [
+        "Listing drafts",
+        "Property comparisons",
+        "Deal deadlines"
+      ],
+      "evidence": "OpenAI lists property comparisons, marketing materials, deadline organization, and client correspondence as plugin workflows on eligible web and desktop plans.",
+      "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
     {
       "id": "2026-12-07-allen-institute-for-ai-vernier",
       "date": "2026-12-07",
@@ -105,6 +255,22 @@
       ],
       "evidence": "We introduce Ling-3.2-flash, a native multimodal mixture-of-experts model with 560B total parameters and 25B active per token. It supports text, image, and video inputs in a 1M-token context window.",
       "source_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+    },
+    {
+      "id": "2026-12-04-anthropic-file-checks-for-claude-inference-hooks",
+      "date": "2026-12-04",
+      "added": "2026-12-09",
+      "name": "File checks for Claude Inference hooks",
+      "provider": "Anthropic",
+      "kind": "feature",
+      "status": "preview",
+      "summary": "Claude Enterprise customers can have their security server approve or block supported file uploads before Claude stores them.",
+      "features": [
+        "Upload screening",
+        "Enterprise controls"
+      ],
+      "evidence": "Anthropic’s December 4 beta lets an Enterprise security server decide whether certain files uploaded on claude.ai may be stored.",
+      "source_url": "https://platform.claude.com/docs/en/release-notes/overview"
     },
     {
       "id": "2026-12-04-amazon-web-services-glm-5-4-on-amazon-bedrock",
@@ -229,6 +395,74 @@
       ],
       "evidence": "Multimodal MoE with 256 routed experts, ~35B parameters with ~3.8B active, plus ~20.5B per-layer n-gram embeddings. · Modalities & Context: Native text, image, and video inputs → text output, with a 1M token native context window.",
       "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "2026-12-03-baidu-paddleocr-vl-1-8",
+      "date": "2026-12-03",
+      "added": "2026-12-09",
+      "name": "PaddleOCR-VL-1.8",
+      "provider": "Baidu",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Baidu’s updated document model reconstructs tables, headings, and paragraphs across page breaks and better recognizes distorted page layouts.",
+      "features": [
+        "Document parsing",
+        "Cross-page tables",
+        "Open weights"
+      ],
+      "evidence": "The released model combines updated recognition weights with a layout detector that estimates page distortion and a module that joins content across pages.",
+      "source_url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8?hardware=l20"
+    },
+    {
+      "id": "2026-12-03-black-forest-labs-flung-8b",
+      "date": "2026-12-03",
+      "added": "2026-12-09",
+      "name": "FLUNG 8B",
+      "provider": "Black Forest Labs",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Black Forest Labs released weights for a language model that generates text by refining 128-token blocks in parallel.",
+      "features": [
+        "Text generation",
+        "Parallel decoding",
+        "Open weights"
+      ],
+      "evidence": "The announcement links the weights and describes an 8B language flow model that denoises blocks of 128 tokens rather than generating each token individually.",
+      "source_url": "https://bfl.ai/research/flung"
+    },
+    {
+      "id": "2026-12-03-mistral-ai-vibe-slides",
+      "date": "2026-12-03",
+      "added": "2026-12-09",
+      "name": "Vibe Slides",
+      "provider": "Mistral AI",
+      "kind": "feature",
+      "status": "preview",
+      "summary": "Vibe Work can build an editable PowerPoint presentation from a prompt or change a specific element in an uploaded deck.",
+      "features": [
+        "Slide generation",
+        "PowerPoint editing",
+        "Google Slides export"
+      ],
+      "evidence": "Mistral’s public preview creates slides with native PowerPoint elements, accepts targeted edits to existing decks, and can open the result in Google Slides.",
+      "source_url": "https://docs.mistral.ai/resources/release-notes/vibe-slides-public-preview"
+    },
+    {
+      "id": "2026-12-03-tether-ai-research-visionpsy2-850m-and-visionpsy2-490m",
+      "date": "2026-12-03",
+      "added": "2026-12-09",
+      "name": "VisionPsy2-850M and VisionPsy2-490M",
+      "provider": "Tether AI Research",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Tether released two compact vision-language models that run on-device, reason across multiple images, and answer follow-up questions.",
+      "features": [
+        "On-device vision",
+        "Multi-image reasoning",
+        "Open weights"
+      ],
+      "evidence": "Tether provides both the 850M and 490M models and identifies multi-image reasoning and multi-turn conversation as new capabilities for the family.",
+      "source_url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
     },
     {
       "id": "2026-12-03-anthropic-anthropic-terraform-provider",
