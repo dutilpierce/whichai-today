@@ -1,12 +1,12 @@
 {
   "pages": {
     "/": {
-      "changed": "2026-12-09",
-      "hash": "689812c6d34c7bd1"
+      "changed": "2026-12-10",
+      "hash": "35b324a167f9efee"
     },
     "/releases": {
-      "changed": "2026-12-09",
-      "hash": "ce35b0a7bbfc3e12"
+      "changed": "2026-12-10",
+      "hash": "547585bc79ec8c0b"
     },
     "/blog/ai-news-week-49-2026": {
       "changed": "2026-12-09",
@@ -247,6 +247,14 @@
     "/compare": {
       "changed": "2026-12-08",
       "hash": "e5fe4af4beb8f484"
+    },
+    "/releases/2026-12-09-google-magenta-realtime-3": {
+      "changed": "2026-12-10",
+      "hash": "96cdd1332e1404b1"
+    },
+    "/releases/2026-12-08-rhine-ai-lab-basil-1b": {
+      "changed": "2026-12-10",
+      "hash": "2781d963471d41be"
     },
     "/releases/2026-12-08-alibaba-happywan": {
       "changed": "2026-12-09",

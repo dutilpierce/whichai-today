@@ -1,6 +1,110 @@
 {
-  "last_checked": "2026-12-09T06:48:25Z",
+  "last_checked": "2026-12-10T00:56:40Z",
   "entries": [
+    {
+      "id": "2026-12-09-anthropic-async-tools-in-messages-api",
+      "date": "2026-12-09",
+      "added": "2026-12-10",
+      "name": "Async tools in Messages API",
+      "provider": "Anthropic",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Anthropic launched async tools in general availability, enabling Claude to continue working while waiting for long-running tool results.",
+      "features": [
+        "Async tools",
+        "Messages API",
+        "Claude Managed Agents"
+      ],
+      "evidence": "Today we're launching async tools, generally available in the Messages API. Async tools are also available in Claude Managed Agents, which is in public beta. With async tools, waiting for one tool no longer holds up the rest of the task, so Claude can keep working while a build or test run finishes.",
+      "source_url": "https://claude.com/resources/articles/async-tools"
+    },
+    {
+      "id": "2026-12-09-anthropic-claude-explore",
+      "date": "2026-12-09",
+      "added": "2026-12-10",
+      "name": "Claude Explore",
+      "provider": "Anthropic",
+      "kind": "feature",
+      "status": "preview",
+      "summary": "Anthropic released Explore in beta, enabling users to discover and remix shared Claude artifacts on web and desktop.",
+      "features": [
+        "Explore page",
+        "Artifacts",
+        "Web and desktop"
+      ],
+      "evidence": "Find and build on artifacts your coworkers share with the new Explore page, now in beta on web and desktop. You can now find artifacts your coworkers share, like dashboards and calculators, on Explore.",
+      "source_url": "https://claude.com/changelog/explore-is-now-in-beta"
+    },
+    {
+      "id": "2026-12-09-anthropic-claude-security-center",
+      "date": "2026-12-09",
+      "added": "2026-12-10",
+      "name": "Claude Security Center",
+      "provider": "Anthropic",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Anthropic launched Security Center in general availability for Claude Enterprise owners to review chat, Cowork, and Claude Code settings.",
+      "features": [
+        "Security Center",
+        "Enterprise",
+        "Admin controls"
+      ],
+      "evidence": "Security Center is now generally available, so Claude Enterprise Owners and members they choose can review chat, Cowork, and Claude Code security settings.",
+      "source_url": "https://claude.com/changelog/security-center-is-generally-available"
+    },
+    {
+      "id": "2026-12-09-google-magenta-realtime-3",
+      "date": "2026-12-09",
+      "added": "2026-12-10",
+      "name": "Magenta RealTime 3",
+      "provider": "Google",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Google released Magenta RealTime 3, an open-weights live accompaniment model that responds to input audio in real time.",
+      "features": [
+        "Audio-to-audio",
+        "Live accompaniment",
+        "Open weights",
+        "Full-duplex"
+      ],
+      "evidence": "Magenta RealTime 3 (MRT3) is a full-duplex audio-to-audio (A2A) live accompaniment model. It dynamically follows your harmony and rhythm, responding to changes while you play. Alongside our open-weights model, we are releasing the HelloA2A app",
+      "source_url": "https://magenta.withgoogle.com/mrt3"
+    },
+    {
+      "id": "2026-12-08-anthropic-claude-tag-in-slack",
+      "date": "2026-12-08",
+      "added": "2026-12-10",
+      "name": "Claude Tag in Slack",
+      "provider": "Anthropic",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Anthropic launched Claude Tag in Slack into general availability on Team and Enterprise plans for collaborating on tasks.",
+      "features": [
+        "Claude Tag",
+        "Slack",
+        "Team & Enterprise"
+      ],
+      "evidence": "Claude Tag in Slack is now generally available on Team and Enterprise plans, so people can tag Claude in a channel it's been added to and hand it work.",
+      "source_url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack"
+    },
+    {
+      "id": "2026-12-08-rhine-ai-lab-basil-1b",
+      "date": "2026-12-08",
+      "added": "2026-12-10",
+      "name": "Basil-1B",
+      "provider": "Rhine AI Lab",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Rhine AI Lab released Basil-1B, an open-weights one-billion-parameter diffusion language model for math and code reasoning.",
+      "features": [
+        "1B parameters",
+        "Diffusion LM",
+        "Open weights",
+        "Reasoning"
+      ],
+      "evidence": "Basil-1B is a one-billion-parameter diffusion language model for mathematics and code, trained from scratch by Rhine AI Lab at the University of Basel. This is the base post-trained checkpoint and the recommended default: 49.71% at 1,185 tok/s on one H200 (FP8 gated_of ).",
+      "source_url": "https://huggingface.co/Rhine-AI/basil-1b"
+    },
     {
       "id": "2026-12-08-alibaba-happywan",
       "date": "2026-12-08",
