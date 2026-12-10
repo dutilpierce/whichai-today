@@ -2,15 +2,15 @@
   "pages": {
     "/": {
       "changed": "2026-12-10",
-      "hash": "35b324a167f9efee"
+      "hash": "951145f8fc8ffffd"
     },
     "/releases": {
       "changed": "2026-12-10",
-      "hash": "547585bc79ec8c0b"
+      "hash": "eced83456b8c7e91"
     },
     "/blog/ai-news-week-49-2026": {
-      "changed": "2026-12-09",
-      "hash": "f9f294c537bb2dd4"
+      "changed": "2026-12-10",
+      "hash": "841d771562544d21"
     },
     "/blog/ai-news-week-48-2026": {
       "changed": "2026-12-02",
@@ -251,6 +251,10 @@
     "/releases/2026-12-09-google-magenta-realtime-3": {
       "changed": "2026-12-10",
       "hash": "96cdd1332e1404b1"
+    },
+    "/releases/2026-12-08-allen-institute-for-ai-specter3": {
+      "changed": "2026-12-10",
+      "hash": "f4d9ea97cc70b76a"
     },
     "/releases/2026-12-08-rhine-ai-lab-basil-1b": {
       "changed": "2026-12-10",

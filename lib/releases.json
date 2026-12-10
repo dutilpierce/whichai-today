@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-10T00:56:40Z",
+  "last_checked": "2026-12-10T23:29:27Z",
   "entries": [
     {
       "id": "2026-12-09-anthropic-async-tools-in-messages-api",
@@ -69,6 +69,24 @@
       ],
       "evidence": "Magenta RealTime 3 (MRT3) is a full-duplex audio-to-audio (A2A) live accompaniment model. It dynamically follows your harmony and rhythm, responding to changes while you play. Alongside our open-weights model, we are releasing the HelloA2A app",
       "source_url": "https://magenta.withgoogle.com/mrt3"
+    },
+    {
+      "id": "2026-12-08-allen-institute-for-ai-specter3",
+      "date": "2026-12-08",
+      "added": "2026-12-10",
+      "name": "SPECTER3",
+      "provider": "Allen Institute for AI",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Ai2 released SPECTER3, a family of four open embedding models for scientific literature search and patent retrieval.",
+      "features": [
+        "Embedding model",
+        "Open weights",
+        "Scientific search",
+        "Patent retrieval"
+      ],
+      "evidence": "With SPECTER3, we're releasing four embedding models of varying sizes – from 270 million parameters up to 4 billion – alongside training datasets and evaluation code.",
+      "source_url": "https://allenai.org/blog/specter3"
     },
     {
       "id": "2026-12-08-anthropic-claude-tag-in-slack",
@@ -499,6 +517,23 @@
       ],
       "evidence": "Multimodal MoE with 256 routed experts, ~35B parameters with ~3.8B active, plus ~20.5B per-layer n-gram embeddings. · Modalities & Context: Native text, image, and video inputs → text output, with a 1M token native context window.",
       "source_url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    },
+    {
+      "id": "2026-12-03-anthropic-claude-science",
+      "date": "2026-12-03",
+      "added": "2026-12-10",
+      "name": "Claude Science",
+      "provider": "Anthropic",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Anthropic made Claude Science available directly inside Claude for Pro, Max, Ultra, Team, and Enterprise users.",
+      "features": [
+        "Scientific research",
+        "Agentic workbench",
+        "Actor-critic pairs"
+      ],
+      "evidence": "Changelog: Edit December 3, 2026: Claude Science is now available in Claude. We've updated this post to reflect how to access it and how it works... Claude Science is available in beta in Claude on Pro, Max, Ultra, Team, and Enterprise plans.",
+      "source_url": "https://www.anthropic.com/news/claude-science-ai-workbench"
     },
     {
       "id": "2026-12-03-baidu-paddleocr-vl-1-8",
