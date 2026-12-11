@@ -5,12 +5,12 @@
       "hash": "951145f8fc8ffffd"
     },
     "/releases": {
-      "changed": "2026-12-10",
-      "hash": "eced83456b8c7e91"
+      "changed": "2026-12-11",
+      "hash": "8378359e59a96db0"
     },
     "/blog/ai-news-week-49-2026": {
-      "changed": "2026-12-10",
-      "hash": "841d771562544d21"
+      "changed": "2026-12-11",
+      "hash": "6877e329d03e00d3"
     },
     "/blog/ai-news-week-48-2026": {
       "changed": "2026-12-02",
@@ -283,6 +283,10 @@
     "/releases/2026-12-07-inclusionai-ling-3-2-flash": {
       "changed": "2026-12-07",
       "hash": "e46f21b5fcea2ce0"
+    },
+    "/releases/2026-12-04-microsoft-sico-gui": {
+      "changed": "2026-12-11",
+      "hash": "65e2dd12c8f9bbdb"
     },
     "/releases/2026-12-04-multiverse-computing-ash": {
       "changed": "2026-12-07",

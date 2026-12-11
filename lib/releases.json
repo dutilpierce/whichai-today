@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-10T23:29:27Z",
+  "last_checked": "2026-12-11T03:34:29Z",
   "entries": [
     {
       "id": "2026-12-09-anthropic-async-tools-in-messages-api",
@@ -377,6 +377,24 @@
       ],
       "evidence": "We introduce Ling-3.2-flash, a native multimodal mixture-of-experts model with 560B total parameters and 25B active per token. It supports text, image, and video inputs in a 1M-token context window.",
       "source_url": "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+    },
+    {
+      "id": "2026-12-04-microsoft-sico-gui",
+      "date": "2026-12-04",
+      "added": "2026-12-11",
+      "name": "Sico-GUI",
+      "provider": "Microsoft",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Microsoft released open-weight multimodal GUI agent models in four sizes designed to observe screens and automate actions on Android devices.",
+      "features": [
+        "GUI agent",
+        "Android",
+        "Vision-language",
+        "Open weights"
+      ],
+      "evidence": "Sico-GUI is a family of small vision-language models (0.8B, 2B, 4B and 9B) for agents that operate screens, released under the MIT license.",
+      "source_url": "https://huggingface.co/microsoft/Sico-GUI-4B"
     },
     {
       "id": "2026-12-04-anthropic-file-checks-for-claude-inference-hooks",
