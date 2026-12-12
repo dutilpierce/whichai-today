@@ -1,6 +1,23 @@
 {
-  "last_checked": "2026-12-11T03:34:29Z",
+  "last_checked": "2026-12-12T03:26:27Z",
   "entries": [
+    {
+      "id": "2026-12-09-ideogram-ideogram-4-6-dev",
+      "date": "2026-12-09",
+      "added": "2026-12-12",
+      "name": "Ideogram 4.6 Dev",
+      "provider": "Ideogram",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Ideogram released open weights for its 4.6 Dev image model, enabling precise step-by-step editing and generation on local GPUs.",
+      "features": [
+        "Open weights",
+        "Image editing",
+        "Text-to-image"
+      ],
+      "evidence": "Ideogram 4.6 Dev is the open-weights version. Choose it to fine-tune the model or run it on your own hardware",
+      "source_url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
+    },
     {
       "id": "2026-12-09-anthropic-async-tools-in-messages-api",
       "date": "2026-12-09",
@@ -69,6 +86,24 @@
       ],
       "evidence": "Magenta RealTime 3 (MRT3) is a full-duplex audio-to-audio (A2A) live accompaniment model. It dynamically follows your harmony and rhythm, responding to changes while you play. Alongside our open-weights model, we are releasing the HelloA2A app",
       "source_url": "https://magenta.withgoogle.com/mrt3"
+    },
+    {
+      "id": "2026-12-08-weight-space-labs-theta",
+      "date": "2026-12-08",
+      "added": "2026-12-12",
+      "name": "Theta",
+      "provider": "Weight Space Labs",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Weight Space Labs released Theta, a 3B-parameter foundation model trained on 50,000 open-weight networks to encode and decode model weights.",
+      "features": [
+        "Open weights",
+        "Foundation model",
+        "Weight space",
+        "3B parameters"
+      ],
+      "evidence": "We introduce Theta, the first foundation model of neural networks. Theta is a 3B-parameter model trained on 50,000 curated open-weight neural networks from a pool of 3.2M+ Hugging Face models. It encodes any network into a compact latent embedding and decodes embeddings back into functional weights.",
+      "source_url": "https://weightspacelabs.ai/theta/"
     },
     {
       "id": "2026-12-08-allen-institute-for-ai-specter3",

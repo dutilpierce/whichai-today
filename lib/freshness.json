@@ -1,12 +1,12 @@
 {
   "pages": {
     "/": {
-      "changed": "2026-12-10",
-      "hash": "951145f8fc8ffffd"
+      "changed": "2026-12-12",
+      "hash": "98d589d4be5abba8"
     },
     "/releases": {
-      "changed": "2026-12-11",
-      "hash": "8378359e59a96db0"
+      "changed": "2026-12-12",
+      "hash": "00ecd8abbafb8cbd"
     },
     "/blog/ai-news-week-49-2026": {
       "changed": "2026-12-11",
@@ -248,9 +248,17 @@
       "changed": "2026-12-08",
       "hash": "e5fe4af4beb8f484"
     },
+    "/releases/2026-12-09-ideogram-ideogram-4-6-dev": {
+      "changed": "2026-12-12",
+      "hash": "429a3c24bd7b502a"
+    },
     "/releases/2026-12-09-google-magenta-realtime-3": {
       "changed": "2026-12-10",
       "hash": "96cdd1332e1404b1"
+    },
+    "/releases/2026-12-08-weight-space-labs-theta": {
+      "changed": "2026-12-12",
+      "hash": "4a4d2506cf1d311a"
     },
     "/releases/2026-12-08-allen-institute-for-ai-specter3": {
       "changed": "2026-12-10",
