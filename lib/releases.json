@@ -1,6 +1,75 @@
 {
-  "last_checked": "2026-12-12T03:26:27Z",
+  "last_checked": "2026-12-12T22:42:23Z",
   "entries": [
+    {
+      "id": "2026-12-11-amazon-web-services-openai-gpt-6-3-astra-on-amazon-bedrock",
+      "date": "2026-12-11",
+      "added": "2026-12-12",
+      "name": "OpenAI GPT-6.3 Astra on Amazon Bedrock",
+      "provider": "Amazon Web Services",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Amazon Web Services announced the general availability of OpenAI's flagship model GPT-6.3 Astra on Amazon Bedrock.",
+      "features": [
+        "Amazon Bedrock",
+        "Reasoning",
+        "API"
+      ],
+      "evidence": "Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock.",
+      "source_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/"
+    },
+    {
+      "id": "2026-12-11-openai-gpt-6-3-astra",
+      "date": "2026-12-11",
+      "added": "2026-12-12",
+      "name": "GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "kind": "model",
+      "status": "available",
+      "summary": "OpenAI released GPT-6.3 Astra, its flagship reasoning model featuring persistent mode and native audio and video understanding.",
+      "features": [
+        "Reasoning",
+        "Audio",
+        "Video",
+        "Persistent mode"
+      ],
+      "evidence": "We're introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It's smarter, faster, and a better collaborator.",
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "id": "2026-12-09-google-gemini-agent-in-google-workspace",
+      "date": "2026-12-09",
+      "added": "2026-12-12",
+      "name": "Gemini agent in Google Workspace",
+      "provider": "Google",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Google rolled out the Gemini agent and specialized minis across Google Workspace apps to autonomously execute multi-step workflows.",
+      "features": [
+        "Agents",
+        "Google Workspace",
+        "Minis"
+      ],
+      "evidence": "Starting today, we are bringing the Gemini agent and minis to Google Workspace apps, expanding access to the standalone Gemini agent experience for Workspace Business plans",
+      "source_url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+    },
+    {
+      "id": "2026-12-09-google-interactions-api",
+      "date": "2026-12-09",
+      "added": "2026-12-12",
+      "name": "Interactions API",
+      "provider": "Google",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Google introduced the Interactions API, a unified stateful interface for building generative AI applications and managing multi-turn conversations with Gemini.",
+      "features": [
+        "Stateful API",
+        "Multi-turn",
+        "Tool retrieval"
+      ],
+      "evidence": "Interactions API: A unified, stateful interface for building generative AI applications with Gemini models. Use it to manage multi-turn conversations, invoke built-in tools and grounding, enable tool retrieval (preview), and orchestrate long-running background tasks.",
+      "source_url": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month"
+    },
     {
       "id": "2026-12-09-ideogram-ideogram-4-6-dev",
       "date": "2026-12-09",
