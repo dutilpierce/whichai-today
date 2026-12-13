@@ -1,6 +1,60 @@
 {
-  "last_checked": "2026-12-12T22:42:23Z",
+  "last_checked": "2026-12-13T02:02:47Z",
   "entries": [
+    {
+      "id": "2026-12-11-cloudflare-clef-2",
+      "date": "2026-12-11",
+      "added": "2026-12-13",
+      "name": "Clef 2",
+      "provider": "Cloudflare",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Cloudflare released Clef 2, an open-weight decision model evaluating text, JSON, and up to 32 images into probability distributions.",
+      "features": [
+        "Decision model",
+        "Open weights",
+        "32 images",
+        "Apache 2.0"
+      ],
+      "evidence": "Clef 2, the second generation of Cloudflare's open-weight decision models, is now on Workers AI... reads text, JSON, and up to 32 images per request... LICENSE, Apache-2.0 license.",
+      "source_url": "https://huggingface.co/Cloudflare/clef-2"
+    },
+    {
+      "id": "2026-12-11-kakao-kanana-2-o-1-3b",
+      "date": "2026-12-11",
+      "added": "2026-12-13",
+      "name": "Kanana-2-o-1.3b",
+      "provider": "Kakao",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Kakao open-sourced Kanana-2-o-1.3b, an on-device omnimodal model with 1.53 billion parameters supporting Korean and English text, vision, and speech.",
+      "features": [
+        "Omnimodal",
+        "On-device",
+        "Open weights",
+        "1.53B parameters"
+      ],
+      "evidence": "This release includes kanana-2-o-1.3b (about 1.53B parameters including audio and vision encoders), a compact model for Korean and English. The model handles general text chat, image and document understanding, speech recognition including multi-speaker transcription, spoken question answering",
+      "source_url": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b"
+    },
+    {
+      "id": "2026-12-11-thinking-machines-lab-inkling-2-mini-base",
+      "date": "2026-12-11",
+      "added": "2026-12-13",
+      "name": "Inkling 2 Mini Base",
+      "provider": "Thinking Machines Lab",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Thinking Machines released Inkling 2 Mini Base, an unaligned 26.4-billion-parameter looped mixture-of-experts pretraining checkpoint for post-training research.",
+      "features": [
+        "26.4B MoE",
+        "Looped transformer",
+        "Open weights",
+        "Apache 2.0"
+      ],
+      "evidence": "Inkling 2 Mini Base is a pretrained multimodal base model (text and image inputs, text outputs) released prior to post-training... Date of release: December 11, 2026. License: Apache 2.0... 26.4B total MoE parameters... The middle 12 layers run three times with shared weights",
+      "source_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base"
+    },
     {
       "id": "2026-12-11-amazon-web-services-openai-gpt-6-3-astra-on-amazon-bedrock",
       "date": "2026-12-11",
@@ -35,6 +89,24 @@
       ],
       "evidence": "We're introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It's smarter, faster, and a better collaborator.",
       "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "id": "2026-12-10-google-gemini-transcribe-1",
+      "date": "2026-12-10",
+      "added": "2026-12-13",
+      "name": "Gemini Transcribe 1",
+      "provider": "Google",
+      "kind": "model",
+      "status": "available",
+      "summary": "Google introduced Gemini Transcribe 1 for batch audio transcription up to eight hours long, supporting timestamps and speaker diarization.",
+      "features": [
+        "Speech-to-text",
+        "8-hour audio",
+        "Speaker diarization",
+        "Timestamps"
+      ],
+      "evidence": "Gemini Transcribe 1: Built for batch transcription on audio up to 8 hours long, offering word-level timestamps and recognition of up to 8 speakers on recordings under 15 minutes.",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
     },
     {
       "id": "2026-12-09-google-gemini-agent-in-google-workspace",

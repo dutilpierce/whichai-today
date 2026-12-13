@@ -1,12 +1,12 @@
 {
   "pages": {
     "/": {
-      "changed": "2026-12-12",
-      "hash": "37c0241669a8fde7"
+      "changed": "2026-12-13",
+      "hash": "135db40dc57105b9"
     },
     "/releases": {
-      "changed": "2026-12-12",
-      "hash": "2c47b3f6295eedc3"
+      "changed": "2026-12-13",
+      "hash": "c2d94e988b12518b"
     },
     "/blog/ai-news-week-49-2026": {
       "changed": "2026-12-11",
@@ -248,9 +248,25 @@
       "changed": "2026-12-08",
       "hash": "e5fe4af4beb8f484"
     },
+    "/releases/2026-12-11-cloudflare-clef-2": {
+      "changed": "2026-12-13",
+      "hash": "9b70273344be4b1c"
+    },
+    "/releases/2026-12-11-kakao-kanana-2-o-1-3b": {
+      "changed": "2026-12-13",
+      "hash": "49dcd841e37fe5a3"
+    },
+    "/releases/2026-12-11-thinking-machines-lab-inkling-2-mini-base": {
+      "changed": "2026-12-13",
+      "hash": "812e452246a1cffb"
+    },
     "/releases/2026-12-11-openai-gpt-6-3-astra": {
       "changed": "2026-12-12",
       "hash": "f5b8d4655ed9025d"
+    },
+    "/releases/2026-12-10-google-gemini-transcribe-1": {
+      "changed": "2026-12-13",
+      "hash": "175ee2f09c3b8568"
     },
     "/releases/2026-12-09-ideogram-ideogram-4-6-dev": {
       "changed": "2026-12-12",
