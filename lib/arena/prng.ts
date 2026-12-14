@@ -1,4 +1,4 @@
-// Seeded randomness for cosmetic choices. Authoritative arena code never calls Math.random().
+// Seeded randomness for cosmetic choices. Authoritative arena code never uses unseeded randomness.
 
 /** 32-bit seed from a string (FNV-1a). */
 export function seedFrom(text: string): number {
