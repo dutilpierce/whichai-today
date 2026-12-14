@@ -72,7 +72,7 @@ export class ArenaRenderer {
     this.renderer.toneMapping = THREE.ACESFilmicToneMapping;
     this.renderer.toneMappingExposure = 1.05;
     this.renderer.shadowMap.enabled = true;
-    this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    this.renderer.shadowMap.type = THREE.PCFShadowMap;
     canvas.addEventListener("webglcontextlost", this.handleLost, false);
 
     this.scene.background = new THREE.Color("#0b111b");

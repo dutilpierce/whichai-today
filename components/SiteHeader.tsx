@@ -9,7 +9,7 @@ function current(path: string, href: string) {
   return path === href;
 }
 
-export function SiteHeader() {
+export function SiteHeader({ arena = false }: { arena?: boolean }) {
   const path = usePathname();
   const prompt = current(path, "/prompt-builder");
   const guide = current(path, "/which-ai-should-i-use");
@@ -17,6 +17,7 @@ export function SiteHeader() {
   const releases = current(path, "/releases");
   const blog = current(path, "/blog");
   const free = current(path, "/free");
+  const inArena = path === "/arena" || path.startsWith("/arena/");
 
   return (
     <header className="mx-auto flex w-full max-w-3xl flex-wrap items-center justify-between gap-x-6 gap-y-3 px-4 pt-8">
@@ -68,6 +69,15 @@ export function SiteHeader() {
         >
           Free
         </Link>
+        {arena ? (
+          <Link
+            href="/arena"
+            aria-current={inArena ? "page" : undefined}
+            className={inArena ? "text-sm font-medium text-white" : "text-sm font-medium text-zinc-400 hover:text-white"}
+          >
+            Arena <span className="ml-0.5 rounded-full bg-amber-400/15 px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-amber-400">New</span>
+          </Link>
+        ) : null}
       </nav>
     </header>
   );

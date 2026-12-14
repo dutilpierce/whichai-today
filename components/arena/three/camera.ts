@@ -87,11 +87,12 @@ function framing(kind: ShotKind, state: PlaybackState, tick: number, shotStart: 
       if (!winner) return { position: new THREE.Vector3(mid, 2.1, 6.4), target: new THREE.Vector3(mid, 0.9, 0), fov: 36 };
       const wx = winner === "a" ? ax : bx;
       const toward = winner === "a" ? 1 : -1;
-      const phi = 0.55 - ease(local / 260) * 0.35;
-      // The result card sits on the right, so the winner is framed on the left third.
+      const drift = ease(local / 260);
+      // Shot from the winner's outer side with the defeated figure behind; the result card takes the other third
+      // of the frame (the stage puts it on the side away from the winner).
       return {
-        position: new THREE.Vector3(wx + toward * Math.sin(phi) * 4.0 + 0.6, 1.2 + ease(local / 260) * 0.25, Math.cos(phi) * 4.0),
-        target: new THREE.Vector3(wx + 0.8, 1.1, 0),
+        position: new THREE.Vector3(wx - toward * (1.15 + drift * 0.3), 1.25 + drift * 0.2, 3.9 - drift * 0.3),
+        target: new THREE.Vector3(wx + toward * 0.85, 1.1, 0),
         fov: 34,
       };
     }

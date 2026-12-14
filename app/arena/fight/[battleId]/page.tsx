@@ -5,6 +5,9 @@ import { FightView } from "@/components/arena/FightView";
 import { allBattles, battleById, categoryName, categorySlug, isCurrent, noticesFor, replayOf, title } from "@/lib/arena/host";
 import { formatDay } from "@/lib/picks";
 
+// Every page is prerendered from generateStaticParams; an unknown id renders a 404, so blocking is fine.
+export const instant = false;
+
 export function generateStaticParams() {
   return allBattles().map((battle) => ({ battleId: battle.id }));
 }

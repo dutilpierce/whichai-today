@@ -53,10 +53,17 @@ jobs:
         if: steps.kill.outputs.publish == 'true'
         run: node scripts/fact-check.mjs --scope rankings
 
+      # Archive this week's arena bouts (append-only, lib/arena/battles.json). Never blocks the rankings: a failure
+      # only skips the archive, and the arena pages still show the current bouts from the rankings themselves.
+      - name: Arena battles
+        if: steps.kill.outputs.publish == 'true'
+        continue-on-error: true
+        run: node --experimental-strip-types --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --disable-warning=ExperimentalWarning scripts/arena-publish.ts
+
       - name: Publish rankings
         id: published
         if: steps.kill.outputs.publish == 'true'
-        run: bash scripts/publish.sh "Refresh model rankings for $(date -u +%Y-%m-%d)." lib/models.json lib/history.json lib/archive.json lib/freshness.json
+        run: bash scripts/publish.sh "Refresh model rankings for $(date -u +%Y-%m-%d)." lib/models.json lib/history.json lib/archive.json lib/freshness.json lib/arena/battles.json
 
       - name: Post confirmed changes
         if: steps.kill.outputs.publish == 'true'

@@ -137,6 +137,10 @@ export function ArenaStage(props: StageProps) {
       renderer.resize(rect.width, rect.height);
       renderer.render(0, performance.now() / 1000, false);
       rendererRef.current = renderer;
+      // Opt-in performance probe: ?arenaStats exposes the renderer's draw-call and frame-cost counters.
+      if (new URLSearchParams(window.location.search).has("arenaStats")) {
+        (window as unknown as { __arenaRenderer?: ArenaRenderer }).__arenaRenderer = renderer;
+      }
       setStatus("ready");
       play();
     } catch (error) {
@@ -351,7 +355,11 @@ export function ArenaStage(props: StageProps) {
 
         {/* Result card */}
         {showResult && status === "ready" ? (
-          <div className="absolute inset-x-3 bottom-3 flex flex-col gap-2 rounded-xl bg-[#111720]/90 p-4 ring-1 ring-[#b99a63]/40 backdrop-blur sm:inset-x-auto sm:right-5 sm:bottom-5 sm:max-w-sm">
+          <div
+            className={`absolute inset-x-3 bottom-3 flex flex-col gap-2 rounded-xl bg-[#111720]/90 p-4 ring-1 ring-[#b99a63]/40 backdrop-blur sm:inset-x-auto sm:bottom-5 sm:max-w-sm ${
+              props.outcome === "b" ? "sm:left-5" : "sm:right-5"
+            }`}
+          >
             <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#b99a63]">{props.modeLabel}</p>
             <p className="font-[family-name:var(--font-fraunces)] text-lg font-semibold text-[#f1ebdd]">{props.resultTitle}</p>
             <p className="text-sm leading-6 text-[#c9d1da]">{props.resultReason}</p>

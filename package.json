@@ -7,7 +7,11 @@
     "build": "next build",
     "postbuild": "node scripts/check-schema.mjs",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test:arena": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test tests/arena/domain.test.ts tests/arena/league.test.ts",
+    "arena:publish": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/arena-publish.ts",
+    "arena:check": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/arena-publish.ts --check",
+    "arena:league": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/arena-league.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.11.0",

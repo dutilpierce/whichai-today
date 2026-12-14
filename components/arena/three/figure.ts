@@ -5,6 +5,7 @@
 import * as THREE from "three";
 import { RoundedBoxGeometry } from "three/addons/geometries/RoundedBoxGeometry.js";
 import type { Faction } from "@/lib/arena/factions";
+import { shade } from "./textures";
 
 export const JOINTS = [
   "hips",
@@ -90,6 +91,7 @@ export function buildFigure(faction: Faction): Figure {
   );
   const cloth = withRim(new THREE.MeshStandardMaterial({ color: faction.secondary, roughness: 0.82, metalness: 0.0 }));
   const trim = withRim(new THREE.MeshStandardMaterial({ color: faction.trim, roughness: 0.28, metalness: 0.88 }));
+  const mail = withRim(new THREE.MeshStandardMaterial({ color: shade(faction.secondary, -0.45), roughness: 0.55, metalness: 0.55 }));
   const leather = withRim(new THREE.MeshStandardMaterial({ color: "#2b2520", roughness: 0.78, metalness: 0.05 }));
   const glowMaterial = new THREE.MeshStandardMaterial({ color: "#000000", emissive: faction.glow, emissiveIntensity: 1.8, roughness: 1 });
   materials.push(glowMaterial);
@@ -141,14 +143,19 @@ export function buildFigure(faction: Faction): Figure {
   mesh(new RoundedBoxGeometry(0.2, 0.32, 0.04, 2, 0.015), cloth, hips, [0, -0.13, 0.19]);
   mesh(new RoundedBoxGeometry(0.21, 0.04, 0.05, 1, 0.01), trim, hips, [0, -0.28, 0.195]);
   // Breastplate.
+  // Broad, flattened plate that tapers to the waist, with a center ridge and banded abdomen.
   mesh(
-    lathe([[0.0, -0.04], [0.2, -0.03], [0.25, 0.08], [0.27, 0.2], [0.24, 0.3], [0.15, 0.37], [0.0, 0.39]], 24),
+    lathe([[0.0, -0.04], [0.17, -0.03], [0.22, 0.06], [0.26, 0.18], [0.27, 0.27], [0.23, 0.33], [0.13, 0.38], [0.0, 0.39]], 28),
     armor,
     chest,
     [0, 0, 0],
     undefined,
-    [1, 1, 0.74],
+    [1.14, 1, 0.68],
   );
+  mesh(new RoundedBoxGeometry(0.035, 0.28, 0.04, 1, 0.012), trim, chest, [0, 0.17, 0.175], [-0.12, 0, 0]);
+  for (const y of [0.06, 0.13]) {
+    mesh(new THREE.TorusGeometry(0.175, 0.022, 6, 28), armor, spine, [0, y, 0], [Math.PI / 2, 0, 0], [1.05, 0.76, 1]);
+  }
   mesh(new THREE.TorusGeometry(0.205, 0.018, 6, 24, Math.PI), trim, chest, [0, 0.27, 0.02], [-0.2, 0, 0], [1, 1, 0.75]);
   const gem = mesh(new THREE.OctahedronGeometry(0.045, 0), glowMaterial, chest, [0, 0.16, 0.2]);
   gem.castShadow = false;
@@ -162,6 +169,14 @@ export function buildFigure(faction: Faction): Figure {
       eye.castShadow = false;
     }
   };
+  // Great helm: a turned shell with a brow band, a face ridge and a recessed glowing slit.
+  const helmShell = () => {
+    mesh(lathe([[0.0, 0.43], [0.1, 0.42], [0.17, 0.38], [0.205, 0.31], [0.215, 0.2], [0.21, 0.1], [0.19, 0.02], [0.15, -0.02], [0.0, -0.02]], 28), armor, head, [0, 0, 0], undefined, [1, 1, 1.08]);
+    mesh(new THREE.TorusGeometry(0.216, 0.016, 8, 40), trim, head, [0, 0.255, 0], [Math.PI / 2, 0, 0], [1, 1.08, 1]);
+    mesh(new RoundedBoxGeometry(0.03, 0.15, 0.03, 1, 0.01), trim, head, [0, 0.105, 0.226]);
+    mesh(new THREE.BoxGeometry(0.24, 0.044, 0.012), dark, head, [0, 0.205, 0.229]).castShadow = false;
+    mesh(new THREE.BoxGeometry(0.19, 0.011, 0.006), glowMaterial, head, [0, 0.205, 0.236]).castShadow = false;
+  };
   switch (faction.helm) {
     case "hood": {
       mesh(new THREE.SphereGeometry(headRadius * 1.12, 24, 18), cloth, head, [0, 0.2, -0.01], undefined, [1, 1.12, 1.08]);
@@ -172,9 +187,7 @@ export function buildFigure(faction: Faction): Figure {
       break;
     }
     case "crest": {
-      mesh(new THREE.SphereGeometry(headRadius, 24, 18), armor, head, [0, 0.2, 0], undefined, [0.95, 1.12, 1.05]);
-      mesh(new THREE.BoxGeometry(0.26, 0.05, 0.05), dark, head, [0, 0.19, 0.19]).castShadow = false;
-      eyes(0.205, 0.19, 0.055, 0.07);
+      helmShell();
       const fin = new THREE.Shape();
       fin.moveTo(0, 0);
       fin.quadraticCurveTo(-0.05, 0.22, -0.32, 0.18);
@@ -184,18 +197,14 @@ export function buildFigure(faction: Faction): Figure {
       break;
     }
     case "halo": {
-      mesh(new THREE.SphereGeometry(headRadius, 24, 18), armor, head, [0, 0.2, 0], undefined, [0.95, 1.1, 1.05]);
-      mesh(new THREE.BoxGeometry(0.24, 0.045, 0.05), dark, head, [0, 0.2, 0.19]).castShadow = false;
-      eyes(0.205, 0.2, 0.055, 0.065);
+      helmShell();
       const halo = mesh(new THREE.TorusGeometry(0.27, 0.016, 8, 48), glowMaterial, head, [0, 0.3, -0.16], [0.25, 0, 0]);
       halo.castShadow = false;
       mesh(new THREE.OctahedronGeometry(0.05, 0), glowMaterial, head, [0, 0.36, 0.17], undefined, [0.7, 1.4, 0.7]).castShadow = false;
       break;
     }
     case "crown": {
-      mesh(new THREE.SphereGeometry(headRadius, 24, 18), armor, head, [0, 0.2, 0], undefined, [0.92, 1.08, 1.02]);
-      mesh(new THREE.BoxGeometry(0.22, 0.04, 0.05), dark, head, [0, 0.2, 0.19]).castShadow = false;
-      eyes(0.205, 0.2, 0.05, 0.06);
+      helmShell();
       const crescent = mesh(new THREE.TorusGeometry(0.2, 0.03, 8, 32, Math.PI * 1.25), trim, head, [0, 0.42, -0.02], [0, 0, Math.PI * -0.125]);
       crescent.scale.set(1, 0.9, 1);
       break;
@@ -208,9 +217,7 @@ export function buildFigure(faction: Faction): Figure {
       break;
     }
     case "horned": {
-      mesh(new THREE.SphereGeometry(headRadius, 24, 18), armor, head, [0, 0.2, 0], undefined, [1, 1.05, 1.05]);
-      mesh(new THREE.BoxGeometry(0.26, 0.05, 0.05), dark, head, [0, 0.19, 0.19]).castShadow = false;
-      eyes(0.205, 0.19, 0.06, 0.06);
+      helmShell();
       for (const s of [-1, 1]) {
         const horn = mesh(new THREE.ConeGeometry(0.05, 0.3, 10), trim, head, [s * 0.2, 0.34, -0.02], [0, 0, s * -0.9]);
         horn.scale.set(1, 1, 1);
@@ -218,9 +225,7 @@ export function buildFigure(faction: Faction): Figure {
       break;
     }
     default: {
-      mesh(new THREE.SphereGeometry(headRadius, 24, 18), armor, head, [0, 0.2, 0], undefined, [0.96, 1.08, 1.04]);
-      mesh(new THREE.BoxGeometry(0.25, 0.045, 0.05), dark, head, [0, 0.19, 0.19]).castShadow = false;
-      eyes(0.205, 0.19, 0.055, 0.065);
+      helmShell();
       mesh(new THREE.TorusGeometry(0.2, 0.025, 6, 24, Math.PI), trim, head, [0, 0.22, 0], [0, Math.PI / 2, 0], [1, 1.1, 1]);
     }
   }
@@ -234,7 +239,7 @@ export function buildFigure(faction: Faction): Figure {
     // Layered pauldrons.
     mesh(new THREE.SphereGeometry(0.15 * bulk, 20, 12, 0, Math.PI * 2, 0, Math.PI * 0.55), armor, shoulder, [side * 0.03, 0.02, 0], [0, 0, side * -0.35], [1.15, 0.85, 1.05]);
     mesh(new THREE.SphereGeometry(0.135 * bulk, 20, 10, 0, Math.PI * 2, 0, Math.PI * 0.42), trim, shoulder, [side * 0.05, -0.05, 0], [0, 0, side * -0.45], [1.15, 0.7, 1.0]);
-    mesh(new THREE.CapsuleGeometry(0.066, 0.16, 4, 10), cloth, shoulder, [0, -0.14, 0]);
+    mesh(new THREE.CapsuleGeometry(0.066, 0.16, 4, 10), mail, shoulder, [0, -0.14, 0]);
     mesh(new THREE.SphereGeometry(0.07, 12, 10), trim, elbow, [0, 0, 0]);
     mesh(lathe([[0.062, 0.0], [0.07, -0.08], [0.085, -0.2], [0.1, -0.24], [0.09, -0.26], [0.0, -0.26]], 14), armor, elbow, [0, 0, 0]);
     mesh(new RoundedBoxGeometry(0.11, 0.12, 0.1, 2, 0.03), leather, wrist, [0, -0.05, 0.0]);
@@ -245,7 +250,7 @@ export function buildFigure(faction: Faction): Figure {
     [lHip, lKnee, lAnkle],
     [rHip, rKnee, rAnkle],
   ] as const) {
-    mesh(new THREE.CapsuleGeometry(0.09, 0.2, 4, 10), cloth, hip, [0, -0.18, 0]);
+    mesh(new THREE.CapsuleGeometry(0.09, 0.2, 4, 10), mail, hip, [0, -0.18, 0]);
     mesh(new THREE.SphereGeometry(0.075, 12, 10), trim, knee, [0, 0, 0.03], undefined, [1, 1, 0.9]);
     mesh(lathe([[0.075, 0.02], [0.09, -0.08], [0.095, -0.18], [0.08, -0.3], [0.0, -0.32]], 14), armor, knee, [0, 0, 0], undefined, [1, 1, 0.9]);
     mesh(new RoundedBoxGeometry(0.14, 0.1, 0.26, 2, 0.04), leather, ankle, [0, -0.02, 0.05]);

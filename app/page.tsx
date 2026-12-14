@@ -1,3 +1,4 @@
+import { ArenaTeaser } from "@/components/arena/HostLinks";
 import { HomeTool } from "@/components/HomeTool";
 import models from "@/lib/models.json";
 import { ReleaseFeed } from "@/components/ReleaseFeed";
@@ -21,6 +22,7 @@ export default function Home() {
   return (
     <HomeTool latest={latest} updated={updated}>
       <ReleaseFeed entries={rows} />
+      <ArenaTeaser />
     </HomeTool>
   );
 }

@@ -6,6 +6,9 @@ import { FightView, scoreText } from "@/components/arena/FightView";
 import { currentBattles, currentTitleFight, historyFor, noticesFor, title, titles } from "@/lib/arena/host";
 
 // "general" lives at /arena itself.
+// Every page is prerendered from generateStaticParams; an unknown id renders a 404, so blocking is fine.
+export const instant = false;
+
 export function generateStaticParams() {
   return titles()
     .filter((t) => t.slug !== "general")

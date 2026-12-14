@@ -16,6 +16,7 @@ export const STALE_HOURS = 20;
 // so editing it always builds.
 export const DATA_FILES = new Set([
   "lib/apps.json",
+  "lib/arena/battles.json",
   "lib/archive.json",
   "lib/blog.json",
   "lib/freshness.json",

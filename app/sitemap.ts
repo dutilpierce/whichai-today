@@ -4,6 +4,8 @@ import { blogPosts } from "@/lib/blog";
 import { modelRecords } from "@/lib/catalog";
 import { indexedPairs } from "@/lib/compare";
 import { modelIndexed, pairIndexed, taskIndexed } from "@/lib/indexing";
+import { arenaEnabled } from "@/lib/arena/flags";
+import { titles as arenaTitles } from "@/lib/arena/host";
 import { releaseIndexed } from "@/lib/release-rows";
 import { releaseEntries } from "@/lib/releases";
 import { pageDates } from "@/lib/freshness";
@@ -55,5 +57,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...modelRecords().filter(modelIndexed).map((model) => item(`/models/${model.slug}`, "daily", 0.6)),
     item("/compare", "daily", 0.8),
     ...indexedPairs().map((record) => item(`/compare/${record.pair}`, "daily", 0.7)),
+    // The arena's substantive pages, only when the feature is on. Battle records and the league stay out (noindex).
+    ...(arenaEnabled()
+      ? [
+          item("/arena", "weekly", 0.6),
+          item("/arena/methodology", "monthly", 0.4),
+          ...arenaTitles()
+            .filter((t) => t.slug !== "general")
+            .map((t) => item(`/arena/${t.slug}`, "weekly", 0.5)),
+        ]
+      : []),
   ];
 }
