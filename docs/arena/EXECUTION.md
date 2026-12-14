@@ -27,12 +27,12 @@ The notice asks to run `next upgrade`; that is the owner's call and has not been
 | P01 domain | done | 13 domain tests incl. 1,200 seeded fixtures; `scripts/arena-publish.ts` idempotent, 21 records |
 | P02 shell | done | `/arena`, `/arena/[category]`, `/arena/fight/[id]`, `/arena/league`, `/arena/methodology`; SSR text result |
 | P03 3D slice | done, iterating | three.js renderer in `components/arena/three/`; full title fight plays, seeks, skips; screenshots inspected |
-| P04 art/polish | in progress | tuning rim/bloom/flash/camera after first visual review |
+| P04 art/polish | partial | great helms, plate, mail, palettes, camera framing tuned; premium-art gate NOT met (ART_BIBLE) |
 | P05 data/history | done (v1) | belts, title history, pending/close/aging/stale notices, historical records |
 | P06 league | done (engine) | 48 league tests; balance report in LEAGUE.md; live runs gated off; no real games |
-| P07 share | partial | Web Share / copy link works; OG images per route pending; sandbox not built (flag off) |
-| P08 hardening | pending | browser matrix, a11y, perf numbers |
-| P09 handoff | pending | |
+| P07 share | done (v1) | Web Share / copy link; OG cards per route; clips not built; sandbox not built (flags off) |
+| P08 hardening | done locally | TEST_PLAN.md: 61 tests, build, prod-flag-off check, mobile, no-WebGL, keyboard, perf |
+| P09 handoff | done | NEXT_STEPS.md; branch pushed for a Vercel preview |
 
 ## Log
 
@@ -45,8 +45,4 @@ The notice asks to run `next upgrade`; that is the owner's call and has not been
 
 ## Next actions
 
-1. Rebuild, re-inspect frames (intro, exchange, decisive, result), mobile 390×844 and 360px.
-2. Nav link + homepage teaser + compare-page "Watch this matchup" links (flagged).
-3. OG images for arena routes; sitemap entries only when flag on.
-4. Performance notes (draw calls, triangles, frame cost), reduced-motion and no-WebGL checks.
-5. Push branch for a Vercel preview (preview builds have the Arena on).
+See NEXT_STEPS.md. Engineering: real-device perf, screen-reader audit, optional poster stills and clips.

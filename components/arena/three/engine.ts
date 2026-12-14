@@ -71,6 +71,8 @@ export class ArenaRenderer {
     this.renderer.outputColorSpace = THREE.SRGBColorSpace;
     this.renderer.toneMapping = THREE.ACESFilmicToneMapping;
     this.renderer.toneMappingExposure = 1.05;
+    // Count draw calls across all post-processing passes, not just the last one.
+    this.renderer.info.autoReset = false;
     this.renderer.shadowMap.enabled = true;
     this.renderer.shadowMap.type = THREE.PCFShadowMap;
     canvas.addEventListener("webglcontextlost", this.handleLost, false);
@@ -221,6 +223,7 @@ export class ArenaRenderer {
   render(tick: number, time: number, playing: boolean) {
     if (this.contextLost || !this.index) return;
     const start = performance.now();
+    this.renderer.info.reset();
     const state = stateAt(this.index, tick);
     for (const side of ["a", "b"] as const) this.placeFigure(side, this.figures[side]!, state, time);
     const anchors = { a: this.anchors("a"), b: this.anchors("b") };
