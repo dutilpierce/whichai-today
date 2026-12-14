@@ -40,9 +40,24 @@ original fanfare. Muted by default.
 | Fraunces, Geist | Google Fonts via next/font (already used by the host) | SIL OFL 1.1 |
 | three.js 0.187.0 | npm | MIT |
 
-## Premium-art gate: NOT MET
+## Premium-art gate: NOT MET (pipeline ready, waiting on a Meshy key)
 
-The figures are crafted procedural figurines, not sculpted, retopologized, hand-painted rigs. Reaching the brief's
-premium bar needs authored GLB characters (shared rig, clips, contact markers) from an artist or an approved
-generation tool. The renderer's figure module is the single swap point: replace `buildFigure` with a GLB loader that
-fills the same joint map and the rest (motion, effects, camera, timeline) is unchanged.
+The figures shipped today are crafted procedural figurines. Generated characters replace them per faction with no
+other code change:
+
+1. `npm run arena:assets -- plan`: prompts, clip roles, credit estimate (65 credits per fighter; all 9 ≈ 585).
+2. `npm run arena:assets -- library`: picks one Meshy library animation per role (idle, walk, strike, heavy,
+   cast, block, hit, yield, victory, taunt) into `scripts/arena-assets.actions.json` for review.
+3. `npm run arena:assets -- generate --max-credits N --faction <id>`: text → textured model (meshy-7.5, A-pose,
+   remeshed to ~18k triangles) → auto-rig (Mixamo skeleton, 1.8 m) → 10 clips in one GLB → downloaded at once
+   (Meshy deletes API output after 3 days) → compressed (WebP 1024 textures, Meshopt geometry) →
+   `public/arena/models/<faction>.glb` + manifest entry (sha256, size, triangles, clip map, task ids, license).
+4. The renderer (`components/arena/three/fighters.ts`) loads a faction's GLB when the manifest lists it and
+   drives its clips from the replay: clip times are time-warped so each attack's own contact frame lands on the
+   replay's contact tick (verified with a synthetic fixture: strike −50°, cast −90°, heavy −40° exactly at contact).
+   Any load failure falls back to the figurine.
+
+License: paid-plan Meshy output is owned by the customer (Meshy Terms §3.2, 2026-12-04); free-plan output would be
+CC BY 4.0 and is not used. Prompts describe original characters only: no real people, brands, logos or existing
+game designs. `public/arena/models/fixture-celestials.glb` is a code-built test mannequin, marked `fixture`,
+only loaded locally with `?arenaFixtures`.

@@ -9,9 +9,11 @@
 
 ## Owner decisions (I can't make these)
 
-1. **Premium character art.** The current figures are polished procedural figurines, not sculpted rigs. Options:
-   commission an artist for one shared rig + 3 faction GLBs, or approve a generation tool (Meshy, Tripo…) and its
-   cost. The renderer has one swap point (`buildFigure` in `components/arena/three/figure.ts`).
+1. **Premium character art (Meshy pipeline ready).** Owner: subscribe to Meshy Pro ($20/month, 1,000 credits;
+   API needs Pro), create an API key at meshy.ai/developers/keys, and put `MESHY_API_KEY=…` in `.env.local`
+   (git-ignored). Then: `npm run arena:assets -- library` (free), a 2-fighter pilot
+   (`generate --max-credits 130 --faction celestials --faction legion`), review in the browser, then the rest
+   (~455 more credits). Paid-plan output is owned by the site; cancel the plan afterwards if no more is needed.
 2. **Public launch.** Merge + set `ARENA_ENABLED=true` after a look at the preview and a real-phone check.
 3. **Tactical League spend.** Needs: API keys in GitHub/Vercel secrets, real per-token prices in the config, and a
    budget (suggested pilot $5/day, $30 total, $1/match). Then `ARENA_LEAGUE_RUNS_ENABLED=true`. Also decide rules v1

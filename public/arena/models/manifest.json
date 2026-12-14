@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "note": "Generated arena characters. Written by scripts/arena-assets.ts; licenses per entry. Factions without an entry use the procedural figurine.",
+  "models": [
+    {
+      "factionId": "celestials",
+      "file": "fixture-celestials.glb",
+      "fixture": true,
+      "sha256": "4cd5b64fa9559b7689a51984fdc87a26c600e6ebab2c0eb305837a44dd232e0f",
+      "bytes": 16704,
+      "triangles": 192,
+      "clips": {
+        "idle": {
+          "name": "idle"
+        },
+        "walk": {
+          "name": "walk"
+        },
+        "strike": {
+          "name": "strike",
+          "contact": 0.45
+        },
+        "heavy": {
+          "name": "heavy",
+          "contact": 0.75
+        },
+        "cast": {
+          "name": "cast",
+          "contact": 0.5
+        },
+        "block": {
+          "name": "block"
+        },
+        "hit": {
+          "name": "hit"
+        },
+        "yield": {
+          "name": "yield"
+        },
+        "victory": {
+          "name": "victory"
+        },
+        "taunt": {
+          "name": "taunt"
+        }
+      },
+      "license": "Synthetic test fixture built in code (scripts/arena-fixture-model.ts). Not art; never shown in production.",
+      "source": "scripts/arena-fixture-model.ts",
+      "generated": "2026-12-14"
+    }
+  ]
+}

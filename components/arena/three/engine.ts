@@ -13,8 +13,7 @@ import { buildArena, type ArenaSet } from "./arena";
 import { ArenaAudio } from "./audio";
 import { cameraAt, planShots, type CameraMode } from "./camera";
 import { Effects, type ActorAnchors } from "./effects";
-import { buildFigure, JOINTS, type Figure } from "./figure";
-import { poseFor } from "./motion";
+import { createFighter, type Fighter } from "./fighters";
 
 export type Quality = "high" | "medium" | "low";
 
@@ -39,7 +38,6 @@ export interface RendererOptions {
   onContextLost?: () => void;
 }
 
-const DEG = Math.PI / 180;
 
 export class ArenaRenderer {
   private renderer: THREE.WebGLRenderer;
@@ -50,7 +48,7 @@ export class ArenaRenderer {
   private arena: ArenaSet;
   private effects = new Effects();
   readonly audio = new ArenaAudio();
-  private figures: Partial<Record<Side, Figure>> = {};
+  private figures: Partial<Record<Side, Fighter>> = {};
   private factions: Partial<Record<Side, Faction>> = {};
   private rimLights: Partial<Record<Side, THREE.PointLight>> = {};
   private index: IndexedReplay | null = null;
@@ -131,31 +129,34 @@ export class ArenaRenderer {
     this.options.onContextLost?.();
   };
 
-  setReplay(replay: Replay, factions: Record<Side, Faction>) {
+  /** Load both fighters (a generated model when one exists for the faction, else the figurine). */
+  async setReplay(replay: Replay, factions: Record<Side, Faction>, opts: { allowFixtures?: boolean } = {}) {
     this.index = indexReplay(replay);
     this.shots = planShots(this.index);
-    for (const side of ["a", "b"] as const) {
+    const loaded = await Promise.all((["a", "b"] as const).map((side) => createFighter(factions[side], { allowFixtures: Boolean(opts.allowFixtures) })));
+    (["a", "b"] as const).forEach((side, i) => {
       const old = this.figures[side];
       if (old) {
         this.scene.remove(old.root);
         old.dispose();
       }
-      const figure = buildFigure(factions[side]);
-      this.figures[side] = figure;
+      const fighter = loaded[i];
+      this.figures[side] = fighter;
       this.factions[side] = factions[side];
-      this.scene.add(figure.root);
+      this.scene.add(fighter.root);
       if (!this.rimLights[side]) {
         const light = new THREE.PointLight(factions[side].glow, 4, 4.5, 2);
         this.rimLights[side] = light;
         this.scene.add(light);
       }
       this.rimLights[side]!.color.set(factions[side].glow);
-    }
+    });
     const sigil = (f: Faction) => f.id;
     this.arena.setBanners(
       { primary: factions.a.trim, secondary: factions.a.primary, trim: factions.a.trim, sigil: sigil(factions.a) },
       { primary: factions.b.trim, secondary: factions.b.primary, trim: factions.b.trim, sigil: sigil(factions.b) },
     );
+    return { a: loaded[0].kind, b: loaded[1].kind };
   }
 
   setOptions(options: Partial<RendererOptions>) {
@@ -173,31 +174,15 @@ export class ArenaRenderer {
     this.camera.updateProjectionMatrix();
   }
 
-  private placeFigure(side: Side, figure: Figure, state: PlaybackState, time: number) {
+  private placeFigure(side: Side, fighter: Fighter, state: PlaybackState, time: number) {
     const actor = state[side];
-    const pose = poseFor(actor, time, side === "a" ? 0 : 1.7);
     const facing = side === "a" ? 1 : -1;
+    const lunge = fighter.apply(actor, time, side === "a" ? 0 : 1.7, this.options.reducedEffects);
     // Face the opponent, turned a little toward the camera so faces and weapons read.
     const yaw = facing * (Math.PI / 2 - 0.42);
-    figure.root.position.set(actor.x + facing * pose.lunge, 0, actor.z);
-    figure.root.rotation.y = actor.walking !== null && actor.z < -0.05 ? (side === "a" ? 0.9 : -0.9) + yaw * 0.3 : yaw;
-    figure.body.position.y = pose.crouch;
-    for (const joint of JOINTS) {
-      const e = pose[joint];
-      figure.joints[joint].rotation.set(e[0] * DEG, e[1] * DEG, e[2] * DEG);
-    }
-    // Hit flash and a dimmer defeated figure.
-    const flash = actor.sinceHit !== null && actor.sinceHit < 10 && !this.options.reducedEffects ? (1 - actor.sinceHit / 10) * 0.9 : 0;
-    figure.uniforms.flash.value = flash;
+    fighter.root.position.set(actor.x + facing * lunge, 0, actor.z);
+    fighter.root.rotation.y = actor.walking !== null && actor.z < -0.05 ? (side === "a" ? 0.9 : -0.9) + yaw * 0.3 : yaw;
     const defeated = actor.pose?.pose === "yield";
-    figure.uniforms.rim.value = defeated ? 0.08 : 0.24;
-    figure.updateCape(time, actor.walking !== null ? 0.4 : pose.lunge, Math.max(0, -pose.crouch));
-    figure.orbiters.forEach((o, k) => {
-      const a = time * 1.6 + (k / figure.orbiters.length) * Math.PI * 2;
-      o.position.set(Math.cos(a) * 0.55, 1.35 + Math.sin(a * 1.3) * 0.1 + pose.crouch, Math.sin(a) * 0.55);
-      o.rotation.y = time * 2;
-    });
-    for (const m of figure.glowMaterials) m.emissiveIntensity = defeated ? 0.5 : 1.8;
     const rim = this.rimLights[side];
     if (rim) {
       rim.position.set(actor.x - facing * 0.9, 2.1, actor.z - 1.1);
@@ -206,15 +191,12 @@ export class ArenaRenderer {
   }
 
   private anchors(side: Side): ActorAnchors {
-    const figure = this.figures[side]!;
-    figure.root.updateMatrixWorld(true);
-    const v = (o: THREE.Object3D) => o.getWorldPosition(new THREE.Vector3());
+    const fighter = this.figures[side]!;
+    fighter.root.updateMatrixWorld(true);
     return {
-      chest: v(figure.chestAnchor),
-      weaponTip: v(figure.weaponTip),
-      offHand: v(figure.offHand),
-      feet: figure.root.position.clone(),
-      facing: figure.root.rotation.y,
+      ...fighter.anchors(),
+      feet: fighter.root.position.clone(),
+      facing: fighter.root.rotation.y,
       glow: new THREE.Color(this.factions[side]!.glow),
     };
   }

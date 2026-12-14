@@ -132,7 +132,9 @@ export function ArenaStage(props: StageProps) {
           setStatus("error");
         },
       });
-      renderer.setReplay(replay, { a: props.a.faction, b: props.b.faction });
+      // Dev-only test models are used only when asked for and never in production builds.
+      const allowFixtures = process.env.NODE_ENV !== "production" && new URLSearchParams(window.location.search).has("arenaFixtures");
+      await renderer.setReplay(replay, { a: props.a.faction, b: props.b.faction }, { allowFixtures });
       const rect = stage.getBoundingClientRect();
       renderer.resize(rect.width, rect.height);
       renderer.render(0, performance.now() / 1000, false);
