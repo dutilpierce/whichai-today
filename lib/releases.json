@@ -1,6 +1,92 @@
 {
-  "last_checked": "2026-12-13T02:02:47Z",
+  "last_checked": "2026-12-14T01:57:32Z",
   "entries": [
+    {
+      "id": "2026-12-11-ace-music-ace-music-v1-flash",
+      "date": "2026-12-11",
+      "added": "2026-12-14",
+      "name": "ACE Music v1 Flash",
+      "provider": "ACE Music",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Musicians can generate a complete song on their own computer from a description and optional lyrics, and listen while it is being generated.",
+      "features": [
+        "Text to music",
+        "Streaming audio",
+        "Local inference",
+        "Open weights"
+      ],
+      "evidence": "The model card provides downloadable weights for local inference and says Flash streams full songs from a description and optional lyrics.",
+      "source_url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+      "id": "2026-12-11-google-cloud-gpt-6-3-astra-on-google-cloud",
+      "date": "2026-12-11",
+      "added": "2026-12-14",
+      "name": "GPT-6.3 Astra on Google Cloud",
+      "provider": "Google Cloud",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Google Cloud customers can send text and images to OpenAI’s Astra model through the Responses API.",
+      "features": [
+        "Vision",
+        "Responses API",
+        "Structured outputs"
+      ],
+      "evidence": "Google Cloud lists GPT 6.3 Astra as generally available, with text and image inputs, text output, Responses API support, and structured outputs.",
+      "source_url": "https://docs.cloud.google.com/gemini/platform/models/partner-models/openai/gpt-6-3-astra"
+    },
+    {
+      "id": "2026-12-11-openai-healthcare-configurations-for-astra-luna-and-terra",
+      "date": "2026-12-11",
+      "added": "2026-12-14",
+      "name": "Healthcare configurations for Astra, Luna, and Terra",
+      "provider": "OpenAI",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Eligible developers can use additional Astra, Luna, and Terra configurations that search a dedicated medical index and cite evidence in their answers.",
+      "features": [
+        "Medical search",
+        "Citations",
+        "Responses API"
+      ],
+      "evidence": "The December 11 release notes name GPT-6.3 Astra Healthcare, GPT-6 Luna Healthcare, and GPT-6.1 Terra Healthcare and describe their dedicated search index and citations.",
+      "source_url": "https://help-lb.openai.com/en/articles/9624314-model-release-notes"
+    },
+    {
+      "id": "2026-12-11-openai-persistent-reasoning-in-the-responses-api",
+      "date": "2026-12-11",
+      "added": "2026-12-14",
+      "name": "Persistent reasoning in the Responses API",
+      "provider": "OpenAI",
+      "kind": "feature",
+      "status": "preview",
+      "summary": "Developers can give Astra up to 24 hours per turn to use tools, check its progress, and retry a task.",
+      "features": [
+        "Reasoning",
+        "Tool use",
+        "24-hour turns"
+      ],
+      "evidence": "The API guide identifies persistent reasoning as a beta and gives Astra a 24-hour deadline to work toward a goal across tool calls.",
+      "source_url": "https://developers.openai.com/api/docs/guides/persistent-reasoning"
+    },
+    {
+      "id": "2026-12-11-openai-video-understanding-tool-in-the-responses-api",
+      "date": "2026-12-11",
+      "added": "2026-12-14",
+      "name": "Video understanding tool in the Responses API",
+      "provider": "OpenAI",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Astra can choose which parts of a video to inspect, using both frames and audio from uploaded or externally hosted files.",
+      "features": [
+        "Video understanding",
+        "Audio",
+        "Responses API"
+      ],
+      "evidence": "The video_read tool lets the model request frames or audio from specific segments of an uploaded file or a video kept on the developer’s systems.",
+      "source_url": "https://developers.openai.com/api/docs/guides/tools-video-understanding"
+    },
     {
       "id": "2026-12-11-cloudflare-clef-2",
       "date": "2026-12-11",
@@ -91,6 +177,92 @@
       "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/"
     },
     {
+      "id": "2026-12-10-fireworks-ai-forge-cyber-1",
+      "date": "2026-12-10",
+      "added": "2026-12-14",
+      "name": "Forge-cyber-1",
+      "provider": "Fireworks AI",
+      "kind": "model",
+      "status": "preview",
+      "summary": "Fireworks announced a private preview of a model trained to repair security vulnerabilities in code.",
+      "features": [
+        "Vulnerability repair",
+        "Private preview"
+      ],
+      "evidence": "Fireworks trained the model to fix vulnerabilities in its own codebase and says preview access is restricted to customers who pass verification.",
+      "source_url": "https://fireworks.ai/research/hardening-our-codebase-with-forge-cyber-1-a-specialized-model-for-vulnerability-repair"
+    },
+    {
+      "id": "2026-12-10-google-gemini-transcribe-live-1",
+      "date": "2026-12-10",
+      "added": "2026-12-14",
+      "name": "Gemini Transcribe Live 1",
+      "provider": "Google",
+      "kind": "update",
+      "status": "available",
+      "summary": "Google’s streaming transcription model recognizes speech in 88 languages and accepts custom vocabulary to better capture specialized terms on live calls.",
+      "features": [
+        "Streaming transcription",
+        "88 languages",
+        "Custom vocabulary"
+      ],
+      "evidence": "Google distinguishes Live from its batch model: Live supports 88 languages, handles noisy phone calls, and accepts up to 1,000 custom terms.",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+      "id": "2026-12-10-llamaindex-ocria-nano-1-5",
+      "date": "2026-12-10",
+      "added": "2026-12-14",
+      "name": "OCRia-nano-1.5",
+      "provider": "LlamaIndex",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "LiteParse’s updated models read multilingual text and reconstruct tables from documents on a CPU, including directly in a browser.",
+      "features": [
+        "OCR",
+        "Table extraction",
+        "CPU inference",
+        "Open weights"
+      ],
+      "evidence": "LlamaIndex rebuilt its text recognizers and table model; the browser demo downloads the models and processes the document on the user’s device.",
+      "source_url": "https://www.llamaindex.ai/blog/introducing-ocria-nano-1-5"
+    },
+    {
+      "id": "2026-12-10-steelman-labs-dexter-1-0-8b",
+      "date": "2026-12-10",
+      "added": "2026-12-14",
+      "name": "Dexter-1 0.8B",
+      "provider": "Steelman Labs",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Dexter reads the screen as video and follows short instructions by moving the cursor, clicking, dragging, or scrolling.",
+      "features": [
+        "Computer use",
+        "Vision",
+        "Mouse control",
+        "Open weights"
+      ],
+      "evidence": "Steelman’s downloadable computer-use model takes a short instruction and screen frames as input, then controls the mouse directly.",
+      "source_url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B"
+    },
+    {
+      "id": "2026-12-10-tether-ai-research-qvac-transcribepsy2",
+      "date": "2026-12-10",
+      "added": "2026-12-14",
+      "name": "QVAC TranscribePsy2",
+      "provider": "Tether AI Research",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Tether released speech recognition models that run offline on phones and laptops, covering 25 European languages or eight in the smaller version.",
+      "features": [
+        "Offline transcription",
+        "On-device audio",
+        "Open weights"
+      ],
+      "evidence": "Tether identifies two open-weight releases: TranscribePsy2-0.6B transcribes 25 European languages locally, while the compact TranscribePsy2-250M-EU-sub supports eight.",
+      "source_url": "https://tether.io/news/tether-introduces-transcribepsy2-for-offline-speech-recognition-across-25-european-languages/"
+    },
+    {
       "id": "2026-12-10-google-gemini-transcribe-1",
       "date": "2026-12-10",
       "added": "2026-12-13",
@@ -107,6 +279,125 @@
       ],
       "evidence": "Gemini Transcribe 1: Built for batch transcription on audio up to 8 hours long, offering word-level timestamps and recognition of up to 8 speakers on recordings under 15 minutes.",
       "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+      "id": "2026-12-09-abundance-orion-s",
+      "date": "2026-12-09",
+      "added": "2026-12-14",
+      "name": "Orion-S",
+      "provider": "Abundance",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Abundance released downloadable weights for a model that tracks the wearer’s hands in three dimensions from stereo camera footage.",
+      "features": [
+        "Hand tracking",
+        "Stereo vision",
+        "Open weights"
+      ],
+      "evidence": "Abundance describes Orion’s stereo hand tracking and makes the 41M-parameter Orion-S variant downloadable with weights free for noncommercial use.",
+      "source_url": "https://orion.abundance.company/"
+    },
+    {
+      "id": "2026-12-09-google-google-ai-ultra-in-third-party-coding-agents",
+      "date": "2026-12-09",
+      "added": "2026-12-14",
+      "name": "Google AI Ultra in third-party coding agents",
+      "provider": "Google",
+      "kind": "feature",
+      "status": "preview",
+      "summary": "Personal Ultra subscribers can use Gemini in coding agents such as Amp and OpenCode with a separate monthly allowance.",
+      "features": [
+        "Coding agents",
+        "Plan integration"
+      ],
+      "evidence": "Google’s pilot lets eligible subscribers connect their personal Ultra plan to participating agents without using their Gemini app or Antigravity allowance.",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+      "id": "2026-12-09-llamaindex-evaluate-in-llamaparse",
+      "date": "2026-12-09",
+      "added": "2026-12-14",
+      "name": "Evaluate in LlamaParse",
+      "provider": "LlamaIndex",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Teams can compare parsing and extraction settings on their own documents to see which configuration meets their accuracy and cost requirements.",
+      "features": [
+        "Document parsing",
+        "Extraction",
+        "Custom evaluations"
+      ],
+      "evidence": "LlamaIndex launched Evaluate inside LlamaParse so customers can test Parse and Extract on their own evaluation sets and compare quality against cost.",
+      "source_url": "https://www.llamaindex.ai/blog/introducing-evaluate-run-your-own-document-ai-evals"
+    },
+    {
+      "id": "2026-12-09-midjourney-midjourney-v9",
+      "date": "2026-12-09",
+      "added": "2026-12-14",
+      "name": "Midjourney V9",
+      "provider": "Midjourney",
+      "kind": "model",
+      "status": "available",
+      "summary": "Midjourney’s new default image model follows longer prompts, renders lettering more reliably, and adds a Thinking mode and 4K upscaling.",
+      "features": [
+        "Image generation",
+        "Typography",
+        "Thinking mode",
+        "4K upscaling"
+      ],
+      "evidence": "Midjourney dates the default switch to December 9 and documents longer prompts, improved text rendering, a Thinking option, and a new 4K upscaler.",
+      "source_url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+    },
+    {
+      "id": "2026-12-09-perplexity-multiplayer-for-teammates",
+      "date": "2026-12-09",
+      "added": "2026-12-14",
+      "name": "Multiplayer for Teammates",
+      "provider": "Perplexity",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Colleagues and multiple AI teammates can now share project files, edit the same deliverables, and coordinate work in Slack.",
+      "features": [
+        "Shared projects",
+        "Multiple agents",
+        "Slack"
+      ],
+      "evidence": "Perplexity launched Multiplayer on the web for Max subscribers and enabled enterprises, letting users invite colleagues and agents into projects or Slack channels.",
+      "source_url": "https://www.perplexity.ai/en-GB/hub/blog/multiplayer-teammates"
+    },
+    {
+      "id": "2026-12-09-skywork-ai-skyaudio-v1",
+      "date": "2026-12-09",
+      "added": "2026-12-14",
+      "name": "SkyAudio-V1",
+      "provider": "Skywork AI",
+      "kind": "model",
+      "status": "available",
+      "summary": "A single audio model can answer questions about a recording, generate audio from text, and edit mixtures of speech, music, and environmental sounds.",
+      "features": [
+        "Audio understanding",
+        "Audio generation",
+        "Audio editing"
+      ],
+      "evidence": "Skywork’s December 9 release lists an audio API and describes one model for understanding, generating, and editing speech, music, and sound events together.",
+      "source_url": "https://github.com/SkyworkAI/SkyAudio-V1"
+    },
+    {
+      "id": "2026-12-09-weride-genesis-2-0",
+      "date": "2026-12-09",
+      "added": "2026-12-14",
+      "name": "GENESIS 2.0",
+      "provider": "WeRide",
+      "kind": "update",
+      "status": "announced",
+      "summary": "WeRide’s driving simulation model can generate rare traffic situations and test how different decisions play out from the same starting point.",
+      "features": [
+        "World model",
+        "Driving simulation",
+        "Scenario generation"
+      ],
+      "evidence": "WeRide says its upgraded proprietary model controls scene variables, generates difficult cases on demand, and simulates alternative futures from identical starting conditions.",
+      "source_url": "https://ir.weride.ai/news-releases/news-release-details/weride-unveils-genesis-20-advancing-world-models-reconstructing"
     },
     {
       "id": "2026-12-09-google-gemini-agent-in-google-workspace",
@@ -227,6 +518,57 @@
       ],
       "evidence": "Magenta RealTime 3 (MRT3) is a full-duplex audio-to-audio (A2A) live accompaniment model. It dynamically follows your harmony and rhythm, responding to changes while you play. Alongside our open-weights model, we are releasing the HelloA2A app",
       "source_url": "https://magenta.withgoogle.com/mrt3"
+    },
+    {
+      "id": "2026-12-08-generalist-gen-1-6",
+      "date": "2026-12-08",
+      "added": "2026-12-14",
+      "name": "GEN-1.6",
+      "provider": "Generalist",
+      "kind": "update",
+      "status": "preview",
+      "summary": "Generalist’s updated robotics models retain more information across observations and better predict the next action on unfamiliar physical tasks.",
+      "features": [
+        "Robotics",
+        "Multimodal memory",
+        "Early access"
+      ],
+      "evidence": "Generalist reports lower next-action prediction error and improved multimodal memory over GEN-1.5; the new models are available to early-access partners.",
+      "source_url": "https://generalistai.com/blog/gen-1.6"
+    },
+    {
+      "id": "2026-12-08-perplexity-security-teammates",
+      "date": "2026-12-08",
+      "added": "2026-12-14",
+      "name": "Security Teammates",
+      "provider": "Perplexity",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Enterprise security teams can use agents to investigate alerts across connected tools, collect evidence, and prepare fixes for human approval.",
+      "features": [
+        "Alert triage",
+        "Security plugins",
+        "Human approval"
+      ],
+      "evidence": "Perplexity made its security teammates and plugins available to enterprises; the agents prepare evidence-backed fixes and seek approval before consequential actions.",
+      "source_url": "https://www.perplexity.ai/en-GB/hub/blog/always-on-defense-with-perplexity-teammates"
+    },
+    {
+      "id": "2026-12-08-tencent-wemm-embedding-omni",
+      "date": "2026-12-08",
+      "added": "2026-12-14",
+      "name": "WeMM-Embedding-Omni",
+      "provider": "Tencent",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Tencent released embedding models that let developers search across text, images, scanned documents, audio, and video.",
+      "features": [
+        "Embeddings",
+        "Multimodal search",
+        "Open weights"
+      ],
+      "evidence": "Tencent’s December 8 release entry lists downloadable Omni checkpoints for text, images, visual documents, audio, and video.",
+      "source_url": "https://github.com/Tencent/WeMM-Embedding"
     },
     {
       "id": "2026-12-08-weight-space-labs-theta",
