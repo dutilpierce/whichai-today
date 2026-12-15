@@ -1,12 +1,12 @@
 {
   "pages": {
     "/": {
-      "changed": "2026-12-14",
-      "hash": "d6bc620bbb97b72a"
+      "changed": "2026-12-15",
+      "hash": "2054a42b31ca8c0d"
     },
     "/releases": {
-      "changed": "2026-12-14",
-      "hash": "923a1ce23e149a92"
+      "changed": "2026-12-15",
+      "hash": "c07fdd7ad5d5fee4"
     },
     "/blog/ai-news-week-49-2026": {
       "changed": "2026-12-11",
@@ -268,6 +268,10 @@
       "changed": "2026-12-12",
       "hash": "f5b8d4655ed9025d"
     },
+    "/releases/2026-12-10-grafana-labs-grafana-o11y-1-flash": {
+      "changed": "2026-12-15",
+      "hash": "aba17b347ed425b2"
+    },
     "/releases/2026-12-10-fireworks-ai-forge-cyber-1": {
       "changed": "2026-12-14",
       "hash": "710a990b66471de5"
@@ -291,6 +295,10 @@
     "/releases/2026-12-10-google-gemini-transcribe-1": {
       "changed": "2026-12-13",
       "hash": "175ee2f09c3b8568"
+    },
+    "/releases/2026-12-09-black-forest-labs-flux-3-1-video": {
+      "changed": "2026-12-15",
+      "hash": "1c181142222e12cc"
     },
     "/releases/2026-12-09-abundance-orion-s": {
       "changed": "2026-12-14",

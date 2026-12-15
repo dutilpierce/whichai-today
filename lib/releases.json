@@ -1,6 +1,40 @@
 {
-  "last_checked": "2026-12-14T01:57:32Z",
+  "last_checked": "2026-12-15T07:43:20Z",
   "entries": [
+    {
+      "id": "2026-12-14-openai-dots-global-rollout",
+      "date": "2026-12-14",
+      "added": "2026-12-15",
+      "name": "Dots global rollout",
+      "provider": "OpenAI",
+      "kind": "feature",
+      "status": "available",
+      "summary": "OpenAI expanded its autonomous Dots agents globally to ChatGPT Plus, Pro, and Business users, enabling them by default in Enterprise workspaces.",
+      "features": [
+        "Autonomous agents",
+        "ChatGPT Plus and Pro",
+        "Global availability"
+      ],
+      "evidence": "Update on December 14, 2026: Dots are now available globally on ChatGPT Plus, Pro, and all Business plans, including in the European Economic Area, the UK, and Switzerland. They're also on by default in ChatGPT Enterprise workspaces.",
+      "source_url": "https://openai.com/index/introducing-dots/"
+    },
+    {
+      "id": "2026-12-11-github-gpt-6-3-astra-in-github-copilot",
+      "date": "2026-12-11",
+      "added": "2026-12-15",
+      "name": "GPT-6.3 Astra in GitHub Copilot",
+      "provider": "GitHub",
+      "kind": "feature",
+      "status": "available",
+      "summary": "OpenAI's GPT-6.3 Astra reasoning model became generally available across GitHub Copilot for agentic coding and terminal work.",
+      "features": [
+        "Agentic coding",
+        "Terminal tasks",
+        "General availability"
+      ],
+      "evidence": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work.",
+      "source_url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"
+    },
     {
       "id": "2026-12-11-ace-music-ace-music-v1-flash",
       "date": "2026-12-11",
@@ -177,6 +211,40 @@
       "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/"
     },
     {
+      "id": "2026-12-10-github-image-generation-in-github-copilot",
+      "date": "2026-12-10",
+      "added": "2026-12-15",
+      "name": "Image generation in GitHub Copilot",
+      "provider": "GitHub",
+      "kind": "feature",
+      "status": "available",
+      "summary": "GitHub Copilot made conversational image generation generally available, powered by GPT Image 2.5 Flare.",
+      "features": [
+        "Image generation",
+        "GPT Image 2.5 Flare",
+        "General availability"
+      ],
+      "evidence": "You can describe the image you need in chat and get a file you can use in your project now that this feature is generally available. ... Copilot uses GPT Image 2.5 Flare to generate the image, previews it in the conversation, and saves it to your project.",
+      "source_url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/"
+    },
+    {
+      "id": "2026-12-10-grafana-labs-grafana-o11y-1-flash",
+      "date": "2026-12-10",
+      "added": "2026-12-15",
+      "name": "Grafana O11y-1 Flash",
+      "provider": "Grafana Labs",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Grafana released a 27-billion-parameter open-weight model specialized in observability tasks like building dashboards, querying data, and investigating incidents.",
+      "features": [
+        "27B parameters",
+        "Observability",
+        "Open weights"
+      ],
+      "evidence": "We're releasing Grafana O11y-1 Flash, a 27-billion-parameter open-weight model fine-tuned for observability. It helps your agent work through the steps behind a useful answer: finding relevant data sources, interpreting tool results, and recovering when a tool call fails.",
+      "source_url": "https://grafana.com/whats-new/2026-12-10-introducing-grafana-o11y-1-flash--an-open-weight-model-for-observability/"
+    },
+    {
       "id": "2026-12-10-fireworks-ai-forge-cyber-1",
       "date": "2026-12-10",
       "added": "2026-12-14",
@@ -279,6 +347,23 @@
       ],
       "evidence": "Gemini Transcribe 1: Built for batch transcription on audio up to 8 hours long, offering word-level timestamps and recognition of up to 8 speakers on recordings under 15 minutes.",
       "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+      "id": "2026-12-09-black-forest-labs-flux-3-1-video",
+      "date": "2026-12-09",
+      "added": "2026-12-15",
+      "name": "FLUX 3.1 Video",
+      "provider": "Black Forest Labs",
+      "kind": "model",
+      "status": "available",
+      "summary": "Black Forest Labs introduced a foundation model for reference-to-video generation that creates videos with audio from combined images, clips, and sound.",
+      "features": [
+        "Reference-to-video",
+        "Video with audio",
+        "Visual consistency"
+      ],
+      "evidence": "FLUX 3.1 Video is Black Forest Labs' model for reference-to-video generation. It combines images, video clips and audio in one request and generates video with sound, keeping people and products consistent across shots.",
+      "source_url": "https://bfl.ai/blog/flux-3-1-video"
     },
     {
       "id": "2026-12-09-abundance-orion-s",
