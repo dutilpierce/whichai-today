@@ -1,6 +1,483 @@
 {
   "posts": [
     {
+      "week": "2026-W50",
+      "slug": "ai-news-week-50-2026",
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "title": "AI This Week: OpenAI Releases GPT-6.3 Astra and 55 More Updates (Dec 7-13, 2026)",
+      "description": "OpenAI launched GPT-6.3 Astra with persistent reasoning, Anthropic brought Claude Tag to Slack, and 56 total releases dropped during the week of Dec 7-13, 2026.",
+      "takeaways": [
+        "OpenAI launched its flagship reasoning model, [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/), on Dec 11 with native audio and video understanding and 24-hour persistent reasoning runs.",
+        "Major cloud platforms immediately adopted Astra, with general availability landing simultaneously on [Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/) and [Google Cloud](https://docs.cloud.google.com/gemini/platform/models/partner-models/openai/gpt-6-3-astra) on Dec 11.",
+        "Anthropic brought [Claude Tag in Slack](https://claude.com/resources/articles/claude-tag-generally-available-in-slack) to general availability on Dec 8, alongside read-only GitHub code browsing and dedicated Intuit bookkeeping tools.",
+        "Midjourney set [Midjourney V9](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version) as its default generator on Dec 9, adding a Thinking mode and integrated 4K upscaling.",
+        "Open-weight releases surged with 15 community checkpoints, including Cloudflare's [Clef 2](https://huggingface.co/Cloudflare/clef-2) decision model and Grafana's 27-billion-parameter [Grafana O11y-1 Flash](https://grafana.com/whats-new/2026-12-10-introducing-grafana-o11y-1-flash--an-open-weight-model-for-observability/).",
+        "Leaderboards held steady this week, leaving [Claude Fable 5.2](/models/claude-fable-5-2) at the top of [Coding](/coding) and [Reasoning](/reasoning), while [Gemini 4 Carbon](/models/gemini-4-carbon) kept the lead in [General Chat](/general)."
+      ],
+      "sections": [
+        {
+          "id": "openai-launches-gpt-6-3-astra-across-developers-and-cloud-gi",
+          "heading": "OpenAI Launches GPT-6.3 Astra Across Developers and Cloud Giants",
+          "paragraphs": [
+            "OpenAI capped off the week on Dec 11 with the release of its latest flagship reasoning model, [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/). As detailed on the [WhichAI Astra release page](/releases/2026-12-11-openai-gpt-6-3-astra), the model integrates multimodal capabilities directly into its reasoning loop, accepting text, image, audio, and video inputs natively. OpenAI designed the system to tackle complex multistep work, positioning it as an upgrade over prior iterations like [GPT-6 Astra](/models/gpt-6-astra) and [GPT-6.2 Astra](/models/gpt-6-2-astra).",
+            "A central addition for developers is [persistent reasoning in the Responses API](https://developers.openai.com/api/docs/guides/persistent-reasoning), launched in beta on Dec 11. Instead of timing out during deep analysis, Astra can take up to 24 hours per turn to execute shell commands, call external tools, inspect intermediate findings, and self-correct when an approach stalls, as noted on [WhichAI](/releases/2026-12-11-openai-persistent-reasoning-in-the-responses-api). OpenAI also introduced a dedicated [video understanding tool](https://developers.openai.com/api/docs/guides/tools-video-understanding) on Dec 11, which lets the model inspect user-specified video clips and audio tracks from uploaded or remote files without downloading unnecessary frames, documented on [WhichAI](/releases/2026-12-11-openai-video-understanding-tool-in-the-responses-api).",
+            "Cloud distribution was instantaneous. On Dec 11, Amazon Web Services rolled out [OpenAI GPT-6.3 Astra on Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/), giving AWS customers direct serverless API access, as tracked on [WhichAI](/releases/2026-12-11-amazon-web-services-openai-gpt-6-3-astra-on-amazon-bedrock). That same day, Google Cloud announced general availability for [GPT-6.3 Astra on Google Cloud](https://docs.cloud.google.com/gemini/platform/models/partner-models/openai/gpt-6-3-astra), supporting structured outputs and text-and-image inputs through the Responses API, covered on [WhichAI](/releases/2026-12-11-google-cloud-gpt-6-3-astra-on-google-cloud). GitHub also pushed [GPT-6.3 Astra into GitHub Copilot](https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/) on Dec 11 for terminal commands and agentic workflows, detailed on [WhichAI](/releases/2026-12-11-github-gpt-6-3-astra-in-github-copilot).",
+            "OpenAI broadened industry-specific support on Dec 11 by releasing [Healthcare configurations for Astra, Luna, and Terra](https://help-lb.openai.com/en/articles/9624314-model-release-notes). Described on [WhichAI](/releases/2026-12-11-openai-healthcare-configurations-for-astra-luna-and-terra), these configurations tap into specialized medical indexes and return strict source citations. Earlier in the week on Dec 8, OpenAI also shipped two ChatGPT productivity features: [Email your dot](https://help.openai.com/en/articles/6825453-chatgpt-release-notes), letting users assign tasks and forward attachments to a dedicated bot email address without opening full inbox access (details on [WhichAI](/releases/2026-12-08-openai-email-your-dot)), and a specialized [Real Estate Agent in ChatGPT](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) to draft listings and organize transaction deadlines (tracked on [WhichAI](/releases/2026-12-08-openai-real-estate-agent-in-chatgpt))."
+          ]
+        },
+        {
+          "id": "collaborative-agents-expand-across-slack-github-and-enterpri",
+          "heading": "Collaborative Agents Expand Across Slack, GitHub, and Enterprise Workspaces",
+          "paragraphs": [
+            "Workplace chat platforms became the primary surface for autonomous agents this week. On Dec 8, Anthropic brought [Claude Tag in Slack](https://claude.com/resources/articles/claude-tag-generally-available-in-slack) into general availability for Team and Enterprise subscribers, as documented on [WhichAI](/releases/2026-12-08-anthropic-claude-tag-in-slack). Team members can mention Claude in channels and hand off complex drafting and analysis tasks. This followed Anthropic's Dec 7 rollout of [Claude Tag read-only GitHub access](https://claude.com/changelog/claude-tag-read-only-github-access), which lets administrators allow staff to query codebases directly in Slack without risking accidental pull requests or unauthorized code pushes, noted on [WhichAI](/releases/2026-12-07-anthropic-claude-tag-read-only-github-access).",
+            "Cursor advanced collaborative engineering on Dec 7 with [Grok Build multiplayer agents](https://cursor.com/changelog/multiplayer-slack), tracked on [WhichAI](/releases/2026-12-07-cursor-grok-build-multiplayer-agents). Engineers can invite teammates to steer the same running agent inside Slack, Microsoft Teams, or a GitHub pull request, ensuring each participant's individual repository permissions remain enforced. Meanwhile, Perplexity targeted cross-functional teams on Dec 9 by rolling out [Multiplayer for Teammates](https://www.perplexity.ai/en-GB/hub/blog/multiplayer-teammates), enabling Max subscribers and enterprise groups to edit deliverables and coordinate research agents inside Slack, covered on [WhichAI](/releases/2026-12-09-perplexity-multiplayer-for-teammates).",
+            "Enterprise security and workflow operations also saw deep automation updates. Perplexity released [Security Teammates](https://www.perplexity.ai/en-GB/hub/blog/always-on-defense-with-perplexity-teammates) on Dec 8, allowing security analysts to deploy agents that triage alerts across integrated systems, assemble audit trails, and prepare remediation plans for human review before execution, as noted on [WhichAI](/releases/2026-12-08-perplexity-security-teammates). On Dec 9, Anthropic introduced [Claude Security Center](https://claude.com/changelog/security-center-is-generally-available), providing enterprise administrators with a single dashboard to audit permissions across chat, Cowork, and Claude Code (covered on [WhichAI](/releases/2026-12-09-anthropic-claude-security-center)).",
+            "General workplace software gained built-in autonomous help as well. Google deployed the [Gemini agent in Google Workspace](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace) on Dec 9, expanding standalone agent execution and specialized minis across Workspace Business tiers, as tracked on [WhichAI](/releases/2026-12-09-google-gemini-agent-in-google-workspace). For financial workflows, Intuit and Anthropic partnered on Dec 8 to launch [QuickBooks in Claude](https://claude.com/changelog/intuit-quickbooks-in-claude) across U.S. tiers to reconcile statements and categorize receipts, accompanied by a preview of the [Intuit Accountant Suite in Claude](https://quickbooks.intuit.com/r/news/intuit-and-anthropic-announce-quickbooks-in-claude/) for multi-client bookkeeping firms, both detailed on [WhichAI](/releases/2026-12-08-intuit-and-anthropic-quickbooks-in-claude) and [WhichAI's Accountant Suite page](/releases/2026-12-08-intuit-and-anthropic-intuit-accountant-suite-in-claude)."
+          ]
+        },
+        {
+          "id": "creative-generation-upgrades-across-video-audio-and-image-to",
+          "heading": "Creative Generation Upgrades Across Video, Audio, and Image Tools",
+          "paragraphs": [
+            "Visual model releases clustered heavily between Dec 8 and Dec 10. Midjourney rolled out [Midjourney V9](https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version) as its default image generation engine on Dec 9, covered on [WhichAI](/releases/2026-12-09-midjourney-midjourney-v9). Version 9 substantially improves typography rendering, expands long-prompt obedience, integrates native 4K upscaling, and introduces a Thinking mode that reasons through visual composition before synthesis.",
+            "Google pushed multiple creative upgrades to its visual lineup. On Dec 8, it launched [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/), a localized image editing model capable of modifying isolated objects without altering background contexts, separating flat scenes into layered elements, and producing transparent cutouts (detailed on [WhichAI](/releases/2026-12-08-google-nano-banana-3)). Accompanying the model were new [Gemini image gallery and custom styles](https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/) on [WhichAI](/releases/2026-12-08-google-gemini-image-gallery-and-custom-styles) and the web-based [Google Flow image editor](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/) on [WhichAI](/releases/2026-12-08-google-google-flow-image-editor), which lets designers edit batches of five images, extract SVG paths, and split visual layers.",
+            "Video generation expanded into unified multimodal pipelines. Black Forest Labs released [FLUX 3.1 Video](https://bfl.ai/blog/flux-3-1-video) on Dec 9, tracked on [WhichAI](/releases/2026-12-09-black-forest-labs-flux-3-1-video). The foundation model processes text prompts, reference images, audio files, and video clips within a single request, generating synchronized video and sound while maintaining character and product consistency across cuts. Alibaba released [HappyWan](https://www.alibabacloud.com/blog/alibabas-new-video-model-can-generate-up-to-50%25-longer-outputs_603855) on Dec 8, producing continuous 45-second clips in a single generation step guided by up to 70 multimodal reference files, as noted on [WhichAI](/releases/2026-12-08-alibaba-happywan).",
+            "Developers also received new image synthesis options directly inside coding environments. GitHub made [Image generation in GitHub Copilot](https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/) generally available on Dec 10, covered on [WhichAI](/releases/2026-12-10-github-image-generation-in-github-copilot). Powered by GPT Image 2.5 Flare, the feature allows software engineers to describe UI mockups, icons, or placeholder artwork in the chat panel and insert the generated asset straight into their codebase.",
+            "Audio models also took major strides forward. On Dec 9, Skywork AI published [SkyAudio-V1](https://github.com/SkyworkAI/SkyAudio-V1) on [WhichAI](/releases/2026-12-09-skywork-ai-skyaudio-v1), a unified system that comprehends, generates, and edits mixed speech, sound effects, and music. Google followed on Dec 10 with two business audio offerings: [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/) for batch processing files up to eight hours long with speaker diarization (tracked on [WhichAI](/releases/2026-12-10-google-gemini-transcribe-1)), and [Gemini Transcribe Live 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/) for live streaming transcription across 88 languages with custom vocabulary support (tracked on [WhichAI](/releases/2026-12-10-google-gemini-transcribe-live-1))."
+          ]
+        },
+        {
+          "id": "open-weight-innovation-spans-observability-physics-and-edge-",
+          "heading": "Open-Weight Innovation Spans Observability, Physics, and Edge Hardware",
+          "paragraphs": [
+            "Open-weight models tackled specialized operational problems this week rather than generic chat. Grafana Labs published [Grafana O11y-1 Flash](https://grafana.com/whats-new/2026-12-10-introducing-grafana-o11y-1-flash--an-open-weight-model-for-observability/) on Dec 10, documented on [WhichAI](/releases/2026-12-10-grafana-labs-grafana-o11y-1-flash). The 27-billion-parameter open-weight model is trained to assist systems engineers by querying metrics sources, diagnosing telemetry errors, and generating Grafana dashboards.",
+            "Cloudflare released [Clef 2](https://huggingface.co/Cloudflare/clef-2) under an Apache 2.0 license on Dec 11, available on Workers AI and tracked on [WhichAI](/releases/2026-12-11-cloudflare-clef-2). Clef 2 functions as an open decision engine, analyzing text, structured JSON, and up to 32 images per call to output precise probability distributions for classification and routing. Thinking Machines Lab introduced [Inkling 2 Mini Base](https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base) on Dec 11, detailed on [WhichAI](/releases/2026-12-11-thinking-machines-lab-inkling-2-mini-base). The 26.4-billion-parameter mixture-of-experts model uses an Apache 2.0 license and a looped transformer architecture where middle layers process data three times with shared parameters.",
+            "Scientific and visual domain models also gained significant open releases. On Dec 7, the Allen Institute for AI published [Vernier](https://allenai.org/blog/weather-downscaling), an open-weights model that downscales standard NOAA forecasts into 100-meter microclimate grids showing hyper-local wind, temperature, and dew point shifts, as tracked on [WhichAI](/releases/2026-12-07-allen-institute-for-ai-vernier). Ai2 followed on Dec 8 with [SPECTER3](https://allenai.org/blog/specter3), providing four scientific embedding models ranging from 270M to 4B parameters to power literature and patent search, covered on [WhichAI](/releases/2026-12-08-allen-institute-for-ai-specter3). Ideogram also contributed to local graphics on Dec 9 by releasing weights for [Ideogram 4.6 Dev](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev), covered on [WhichAI](/releases/2026-12-09-ideogram-ideogram-4-6-dev).",
+            "Edge-ready speech and language weights arrived for on-device deployment. On Dec 7, Cohere released [Cohere Transcribe 2.0](https://huggingface.co/CohereLabs/cohere-transcribe-2.0), a 2-billion-parameter open model supporting 14 languages with word timestamps and verbatim transcription modes, detailed on [WhichAI](/releases/2026-12-07-cohere-cohere-transcribe-2-0). Tether AI Research followed on Dec 10 with [QVAC TranscribePsy2](https://tether.io/news/tether-introduces-transcribepsy2-for-offline-speech-recognition-across-25-european-languages/) on [WhichAI](/releases/2026-12-10-tether-ai-research-qvac-transcribepsy2), offering offline transcription across 25 European languages in a 600M model and eight languages in a 250M parameter footprint. Kakao added [Kanana-2-o-1.3b](https://huggingface.co/kakaocorp/kanana-2-o-1.3b) on Dec 11, giving developers a 1.53B omnimodal checkpoint for bilingual Korean-English vision, speech, and text (tracked on [WhichAI](/releases/2026-12-11-kakao-kanana-2-o-1-3b))."
+          ]
+        },
+        {
+          "id": "developer-infrastructure-and-api-enhancements",
+          "heading": "Developer Infrastructure and API Enhancements",
+          "paragraphs": [
+            "Infrastructure providers focused on reducing latency, improving tool execution, and cutting token costs this week. Amazon Web Services revamped its foundation model portal on Dec 7 with the [Amazon Bedrock console](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/), as noted on [WhichAI](/releases/2026-12-07-amazon-web-services-amazon-bedrock-console). The revised console unifies model catalog benchmarking, interactive Workbench testing, and regional API usage monitoring.",
+            "Anthropic addressed agent bottlenecks on Dec 9 by releasing [Async tools in Messages API](https://claude.com/resources/articles/async-tools) to general availability, tracked on [WhichAI](/releases/2026-12-09-anthropic-async-tools-in-messages-api). With async tools, Claude can continue planning or processing other steps rather than idling while waiting for long external compilation jobs or test suites to complete. Anthropic also launched [Claude Explore](https://claude.com/changelog/explore-is-now-in-beta) in beta on Dec 9, letting enterprise coworkers share, discover, and remix interactive Claude artifacts like dashboards and calculators across desktop and web (detailed on [WhichAI](/releases/2026-12-09-anthropic-claude-explore)).",
+            "Google introduced the [Interactions API](https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month) on Dec 9, providing developers with a unified stateful endpoint for Gemini models, as tracked on [WhichAI](/releases/2026-12-09-google-interactions-api). The API natively tracks multi-turn state, exposes built-in tool retrieval, and orchestrates background jobs. Google also expanded developer access on Dec 9 through [Google AI Ultra in third-party coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/), letting personal Ultra subscribers use Gemini in coding tools such as Amp and OpenCode under a dedicated monthly quota (covered on [WhichAI](/releases/2026-12-09-google-google-ai-ultra-in-third-party-coding-agents)).",
+            "Meta upgraded its developer coding tier on Dec 8 with [Muse Ember 1.1](https://research.meta.ai/blog/muse-ember-1-1), detailed on [WhichAI](/releases/2026-12-08-meta-muse-ember-1-1). The update supports a 1-million-token context window, improves agent task benchmarks, cuts base token pricing by 30% relative to Ember 1.0, and completely eliminates long-prompt surcharges. For document extraction pipelines, LlamaIndex shipped [Evaluate in LlamaParse](https://www.llamaindex.ai/blog/introducing-evaluate-run-your-own-document-ai-evals) on Dec 9 on [WhichAI](/releases/2026-12-09-llamaindex-evaluate-in-llamaparse) alongside lightweight [OCRia-nano-1.5](https://www.llamaindex.ai/blog/introducing-ocria-nano-1-5) models on Dec 10 for on-device table extraction on CPUs (covered on [WhichAI](/releases/2026-12-10-llamaindex-ocria-nano-1-5))."
+          ]
+        },
+        {
+          "id": "current-ai-category-rankings-claude-and-gemini-hold-the-top-",
+          "heading": "Current AI Category Rankings: Claude and Gemini Hold the Top Spots",
+          "paragraphs": [
+            "Leaderboards on WhichAI registered zero changes in first-place rankings this week. While teams across the industry evaluate newly deployed checkpoints like GPT-6.3 Astra, existing incumbents maintained their benchmark titles across coding, document review, and reasoning categories.",
+            "In [Coding & Software](/coding), Anthropic's [Claude Fable 5.2](/models/claude-fable-5-2) retained the top ranking on the LMArena Code benchmark with a score of 1818, driven by strong developer preference for its web application generation. OpenAI's [GPT-6.2 Astra](/models/gpt-6-2-astra) sits in second at 1771, while Moonshot AI's [Kimi K3.1 Pro](/models/kimi-k3-1-pro) remains the top-rated open-weight coding model. Fable 5.2 also retained the lead in [Writing & Marketing](/writing) on LMArena Creative Writing with 1525 points, edging out Google's [Gemini 4 Argon](/models/gemini-4-argon) at 1521.",
+            "Anthropic also maintained leads in high-difficulty cognitive benchmarks. On Humanity's Last Exam, tracked under [Reasoning, Math & Science](/reasoning), [Claude Fable 5.2](/models/claude-fable-5-2) leads all tested models with a score of 74.3, well ahead of OpenAI's [GPT-6 Astra](/models/gpt-6-astra) at 57.2. In [Legal & Long Documents](/legal), [Claude Fable 5.1](/models/claude-fable-5-1) placed first on Vals LegalBench with an 88.51 score, closely followed by Google's [Gemini 4 Argon](/models/gemini-4-argon) at 88.3, with [Kimi K3](/models/kimi-k3) serving as the top open-weight alternative.",
+            "Google dominated speed, general conversation, and video categories. On LMArena Text overall, tracked on the [General & Everyday](/general) board, [Gemini 4 Carbon](/models/gemini-4-carbon) held number one with 1527 points, ahead of Meta's [Muse Wonder](/models/muse-wonder) at 1512. In [Speed & High Volume](/speed), Google's [Gemini 3.5 Flash-Lite](/models/gemini-3-5-flash-lite) leads output velocity on Artificial Analysis at 412 tokens per second, outpacing [Claude Haiku 5.5](/models/claude-haiku-5-5) at 237 and open-weight [Beam 1.0](/models/beam-1-0). In [Video](/video), [Gemini Omni 1.2 Flash](/models/gemini-omni-1-2-flash) kept first on LMArena Text-to-Video at 1541 over Kuaishou's [Kling 4.0](/models/kling-4-0) at 1505 and [MiniMax H3](/models/minimax-h3).",
+            "OpenAI and Alibaba retained the remaining leaderboards. On the [Images](/images) board, OpenAI's [GPT-Image-2.5 Sunburst](/models/gpt-image-2-5-sunburst) stayed in first place on LMArena Text-to-Image with a rating of 1429, ahead of Microsoft's [MAI-Image-2.7](/models/mai-image-2-7) at 1377 and Alibaba's [Qwen-Image-2.1](/models/qwen-image-2-1). In [Research & Web Search](/research), Alibaba's [Qwen3.8-Max](/models/qwen3-8-max) holds the top position on LMArena Search with 1261, followed by OpenAI's [GPT-5.6 Sol (xHigh)](/models/gpt-5-6-sol-xhigh) at 1256 and open-weight [Diffbot-Small-XL](/models/diffbot-small-xl). Teams can evaluate every model on WhichAI's [comparison tool](/compare) and review the testing criteria on the [methodology page](/methodology)."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "What is GPT-6.3 Astra and where can I use it?",
+          "answer": "GPT-6.3 Astra is OpenAI's latest flagship reasoning model with native audio and video understanding. It is available directly from OpenAI, through GitHub Copilot for coding, and via serverless APIs on Amazon Bedrock and Google Cloud."
+        },
+        {
+          "question": "How does Claude Tag in Slack work for enterprise teams?",
+          "answer": "Claude Tag lets team members mention Claude directly in designated Slack channels to delegate writing, analysis, and research tasks. Administrators can also grant Claude read-only access to GitHub repositories so employees can ask questions about code without risk of accidental repository changes."
+        },
+        {
+          "question": "What improvements does Midjourney V9 offer over previous versions?",
+          "answer": "Midjourney V9 became the default engine on Dec 9, bringing improved text and lettering generation, stronger prompt adherence, integrated 4K upscaling, and a new Thinking mode designed to reason through image layouts before rendering."
+        },
+        {
+          "question": "Did any AI category rankings change on WhichAI this week?",
+          "answer": "No. Despite 56 new model releases and product updates during the week, leaderboards held steady across all categories. Claude Fable 5.2 kept the top spot in coding and reasoning, while Gemini 4 Carbon maintained the lead in general chat."
+        }
+      ],
+      "companies": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://anthropic.com"
+        },
+        {
+          "name": "Google",
+          "url": "https://about.google"
+        },
+        {
+          "name": "Google Cloud",
+          "url": "https://cloud.google.com"
+        },
+        {
+          "name": "Amazon Web Services",
+          "url": "https://aws.amazon.com"
+        },
+        {
+          "name": "Microsoft",
+          "url": "https://microsoft.com"
+        },
+        {
+          "name": "GitHub",
+          "url": "https://github.com"
+        },
+        {
+          "name": "Meta",
+          "url": "https://about.meta.com"
+        },
+        {
+          "name": "Alibaba",
+          "url": "https://alibabacloud.com"
+        },
+        {
+          "name": "Perplexity",
+          "url": "https://perplexity.ai"
+        },
+        {
+          "name": "Midjourney",
+          "url": "https://midjourney.com"
+        },
+        {
+          "name": "Black Forest Labs",
+          "url": "https://bfl.ai"
+        },
+        {
+          "name": "Grafana Labs",
+          "url": "https://grafana.com"
+        },
+        {
+          "name": "Cloudflare",
+          "url": "https://cloudflare.com"
+        },
+        {
+          "name": "Cohere",
+          "url": "https://cohere.com"
+        },
+        {
+          "name": "Cursor",
+          "url": "https://cursor.com"
+        },
+        {
+          "name": "Allen Institute for AI",
+          "url": "https://allenai.org"
+        },
+        {
+          "name": "Intuit",
+          "url": "https://intuit.com"
+        },
+        {
+          "name": "LlamaIndex",
+          "url": "https://llamaindex.ai"
+        },
+        {
+          "name": "Thinking Machines Lab",
+          "url": "https://huggingface.co/thinkingmachines"
+        },
+        {
+          "name": "Kakao",
+          "url": "https://kakaocorp.com"
+        },
+        {
+          "name": "Tether AI Research",
+          "url": "https://tether.io"
+        },
+        {
+          "name": "Skywork AI",
+          "url": "https://github.com/SkyworkAI"
+        },
+        {
+          "name": "Ideogram",
+          "url": "https://ideogram.ai"
+        },
+        {
+          "name": "WeRide",
+          "url": "https://weride.ai"
+        },
+        {
+          "name": "Abundance",
+          "url": "https://abundance.company"
+        },
+        {
+          "name": "Steelman Labs",
+          "url": "https://huggingface.co/SteelmanLabs"
+        },
+        {
+          "name": "Fireworks AI",
+          "url": "https://fireworks.ai"
+        },
+        {
+          "name": "Generalist",
+          "url": "https://generalistai.com"
+        },
+        {
+          "name": "inclusionAI",
+          "url": "https://huggingface.co/inclusionAI"
+        },
+        {
+          "name": "Weight Space Labs",
+          "url": "https://weightspacelabs.ai"
+        },
+        {
+          "name": "Rhine AI Lab",
+          "url": "https://huggingface.co/Rhine-AI"
+        },
+        {
+          "name": "ACE Music",
+          "url": "https://huggingface.co/ACE-Music"
+        },
+        {
+          "name": "Tencent",
+          "url": "https://tencent.com"
+        },
+        {
+          "name": "Moonshot AI",
+          "url": "https://moonshot.cn"
+        },
+        {
+          "name": "Kuaishou",
+          "url": "https://kuaishou.com"
+        },
+        {
+          "name": "MiniMax",
+          "url": "https://minimaxi.com"
+        },
+        {
+          "name": "Diffbot",
+          "url": "https://diffbot.com"
+        },
+        {
+          "name": "Reflection",
+          "url": "https://reflectionai.com"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Introducing GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+        },
+        {
+          "name": "OpenAI GPT-6.3 Astra on Amazon Bedrock",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/"
+        },
+        {
+          "name": "GPT-6.3 Astra on Google Cloud",
+          "url": "https://docs.cloud.google.com/gemini/platform/models/partner-models/openai/gpt-6-3-astra"
+        },
+        {
+          "name": "GPT-6.3 Astra in GitHub Copilot",
+          "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"
+        },
+        {
+          "name": "Persistent Reasoning in the Responses API",
+          "url": "https://developers.openai.com/api/docs/guides/persistent-reasoning"
+        },
+        {
+          "name": "Video Understanding Tool in the Responses API",
+          "url": "https://developers.openai.com/api/docs/guides/tools-video-understanding"
+        },
+        {
+          "name": "OpenAI Model Release Notes: Healthcare Configurations",
+          "url": "https://help-lb.openai.com/en/articles/9624314-model-release-notes"
+        },
+        {
+          "name": "ChatGPT Release Notes",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        },
+        {
+          "name": "Claude Tag Generally Available in Slack",
+          "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack"
+        },
+        {
+          "name": "Claude Tag Read-Only GitHub Access",
+          "url": "https://claude.com/changelog/claude-tag-read-only-github-access"
+        },
+        {
+          "name": "Cursor Grok Build Multiplayer Agents",
+          "url": "https://cursor.com/changelog/multiplayer-slack"
+        },
+        {
+          "name": "Perplexity Multiplayer for Teammates",
+          "url": "https://www.perplexity.ai/en-GB/hub/blog/multiplayer-teammates"
+        },
+        {
+          "name": "Always-On Defense With Perplexity Teammates",
+          "url": "https://www.perplexity.ai/en-GB/hub/blog/always-on-defense-with-perplexity-teammates"
+        },
+        {
+          "name": "Anthropic Claude Security Center GA",
+          "url": "https://claude.com/changelog/security-center-is-generally-available"
+        },
+        {
+          "name": "Gemini Agent and Minis in Google Workspace",
+          "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+        },
+        {
+          "name": "QuickBooks in Claude",
+          "url": "https://claude.com/changelog/intuit-quickbooks-in-claude"
+        },
+        {
+          "name": "Intuit and Anthropic Announce QuickBooks in Claude",
+          "url": "https://quickbooks.intuit.com/r/news/intuit-and-anthropic-announce-quickbooks-in-claude/"
+        },
+        {
+          "name": "Midjourney Version 9 Documentation",
+          "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+        },
+        {
+          "name": "Google Nano Banana 3 Announcement",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        },
+        {
+          "name": "Google Gemini Image Gallery and Custom Styles",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+        },
+        {
+          "name": "Google Flow Image Editor and Tools",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/"
+        },
+        {
+          "name": "Black Forest Labs FLUX 3.1 Video",
+          "url": "https://bfl.ai/blog/flux-3-1-video"
+        },
+        {
+          "name": "Alibaba Cloud HappyWan Video Model",
+          "url": "https://www.alibabacloud.com/blog/alibabas-new-video-model-can-generate-up-to-50%25-longer-outputs_603855"
+        },
+        {
+          "name": "Image Generation in GitHub Copilot GA",
+          "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/"
+        },
+        {
+          "name": "Skywork AI SkyAudio-V1 Repository",
+          "url": "https://github.com/SkyworkAI/SkyAudio-V1"
+        },
+        {
+          "name": "Gemini Transcribe 1 and Transcribe Live 1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+        },
+        {
+          "name": "Grafana O11y-1 Flash Model Release",
+          "url": "https://grafana.com/whats-new/2026-12-10-introducing-grafana-o11y-1-flash--an-open-weight-model-for-observability/"
+        },
+        {
+          "name": "Cloudflare Clef 2 on Hugging Face",
+          "url": "https://huggingface.co/Cloudflare/clef-2"
+        },
+        {
+          "name": "Thinking Machines Inkling 2 Mini Base",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base"
+        },
+        {
+          "name": "Ai2 Vernier Weather Downscaling",
+          "url": "https://allenai.org/blog/weather-downscaling"
+        },
+        {
+          "name": "Ai2 SPECTER3 Scientific Embeddings",
+          "url": "https://allenai.org/blog/specter3"
+        },
+        {
+          "name": "Ideogram 4.6 Dev Model Card",
+          "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev"
+        },
+        {
+          "name": "Cohere Transcribe 2.0 Model Card",
+          "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+        },
+        {
+          "name": "Tether Introduces TranscribePsy2",
+          "url": "https://tether.io/news/tether-introduces-transcribepsy2-for-offline-speech-recognition-across-25-european-languages/"
+        },
+        {
+          "name": "Kakao Kanana-2-o-1.3b Model Card",
+          "url": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b"
+        },
+        {
+          "name": "Amazon Bedrock New Console and Runtime",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-new-console-runtime/"
+        },
+        {
+          "name": "Anthropic Async Tools in Messages API",
+          "url": "https://claude.com/resources/articles/async-tools"
+        },
+        {
+          "name": "Claude Explore in Beta",
+          "url": "https://claude.com/changelog/explore-is-now-in-beta"
+        },
+        {
+          "name": "Google Interactions API and Gemini Updates",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning/sharing-the-latest-updates-in-gemini-this-month"
+        },
+        {
+          "name": "Google AI Ultra in Third-Party Coding Agents",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+        },
+        {
+          "name": "Meta Muse Ember 1.1 Research Blog",
+          "url": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "LlamaIndex Evaluate in LlamaParse",
+          "url": "https://www.llamaindex.ai/blog/introducing-evaluate-run-your-own-document-ai-evals"
+        },
+        {
+          "name": "LlamaIndex OCRia-nano-1.5",
+          "url": "https://www.llamaindex.ai/blog/introducing-ocria-nano-1-5"
+        },
+        {
+          "name": "Steelman Labs Dexter-1 0.8B",
+          "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B"
+        },
+        {
+          "name": "Rhine AI Lab Basil-1B",
+          "url": "https://huggingface.co/Rhine-AI/basil-1b"
+        },
+        {
+          "name": "ACE Music V1 Flash Model Card",
+          "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash"
+        },
+        {
+          "name": "Tencent WeMM-Embedding",
+          "url": "https://github.com/Tencent/WeMM-Embedding"
+        },
+        {
+          "name": "Weight Space Labs Theta",
+          "url": "https://weightspacelabs.ai/theta/"
+        },
+        {
+          "name": "Abundance Orion-S",
+          "url": "https://orion.abundance.company/"
+        },
+        {
+          "name": "WeRide Genesis 2.0 Press Release",
+          "url": "https://ir.weride.ai/news-releases/news-release-details/weride-unveils-genesis-20-advancing-world-models-reconstructing"
+        },
+        {
+          "name": "Fireworks AI Forge-cyber-1 Research",
+          "url": "https://fireworks.ai/research/hardening-our-codebase-with-forge-cyber-1-a-specialized-model-for-vulnerability-repair"
+        },
+        {
+          "name": "Google Magenta RealTime 3",
+          "url": "https://magenta.withgoogle.com/mrt3"
+        },
+        {
+          "name": "Generalist GEN-1.6",
+          "url": "https://generalistai.com/blog/gen-1.6"
+        },
+        {
+          "name": "inclusionAI Ling-3.2-flash",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+        }
+      ],
+      "writer": "gemini"
+    },
+    {
       "week": "2026-W49",
       "slug": "ai-news-week-49-2026",
       "start": "2026-11-30",
