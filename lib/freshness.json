@@ -2,7 +2,7 @@
   "pages": {
     "/": {
       "changed": "2026-12-15",
-      "hash": "2054a42b31ca8c0d"
+      "hash": "92f2a51cd52cec0e"
     },
     "/releases": {
       "changed": "2026-12-15",
@@ -37,8 +37,8 @@
       "hash": "a5f276bea9d31414"
     },
     "/coding": {
-      "changed": "2026-12-08",
-      "hash": "51ba57f0edfc5689"
+      "changed": "2026-12-15",
+      "hash": "99a83d9756efe52d"
     },
     "/legal": {
       "changed": "2026-12-08",
@@ -61,16 +61,16 @@
       "hash": "f7c34b5aae7b6828"
     },
     "/images": {
-      "changed": "2026-11-30",
-      "hash": "49be23de3a8aff98"
+      "changed": "2026-12-15",
+      "hash": "14a2919544da57c8"
     },
     "/video": {
-      "changed": "2026-11-30",
-      "hash": "4ebf9f791b0349da"
+      "changed": "2026-12-15",
+      "hash": "ca8b67622ad3c0be"
     },
     "/research": {
-      "changed": "2026-11-30",
-      "hash": "7eb1bbc986cfac09"
+      "changed": "2026-12-15",
+      "hash": "5c5f9dc52e65378e"
     },
     "/models/claude-fable-5-2": {
       "changed": "2026-12-08",
@@ -81,8 +81,8 @@
       "hash": "c3243b700f891adf"
     },
     "/models/kimi-k3-1-pro": {
-      "changed": "2026-12-08",
-      "hash": "3823afd39fec3e56"
+      "changed": "2026-12-15",
+      "hash": "6ebe67218d3c70cc"
     },
     "/models/claude-fable-5-1": {
       "changed": "2026-12-08",
@@ -121,24 +121,24 @@
       "hash": "7dc2d34c39d38942"
     },
     "/models/gpt-image-2-5-sunburst": {
-      "changed": "2026-12-04",
-      "hash": "1c9087c07ceeccb4"
+      "changed": "2026-12-15",
+      "hash": "64cc2cd41c02b3ad"
     },
     "/models/mai-image-2-7": {
-      "changed": "2026-11-30",
-      "hash": "821412e1b81a3b74"
+      "changed": "2026-12-15",
+      "hash": "a00b6443106364b5"
     },
     "/models/qwen-image-2-1": {
-      "changed": "2026-11-30",
-      "hash": "b1872f17d5ccc512"
+      "changed": "2026-12-15",
+      "hash": "57981ae050f25148"
     },
     "/models/gemini-omni-1-2-flash": {
-      "changed": "2026-12-04",
-      "hash": "e2c80db4ecccd1b4"
+      "changed": "2026-12-15",
+      "hash": "24112dd2ba7f3a01"
     },
-    "/models/grok-imagine-video-1-5": {
-      "changed": "2026-11-30",
-      "hash": "edbd8d8bdbefbf1d"
+    "/models/kling-4-0": {
+      "changed": "2026-12-15",
+      "hash": "f7541531e8e90805"
     },
     "/models/minimax-h3": {
       "changed": "2026-11-30",
@@ -149,8 +149,8 @@
       "hash": "360e4e4f95b1c8af"
     },
     "/models/gpt-5-6-sol-xhigh": {
-      "changed": "2026-12-04",
-      "hash": "15a206f0e27cf7e7"
+      "changed": "2026-12-15",
+      "hash": "4f8655bacd42c9d6"
     },
     "/models/diffbot-small-xl": {
       "changed": "2026-11-30",
@@ -208,6 +208,10 @@
       "changed": "2026-12-04",
       "hash": "9c8baebb8eccacb2"
     },
+    "/models/grok-imagine-video-1-5": {
+      "changed": "2026-12-15",
+      "hash": "b32175711da8ac2a"
+    },
     "/compare/claude-fable-5-1-vs-gemini-4-argon": {
       "changed": "2026-12-08",
       "hash": "d444ff89502190b6"
@@ -232,21 +236,21 @@
       "changed": "2026-12-08",
       "hash": "7f23ab90e5b72974"
     },
-    "/compare/gemini-omni-1-2-flash-vs-grok-imagine-video-1-5": {
-      "changed": "2026-12-04",
-      "hash": "605a03b7015073f5"
+    "/compare/gemini-omni-1-2-flash-vs-kling-4-0": {
+      "changed": "2026-12-15",
+      "hash": "a3563e210112229a"
     },
     "/compare/gpt-5-6-sol-xhigh-vs-qwen3-8-max": {
-      "changed": "2026-12-04",
-      "hash": "438e991dac79e1d1"
+      "changed": "2026-12-15",
+      "hash": "b262ee399e5d5264"
     },
     "/compare/gpt-image-2-5-sunburst-vs-mai-image-2-7": {
-      "changed": "2026-12-04",
-      "hash": "7bce1b181d196653"
+      "changed": "2026-12-15",
+      "hash": "4fcd77291ca20d54"
     },
     "/compare": {
-      "changed": "2026-12-08",
-      "hash": "e5fe4af4beb8f484"
+      "changed": "2026-12-15",
+      "hash": "ec229a62eb50d7ae"
     },
     "/releases/2026-12-11-ace-music-ace-music-v1-flash": {
       "changed": "2026-12-14",
@@ -1273,8 +1277,8 @@
       "hash": "074b148b0d749da0"
     },
     "/faq": {
-      "changed": "2026-12-08",
-      "hash": "223924d4d00489ed"
+      "changed": "2026-12-15",
+      "hash": "9ee44642e90ce2e6"
     },
     "/privacy": {
       "changed": "2026-11-27",

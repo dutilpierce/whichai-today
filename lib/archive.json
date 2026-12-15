@@ -139,6 +139,16 @@
       "free_tier": "Not on the free ChatGPT plan; needs Plus or Pro.",
       "direct_link": "https://chatgpt.com",
       "access": "paid"
+    },
+    {
+      "name": "Grok Imagine Video 1.5",
+      "provider": "SpaceX Super Intelligence",
+      "slug": "grok-imagine-video-1-5",
+      "where_to_get": "Open Video in Grok Imagine with X Premium; to select the exact benchmark model, choose grok-imagine-video-1.5 in the API playground.",
+      "cost": "X Premium is $30/month in the US. The API charges $0.08 per output second at 480p, $0.14 at 720p, or $0.25 at 1080p.",
+      "free_tier": "The free plan lists limited chat and coding, but does not promise video generations; Premium explicitly includes them.",
+      "direct_link": "https://grok.com/imagine",
+      "access": "paid"
     }
   ]
 }

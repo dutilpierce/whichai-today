@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T12:00:00Z",
+  "last_updated": "2026-12-15T12:00:00Z",
   "categories": {
     "coding": {
       "display_name": "Coding & Software",
@@ -80,7 +80,7 @@
         "name": "Kimi K3.1 Pro",
         "provider": "Moonshot AI",
         "why": "It is the highest-ranked WebDev model with downloadable weights, so you can run it without sending code to a hosted service.",
-        "benchmark_context": "LMArena Code (WebDev Overall), December 4, 2026: Kimi scored 1,683 at Max effort, ranking seventeenth overall and first among models with downloadable weights.",
+        "benchmark_context": "LMArena Code (WebDev Overall), December 2026: Kimi scored 1,683 at Max effort, ranking first among models with downloadable weights.",
         "direct_link": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
         "where_to_get": "Download Kimi K3.1 Pro from Moonshot AI on Hugging Face, or select K3.1 Pro in Kimi Code on Plus or higher.",
         "access": "free_limited",
@@ -88,12 +88,12 @@
         "free_tier": "Self-hosting needs no subscription, but you supply the compute. Hosted Kimi Code access requires Plus or higher.",
         "when_not": "Skip self-hosting if you do not have the memory and compute to serve the full model.",
         "starter_prompt": "Review this repository locally and add a regression test for the failing checkout flow.",
-        "source_url": "https://arena.ai/leaderboard/code/webdev/models/kimi-k3.1-pro-max-0s1y",
+        "source_url": "https://arena.ai/leaderboard/code/webdev",
         "pick_if": "Pick this when your source code must stay on infrastructure you control.",
         "sources_agreeing": 1,
         "sources_checked": 1,
         "primary_score": 1683,
-        "checked": "2026-12-08"
+        "checked": "2026-12-15"
       },
       "slug": "coding",
       "primary_signal": "LMArena Code",
@@ -102,7 +102,11 @@
         "SWE-bench Pro",
         "LiveCodeBench",
         "Artificial Analysis Coding Index"
-      ]
+      ],
+      "pending_leader": {
+        "name": "GPT-6.3 Astra",
+        "since": "2026-12-15"
+      }
     },
     "legal_analysis": {
       "display_name": "Legal & Long Documents",
@@ -205,7 +209,7 @@
         "sources_agreeing": 1,
         "sources_checked": 1,
         "primary_score": 86.21,
-        "checked": "2026-12-08"
+        "checked": "2026-12-15"
       },
       "slug": "legal",
       "primary_signal": "Vals LegalBench",
@@ -213,7 +217,11 @@
         "Vals LegalBench",
         "LegalBench",
         "BigLaw Bench"
-      ]
+      ],
+      "pending_leader": {
+        "name": "GPT-6.3 Astra",
+        "since": "2026-12-15"
+      }
     },
     "writing_creative": {
       "display_name": "Writing & Marketing",
@@ -279,7 +287,7 @@
         "sources_agreeing": 1,
         "sources_checked": 3,
         "primary_score": 1525,
-        "checked": "2026-12-08"
+        "checked": "2026-12-15"
       },
       "runner_up": {
         "name": "Gemini 4 Argon",
@@ -298,7 +306,7 @@
         "sources_agreeing": 1,
         "sources_checked": 3,
         "primary_score": 1521,
-        "checked": "2026-12-08"
+        "checked": "2026-12-15"
       },
       "open_source_pick": {
         "name": "Kimi K3",
@@ -317,7 +325,7 @@
         "sources_agreeing": 2,
         "sources_checked": 3,
         "primary_score": 1461,
-        "checked": "2026-12-08"
+        "checked": "2026-12-15"
       },
       "slug": "writing",
       "primary_signal": "LMArena Creative Writing",
@@ -387,7 +395,7 @@
         "sources_agreeing": 3,
         "sources_checked": 4,
         "primary_score": 74.3,
-        "checked": "2026-12-08"
+        "checked": "2026-12-15"
       },
       "runner_up": {
         "name": "GPT-6 Astra",
@@ -406,7 +414,7 @@
         "sources_agreeing": 2,
         "sources_checked": 4,
         "primary_score": 57.2,
-        "checked": "2026-12-08"
+        "checked": "2026-12-15"
       },
       "open_source_pick": {
         "name": "Kimi K3.1 Pro",
@@ -425,7 +433,7 @@
         "sources_agreeing": 2,
         "sources_checked": 4,
         "primary_score": 51.1,
-        "checked": "2026-12-08"
+        "checked": "2026-12-15"
       },
       "slug": "reasoning",
       "primary_signal": "Humanity's Last Exam",
@@ -515,7 +523,7 @@
         "sources_agreeing": 1,
         "sources_checked": 1,
         "primary_score": 382,
-        "checked": "2026-12-08"
+        "checked": "2026-12-15"
       },
       "slug": "speed",
       "primary_signal": "Artificial Analysis output speed",
@@ -523,7 +531,11 @@
         "Artificial Analysis output speed",
         "Artificial Analysis latency",
         "Artificial Analysis price"
-      ]
+      ],
+      "pending_leader": {
+        "name": "Celeris-1",
+        "since": "2026-12-15"
+      }
     },
     "general": {
       "display_name": "General & Everyday",
@@ -568,7 +580,7 @@
         "sources_agreeing": 2,
         "sources_checked": 2,
         "primary_score": 1527,
-        "checked": "2026-12-08"
+        "checked": "2026-12-15"
       },
       "runner_up": {
         "name": "Muse Wonder",
@@ -587,7 +599,7 @@
         "sources_agreeing": 2,
         "sources_checked": 2,
         "primary_score": 1512,
-        "checked": "2026-12-08"
+        "checked": "2026-12-15"
       },
       "open_source_pick": {
         "name": "Kimi K3",
@@ -606,7 +618,7 @@
         "sources_agreeing": 2,
         "sources_checked": 2,
         "primary_score": 1488,
-        "checked": "2026-12-08"
+        "checked": "2026-12-15"
       },
       "slug": "general",
       "primary_signal": "LMArena Text overall",
@@ -639,7 +651,7 @@
         "name": "GPT-Image-2.5 Sunburst",
         "provider": "OpenAI",
         "why": "Arena voters preferred its images overall, making it the strongest pick when image quality matters more than speed.",
-        "benchmark_context": "LMArena Text-to-Image: ranked first with 1,430 points on November 29, 2026, 16 points ahead of the next model.",
+        "benchmark_context": "LMArena Text-to-Image: ranked first with 1,429 points on December 8, 2026, 14 points ahead of the next model.",
         "direct_link": "https://chatgpt.com",
         "where_to_get": "ChatGPT now uses Images 2.6. To use the exact winner, select gpt-image-2.5-sunburst in OpenAI’s pay-as-you-go Image API.",
         "access": "api_only",
@@ -651,14 +663,14 @@
         "pick_if": "Pick this when a detailed visual brief matters more than turnaround time.",
         "sources_agreeing": 1,
         "sources_checked": 1,
-        "primary_score": 1430,
-        "checked": "2026-12-08"
+        "primary_score": 1429,
+        "checked": "2026-12-15"
       },
       "runner_up": {
         "name": "MAI-Image-2.7",
         "provider": "Microsoft",
         "why": "It is the highest-ranked alternative outside OpenAI, and you can try it in a browser without setting up an API.",
-        "benchmark_context": "LMArena Text-to-Image: ranked fifth overall with 1,378 points on November 29, 2026. All four models above it were from OpenAI.",
+        "benchmark_context": "LMArena Text-to-Image: ranked fifth overall with 1,377 points on December 8, 2026. All four models above it were from OpenAI.",
         "direct_link": "https://labs.microsoft.ai",
         "where_to_get": "Sign in to the free MAI Labs preview with a personal Microsoft account and select MAI-Image-2.7, not Flash.",
         "access": "free_limited",
@@ -670,14 +682,14 @@
         "pick_if": "Pick this when you want the best-ranked non-OpenAI model for a personal image project.",
         "sources_agreeing": 1,
         "sources_checked": 1,
-        "primary_score": 1378,
-        "checked": "2026-12-08"
+        "primary_score": 1377,
+        "checked": "2026-12-15"
       },
       "open_source_pick": {
         "name": "Qwen-Image-2.1",
         "provider": "Alibaba",
         "why": "It leads the downloadable models and lets you generate images locally without uploading your prompts.",
-        "benchmark_context": "LMArena Text-to-Image: ranked first among open-weight models and 23rd overall with 1,227 points on November 29, 2026.",
+        "benchmark_context": "LMArena Text-to-Image: ranked first among open-weight models and 24th overall with 1,227 points on December 8, 2026.",
         "direct_link": "https://huggingface.co/Qwen/Qwen-Image-2.1",
         "where_to_get": "Download Qwen/Qwen-Image-2.1 from Hugging Face and run it locally with Diffusers; no paid plan is required.",
         "access": "free_limited",
@@ -690,7 +702,7 @@
         "sources_agreeing": 1,
         "sources_checked": 1,
         "primary_score": 1227,
-        "checked": "2026-12-08"
+        "checked": "2026-12-15"
       }
     },
     "video": {
@@ -712,7 +724,7 @@
         "name": "Gemini Omni 1.2 Flash",
         "provider": "Google",
         "why": "Viewers preferred its clips most often in blind comparisons, and you can refine a shot with a follow-up prompt.",
-        "benchmark_context": "LMArena Text-to-Video: 1540, first overall and 27 points ahead of the next model.",
+        "benchmark_context": "LMArena Text-to-Video: 1541, first overall and 27 points ahead of the next model.",
         "direct_link": "https://gemini.google.com",
         "where_to_get": "In Gemini on Google AI Plus or higher, open the sidebar and choose Create video; it uses Gemini Omni 1.2 Flash.",
         "access": "free_limited",
@@ -724,27 +736,27 @@
         "pick_if": "Pick this when you want the highest-rated short clip and the option to revise it in plain English.",
         "sources_agreeing": 1,
         "sources_checked": 1,
-        "primary_score": 1540,
-        "checked": "2026-12-08"
+        "primary_score": 1541,
+        "checked": "2026-12-15"
       },
       "runner_up": {
-        "name": "Grok Imagine Video 1.5",
-        "provider": "SpaceX Super Intelligence",
-        "why": "It ranks highest outside Google and can use reference images to keep a character recognizable as the scene changes.",
-        "benchmark_context": "LMArena Text-to-Video: 1488, fourth overall behind three Google models and ahead of Dreamina Seedance 2.0 at 1483.",
-        "direct_link": "https://grok.com/imagine",
-        "where_to_get": "Open Video in Grok Imagine with X Premium; to select the exact benchmark model, choose grok-imagine-video-1.5 in the API playground.",
-        "access": "paid",
-        "cost": "X Premium is $30/month in the US. The API charges $0.08 per output second at 480p, $0.14 at 720p, or $0.25 at 1080p.",
-        "free_tier": "The free plan lists limited chat and coding, but does not promise video generations; Premium explicitly includes them.",
-        "when_not": "Skip it if you need unlimited retries: the app has a shared usage allowance, and the API charges for each render.",
-        "starter_prompt": "A clockmaker looks up and says, “Right on time,” just as the workshop clocks chime.",
-        "source_url": "https://arena.ai/leaderboard/video/text-to-video/models/grok-imagine-video-1.5-jual",
-        "pick_if": "Pick this when you want the strongest non-Google alternative for a clip with dialogue or visual references.",
+        "name": "Kling 4.0",
+        "provider": "Kuaishou",
+        "why": "It ranks highest outside Google and produces long, fluid cinematic shots with keyframe control and multi-asset references.",
+        "benchmark_context": "LMArena Text-to-Video: 1505, fourth overall behind three Google models and the highest-ranking model outside Google.",
+        "direct_link": "https://kling.ai",
+        "where_to_get": "In the Kling AI workspace, select Video Generation and choose the Kling 4.0 model.",
+        "access": "free_limited",
+        "cost": "Standard starts at $10/month list price ($6.99 for the first month). Higher tiers include Pro at $37/month.",
+        "free_tier": "The free Basic tier grants daily free credits for short watermarked generations, but does not allow commercial use.",
+        "when_not": "Skip it if you need conversational editing turns rather than keyframe and reference setup.",
+        "starter_prompt": "A classic steam train rushes through a snowy pine forest at dusk, with glowing sparks flying from the smokestack.",
+        "source_url": "https://arena.ai/leaderboard/video/text-to-video",
+        "pick_if": "Pick this when you want the highest-rated non-Google alternative for long cinematic scenes and keyframe control.",
         "sources_agreeing": 1,
         "sources_checked": 1,
-        "primary_score": 1488,
-        "checked": "2026-12-08"
+        "primary_score": 1505,
+        "checked": "2026-12-15"
       },
       "open_source_pick": {
         "name": "MiniMax H3",
@@ -763,7 +775,7 @@
         "sources_agreeing": 1,
         "sources_checked": 1,
         "primary_score": 1456,
-        "checked": "2026-12-08"
+        "checked": "2026-12-15"
       }
     },
     "research": {
@@ -798,7 +810,7 @@
         "sources_agreeing": 1,
         "sources_checked": 1,
         "primary_score": 1261,
-        "checked": "2026-12-08"
+        "checked": "2026-12-15"
       },
       "runner_up": {
         "name": "GPT-5.6 Sol (xHigh)",
@@ -808,16 +820,16 @@
         "direct_link": "https://chatgpt.com",
         "where_to_get": "In ChatGPT Pro, select GPT-5.6 Sol, choose Extra High, and turn on Search; Plus does not include Extra High.",
         "access": "paid",
-        "cost": "ChatGPT Pro starts at $100/month. Through November 30, 2026, short-context API pricing is $4 per million input tokens and $20 per million output tokens, plus search fees.",
+        "cost": "ChatGPT Pro starts at $100/month. Standard API pricing is $4 per million input tokens and $20 per million output tokens, plus search fees.",
         "free_tier": "No. Neither Free nor Go includes GPT-5.6 Sol.",
-        "when_not": "Skip it for a long-lived ChatGPT workflow: OpenAI is targeting December 23, 2026, for its retirement from Chat.",
+        "when_not": "Skip it for a long-lived ChatGPT workflow: OpenAI is targeting late December 2026 for its retirement from Chat.",
         "starter_prompt": "Find where this statistic originated, cite the original dataset, and explain whether the headline represents it fairly.",
         "source_url": "https://arena.ai/leaderboard/chat/search",
         "pick_if": "Pick this when you already have ChatGPT Pro and want to use the same reasoning setting Arena evaluated.",
         "sources_agreeing": 1,
         "sources_checked": 1,
         "primary_score": 1256,
-        "checked": "2026-12-08"
+        "checked": "2026-12-15"
       },
       "open_source_pick": {
         "name": "Diffbot-Small-XL",
@@ -836,7 +848,7 @@
         "sources_agreeing": 1,
         "sources_checked": 1,
         "primary_score": 1022,
-        "checked": "2026-12-08"
+        "checked": "2026-12-15"
       }
     }
   }
