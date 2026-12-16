@@ -2,11 +2,11 @@
   "pages": {
     "/": {
       "changed": "2026-12-16",
-      "hash": "12b04eb71f410008"
+      "hash": "6620f3f23d24bbc1"
     },
     "/releases": {
       "changed": "2026-12-16",
-      "hash": "24780d211703903b"
+      "hash": "167984dd31115632"
     },
     "/blog/ai-news-week-50-2026": {
       "changed": "2026-12-16",
@@ -256,9 +256,25 @@
       "changed": "2026-12-15",
       "hash": "ec229a62eb50d7ae"
     },
+    "/releases/2026-12-15-google-deepmind-lyria-4": {
+      "changed": "2026-12-16",
+      "hash": "a190b58b214dfcd5"
+    },
+    "/releases/2026-12-15-google-gemini-decision-2": {
+      "changed": "2026-12-16",
+      "hash": "74d9b8bee4cb4d5c"
+    },
     "/releases/2026-12-14-deepseek-deepseek-v4-1-flash-1214": {
       "changed": "2026-12-16",
       "hash": "f5186e6f4eae142e"
+    },
+    "/releases/2026-12-14-gradium-phonon-small-models-4-5m-6-8m-13m": {
+      "changed": "2026-12-16",
+      "hash": "7deda5c3c3cf23f9"
+    },
+    "/releases/2026-12-14-kling-ai-kling-4-5-preview": {
+      "changed": "2026-12-16",
+      "hash": "d1ae35d1cb997a6a"
     },
     "/releases/2026-12-12-aleph-alpha-bienenelfe-mini": {
       "changed": "2026-12-16",

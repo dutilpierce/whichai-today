@@ -1,6 +1,41 @@
 {
-  "last_checked": "2026-12-16T04:45:57Z",
+  "last_checked": "2026-12-16T19:56:45Z",
   "entries": [
+    {
+      "id": "2026-12-15-google-deepmind-lyria-4",
+      "date": "2026-12-15",
+      "added": "2026-12-16",
+      "name": "Lyria 4",
+      "provider": "Google DeepMind",
+      "kind": "update",
+      "status": "available",
+      "summary": "Google DeepMind introduced Lyria 4, an advanced music generation model offering stem editing and studio-grade sound for co-production.",
+      "features": [
+        "Audio",
+        "Music generation",
+        "Stem editing"
+      ],
+      "evidence": "Google introduces Lyria 4, a new music AI model offering stem editing and studio-grade audio for co-production.",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content="
+    },
+    {
+      "id": "2026-12-15-google-gemini-decision-2",
+      "date": "2026-12-15",
+      "added": "2026-12-16",
+      "name": "Gemini Decision 2",
+      "provider": "Google",
+      "kind": "update",
+      "status": "available",
+      "summary": "Google released Gemini Decision 2, an upgraded multimodal decision model featuring faster latency and 256K context support.",
+      "features": [
+        "Multimodal",
+        "256K context",
+        "Decisions API",
+        "Low latency"
+      ],
+      "evidence": "Google releases Gemini Decision 2, delivering faster multimodal routing, lower latency, and 256K context support.",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    },
     {
       "id": "2026-12-14-deepseek-deepseek-v4-1-flash-1214",
       "date": "2026-12-14",
@@ -17,6 +52,59 @@
       ],
       "evidence": "DeepSeek-V4.1-Flash-1214 is here! More autonomy. Less effort. Now live across Web, App & API, with stronger agentic capabilities and faster task completion... dramatically reduces end-to-end task time through parallel tool calls.",
       "source_url": "https://api-docs.deepseek.com/news/news261214/"
+    },
+    {
+      "id": "2026-12-14-google-gemini-agent-in-gemini-app",
+      "date": "2026-12-14",
+      "added": "2026-12-16",
+      "name": "Gemini agent in Gemini app",
+      "provider": "Google",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Google introduced the Gemini agent in a dedicated tab and upgraded Gemini Live with proactive background task execution across apps.",
+      "features": [
+        "Agent",
+        "Gemini Live",
+        "Proactive"
+      ],
+      "evidence": "We're bringing new agentic capabilities to Gemini Live globally at no cost, and introducing the new Gemini agent in select countries.",
+      "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+    },
+    {
+      "id": "2026-12-14-gradium-phonon-small-models-4-5m-6-8m-13m",
+      "date": "2026-12-14",
+      "added": "2026-12-16",
+      "name": "Phonon small models (4.5M, 6.8M, 13M)",
+      "provider": "Gradium",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Gradium open-sourced three compact English text-to-speech models ranging from 4.5M to 13M parameters with a 2.7M codec decoder.",
+      "features": [
+        "Text-to-speech",
+        "Audio",
+        "Open weights",
+        "Compact"
+      ],
+      "evidence": "Today we open-source three much smaller English models, down to an 11.5 MB download, more than 5x smaller. Phonon 4.5M with 9 built-in voices... Phonon 6.8M... Phonon 13M... a new codec decoder of 2.7M parameters instead of 10.3M.",
+      "source_url": "https://huggingface.co/blog/phonon-small"
+    },
+    {
+      "id": "2026-12-14-kling-ai-kling-4-5-preview",
+      "date": "2026-12-14",
+      "added": "2026-12-16",
+      "name": "Kling 4.5 Preview",
+      "provider": "Kling AI",
+      "kind": "update",
+      "status": "preview",
+      "summary": "Kling AI released Kling 4.5 Preview, generating up to 45 seconds of video in a single pass with draft mode support.",
+      "features": [
+        "Video generation",
+        "45s single pass",
+        "Draft Mode",
+        "Stereo audio"
+      ],
+      "evidence": "Kling 4.5 Preview can generate up to 45 seconds of video in a single pass, giving creators more room to set up a story",
+      "source_url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access"
     },
     {
       "id": "2026-12-14-openai-dots-global-rollout",
