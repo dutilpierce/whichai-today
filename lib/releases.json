@@ -1,6 +1,23 @@
 {
-  "last_checked": "2026-12-15T07:43:20Z",
+  "last_checked": "2026-12-16T04:45:57Z",
   "entries": [
+    {
+      "id": "2026-12-14-deepseek-deepseek-v4-1-flash-1214",
+      "date": "2026-12-14",
+      "added": "2026-12-16",
+      "name": "DeepSeek-V4.1-Flash-1214",
+      "provider": "DeepSeek",
+      "kind": "update",
+      "status": "available",
+      "summary": "DeepSeek released DeepSeek-V4.1-Flash-1214, upgrading agentic autonomy and slashing end-to-end task time via parallel tool execution across web, app, and API.",
+      "features": [
+        "Agentic AI",
+        "Computer Use",
+        "Parallel tool calls"
+      ],
+      "evidence": "DeepSeek-V4.1-Flash-1214 is here! More autonomy. Less effort. Now live across Web, App & API, with stronger agentic capabilities and faster task completion... dramatically reduces end-to-end task time through parallel tool calls.",
+      "source_url": "https://api-docs.deepseek.com/news/news261214/"
+    },
     {
       "id": "2026-12-14-openai-dots-global-rollout",
       "date": "2026-12-14",
@@ -17,6 +34,24 @@
       ],
       "evidence": "Update on December 14, 2026: Dots are now available globally on ChatGPT Plus, Pro, and all Business plans, including in the European Economic Area, the UK, and Switzerland. They're also on by default in ChatGPT Enterprise workspaces.",
       "source_url": "https://openai.com/index/introducing-dots/"
+    },
+    {
+      "id": "2026-12-12-aleph-alpha-bienenelfe-mini",
+      "date": "2026-12-12",
+      "added": "2026-12-16",
+      "name": "Bienenelfe-Mini",
+      "provider": "Aleph Alpha",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Aleph Alpha released Bienenelfe-Mini, an open-weights English-German mixture-of-experts research model with 11.9B total and 0.65B active parameters.",
+      "features": [
+        "Open weights",
+        "MoE",
+        "Reasoning",
+        "262K context"
+      ],
+      "evidence": "Bienenelfe-Mini is an English–German MoE transformer with 11.9B total and 0.65B active parameters per token... Context length, 262,144 tokens native... Licence, Apache 2.0.",
+      "source_url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini"
     },
     {
       "id": "2026-12-11-github-gpt-6-3-astra-in-github-copilot",
@@ -209,6 +244,23 @@
       ],
       "evidence": "We're introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It's smarter, faster, and a better collaborator.",
       "source_url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "id": "2026-12-10-zyphra-zaya1-5-8b-diffusion",
+      "date": "2026-12-10",
+      "added": "2026-12-16",
+      "name": "ZAYA1.5-8B-Diffusion",
+      "provider": "Zyphra",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Zyphra launched ZAYA1.5-8B-Diffusion, an open-weights mixture-of-experts model with 8.8B total and 1.3B active parameters featuring single-forward self-speculative diffusion decoding.",
+      "features": [
+        "Open weights",
+        "MoE",
+        "Speculative decoding"
+      ],
+      "evidence": "ZAYA1.5-8B-Diffusion is a self-speculative diffusion language model with 8.8B total and 1.3B active parameters... Open. Apache 2.0.",
+      "source_url": "https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion"
     },
     {
       "id": "2026-12-10-github-image-generation-in-github-copilot",

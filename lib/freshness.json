@@ -1,16 +1,16 @@
 {
   "pages": {
     "/": {
-      "changed": "2026-12-15",
-      "hash": "92f2a51cd52cec0e"
+      "changed": "2026-12-16",
+      "hash": "12b04eb71f410008"
     },
     "/releases": {
-      "changed": "2026-12-15",
-      "hash": "c07fdd7ad5d5fee4"
+      "changed": "2026-12-16",
+      "hash": "24780d211703903b"
     },
     "/blog/ai-news-week-50-2026": {
-      "changed": "2026-12-15",
-      "hash": "f4248ed1a94045c9"
+      "changed": "2026-12-16",
+      "hash": "2e7311e8dc9a558f"
     },
     "/blog/ai-news-week-49-2026": {
       "changed": "2026-12-11",
@@ -256,6 +256,14 @@
       "changed": "2026-12-15",
       "hash": "ec229a62eb50d7ae"
     },
+    "/releases/2026-12-14-deepseek-deepseek-v4-1-flash-1214": {
+      "changed": "2026-12-16",
+      "hash": "f5186e6f4eae142e"
+    },
+    "/releases/2026-12-12-aleph-alpha-bienenelfe-mini": {
+      "changed": "2026-12-16",
+      "hash": "cba0268ef61edd3a"
+    },
     "/releases/2026-12-11-ace-music-ace-music-v1-flash": {
       "changed": "2026-12-14",
       "hash": "f87b32ccfb8abaf4"
@@ -275,6 +283,10 @@
     "/releases/2026-12-11-openai-gpt-6-3-astra": {
       "changed": "2026-12-12",
       "hash": "f5b8d4655ed9025d"
+    },
+    "/releases/2026-12-10-zyphra-zaya1-5-8b-diffusion": {
+      "changed": "2026-12-16",
+      "hash": "3f02e809d7b3943b"
     },
     "/releases/2026-12-10-grafana-labs-grafana-o11y-1-flash": {
       "changed": "2026-12-15",
