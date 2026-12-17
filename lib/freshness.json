@@ -2,11 +2,11 @@
   "pages": {
     "/": {
       "changed": "2026-12-17",
-      "hash": "57ba1ce65d5ed015"
+      "hash": "c8efdd373d867e07"
     },
     "/releases": {
       "changed": "2026-12-17",
-      "hash": "b8e5af8c55cee1d3"
+      "hash": "f4b6983547332af8"
     },
     "/blog/ai-news-week-50-2026": {
       "changed": "2026-12-16",
@@ -255,6 +255,18 @@
     "/compare": {
       "changed": "2026-12-15",
       "hash": "ec229a62eb50d7ae"
+    },
+    "/releases/2026-12-16-google-gemini-titanium": {
+      "changed": "2026-12-17",
+      "hash": "44c0802547dce97a"
+    },
+    "/releases/2026-12-16-langchain-raven-1": {
+      "changed": "2026-12-17",
+      "hash": "d047ef0f1ada902a"
+    },
+    "/releases/2026-12-16-physical-intelligence-1": {
+      "changed": "2026-12-17",
+      "hash": "0d46fce71b1a6a08"
     },
     "/releases/2026-12-15-google-deepmind-lyria-4": {
       "changed": "2026-12-16",

@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-17T02:29:42Z",
+  "last_checked": "2026-12-17T16:39:13Z",
   "entries": [
     {
       "id": "2026-12-16-anthropic-sign-in-with-claude",
@@ -16,6 +16,77 @@
       ],
       "evidence": "We've launched support for signing in with Claude in beta. Your users can sign up or sign in with their Claude account from your connector, app, or website.",
       "source_url": "https://platform.claude.com/docs/en/release-notes/overview"
+    },
+    {
+      "id": "2026-12-16-github-github-copilot-in-xcode",
+      "date": "2026-12-16",
+      "added": "2026-12-17",
+      "name": "GitHub Copilot in Xcode",
+      "provider": "GitHub",
+      "kind": "feature",
+      "status": "available",
+      "summary": "GitHub made Copilot generally available within Apple Xcode 27.3's built-in coding assistant across all Copilot plans.",
+      "features": [
+        "Xcode integration",
+        "Coding agent",
+        "General availability"
+      ],
+      "evidence": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode.",
+      "source_url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"
+    },
+    {
+      "id": "2026-12-16-google-gemini-titanium",
+      "date": "2026-12-16",
+      "added": "2026-12-17",
+      "name": "Gemini Titanium",
+      "provider": "Google",
+      "kind": "model",
+      "status": "available",
+      "summary": "Google launched Gemini Titanium, a frontier cybersecurity model engineered for zero-day discovery, malware reverse engineering, and automated vulnerability patching.",
+      "features": [
+        "Cybersecurity",
+        "Zero-day detection",
+        "Vulnerability patching",
+        "Red teaming"
+      ],
+      "evidence": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      "id": "2026-12-16-langchain-raven-1",
+      "date": "2026-12-16",
+      "added": "2026-12-17",
+      "name": "raven-1",
+      "provider": "LangChain",
+      "kind": "model",
+      "status": "available",
+      "summary": "LangChain introduced raven-1, a specialized trajectory model that evaluates million-token agent runs and cites specific evidence spans for its answers.",
+      "features": [
+        "Agent evaluation",
+        "Trajectory model",
+        "Evidence spans",
+        "Long context"
+      ],
+      "evidence": "Today we released raven-1 , a new type of model specifically designed to evaluate agent trajectories... It can analyze trajectories spanning millions of tokens, answer multiple evaluation questions at once, and point to the exact evidence behind its answer.",
+      "source_url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
+    },
+    {
+      "id": "2026-12-16-physical-intelligence-1",
+      "date": "2026-12-16",
+      "added": "2026-12-17",
+      "name": "π1",
+      "provider": "Physical Intelligence",
+      "kind": "model",
+      "status": "announced",
+      "summary": "Physical Intelligence introduced π1, an action-native multimodal model combining embodied reasoning and continuous action generation for general robot manipulation.",
+      "features": [
+        "Robotics",
+        "Action-native",
+        "Embodied reasoning",
+        "Multimodal"
+      ],
+      "evidence": "We introduce 1, an action-native multi-modal model that unifies perception, embodied reasoning, and continuous action and video generation.",
+      "source_url": "https://www.pi.website/blog/pi1"
     },
     {
       "id": "2026-12-15-google-deepmind-lyria-4",
