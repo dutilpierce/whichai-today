@@ -1,6 +1,22 @@
 {
-  "last_checked": "2026-12-16T19:56:45Z",
+  "last_checked": "2026-12-17T02:29:42Z",
   "entries": [
+    {
+      "id": "2026-12-16-anthropic-sign-in-with-claude",
+      "date": "2026-12-16",
+      "added": "2026-12-17",
+      "name": "Sign in with Claude",
+      "provider": "Anthropic",
+      "kind": "feature",
+      "status": "preview",
+      "summary": "Anthropic launched Sign in with Claude in beta, allowing third-party apps to authenticate users via their Claude accounts.",
+      "features": [
+        "Authentication",
+        "Beta"
+      ],
+      "evidence": "We've launched support for signing in with Claude in beta. Your users can sign up or sign in with their Claude account from your connector, app, or website.",
+      "source_url": "https://platform.claude.com/docs/en/release-notes/overview"
+    },
     {
       "id": "2026-12-15-google-deepmind-lyria-4",
       "date": "2026-12-15",
@@ -35,6 +51,23 @@
       ],
       "evidence": "Google releases Gemini Decision 2, delivering faster multimodal routing, lower latency, and 256K context support.",
       "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    },
+    {
+      "id": "2026-12-14-openai-skydive",
+      "date": "2026-12-14",
+      "added": "2026-12-17",
+      "name": "Skydive",
+      "provider": "OpenAI",
+      "kind": "feature",
+      "status": "available",
+      "summary": "OpenAI launched Skydive, a real-time computer-use feature in the ChatGPT macOS desktop app operable via voice or text.",
+      "features": [
+        "Computer use",
+        "macOS",
+        "Voice control"
+      ],
+      "evidence": "We're rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland, and all Business Premium users globally.",
+      "source_url": "https://openai.com/index/meet-skydive/"
     },
     {
       "id": "2026-12-14-deepseek-deepseek-v4-1-flash-1214",
