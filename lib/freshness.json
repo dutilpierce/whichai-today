@@ -1,12 +1,12 @@
 {
   "pages": {
     "/": {
-      "changed": "2026-12-17",
-      "hash": "c8efdd373d867e07"
+      "changed": "2026-12-18",
+      "hash": "94b3e3f71b953e76"
     },
     "/releases": {
-      "changed": "2026-12-17",
-      "hash": "f4b6983547332af8"
+      "changed": "2026-12-18",
+      "hash": "31253fd694b88350"
     },
     "/blog/ai-news-week-50-2026": {
       "changed": "2026-12-16",
@@ -255,6 +255,26 @@
     "/compare": {
       "changed": "2026-12-15",
       "hash": "ec229a62eb50d7ae"
+    },
+    "/releases/2026-12-17-mistral-ai-mistral-5-flash-preview": {
+      "changed": "2026-12-18",
+      "hash": "786d36f9b6b45226"
+    },
+    "/releases/2026-12-17-mistral-ai-mistral-5-nano-preview": {
+      "changed": "2026-12-18",
+      "hash": "ec86b2ebf49f76b5"
+    },
+    "/releases/2026-12-16-google-deepmind-gemini-live-1": {
+      "changed": "2026-12-18",
+      "hash": "33487dbb6132a8bf"
+    },
+    "/releases/2026-12-16-google-deepmind-gemini-live-duplex-1": {
+      "changed": "2026-12-18",
+      "hash": "ce65ad2fdabc6550"
+    },
+    "/releases/2026-12-16-meta-muse-video-2-and-muse-image-2": {
+      "changed": "2026-12-18",
+      "hash": "e75d4f1130d48503"
     },
     "/releases/2026-12-16-google-gemini-titanium": {
       "changed": "2026-12-17",

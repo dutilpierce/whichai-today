@@ -1,6 +1,114 @@
 {
-  "last_checked": "2026-12-17T16:39:13Z",
+  "last_checked": "2026-12-18T01:30:22Z",
   "entries": [
+    {
+      "id": "2026-12-17-mistral-ai-mistral-5-flash-preview",
+      "date": "2026-12-17",
+      "added": "2026-12-18",
+      "name": "Mistral 5 Flash Preview",
+      "provider": "Mistral AI",
+      "kind": "open_weights",
+      "status": "preview",
+      "summary": "Mistral released Mistral 5 Flash Preview, an open-weight 422B parameter Mixture-of-Experts model with a 1 million token context window.",
+      "features": [
+        "Open weights",
+        "MoE",
+        "1M context",
+        "Coding & agents"
+      ],
+      "evidence": "Mistral 5 Flash is an open-weight 422B (24B active) Mixture-of-Experts model... Built for agentic and coding workloads, it combines frontier reasoning with high serving efficiency and a 1M-token context window.",
+      "source_url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "id": "2026-12-17-mistral-ai-mistral-5-nano-preview",
+      "date": "2026-12-17",
+      "added": "2026-12-18",
+      "name": "Mistral 5 Nano Preview",
+      "provider": "Mistral AI",
+      "kind": "open_weights",
+      "status": "preview",
+      "summary": "Mistral launched Mistral 5 Nano Preview, a 95B parameter open-weight Mixture-of-Experts model designed to run on a single Hopper GPU.",
+      "features": [
+        "Open weights",
+        "MoE",
+        "1M context",
+        "Single GPU"
+      ],
+      "evidence": "Mistral 5 Nano delivers frontier-class intelligence at about 1/10th the size of the average frontier model at 95B parameters (7B active)... available for you to run on a single NVIDIA Hopper GPU",
+      "source_url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "id": "2026-12-17-raycast-raycast-agents",
+      "date": "2026-12-17",
+      "added": "2026-12-18",
+      "name": "Raycast Agents",
+      "provider": "Raycast",
+      "kind": "feature",
+      "status": "available",
+      "summary": "Raycast introduced Raycast Agents, a dedicated Mac app for running long multi-hour agentic coding tasks with worktrees and teammate collaboration.",
+      "features": [
+        "Mac app",
+        "AI agents",
+        "Coding",
+        "Worktrees"
+      ],
+      "evidence": "Today we're introducing Raycast Agents, a new Mac app to code and get work done with AI, on your own or with your team... now it's available for everyone.",
+      "source_url": "https://www.raycast.com/blog/introducing-raycast-agents"
+    },
+    {
+      "id": "2026-12-16-google-deepmind-gemini-live-1",
+      "date": "2026-12-16",
+      "added": "2026-12-18",
+      "name": "Gemini Live 1",
+      "provider": "Google DeepMind",
+      "kind": "update",
+      "status": "available",
+      "summary": "Google released Gemini Live 1, a production-grade conversational audio and video model supporting over 70 languages and 2,000 voices.",
+      "features": [
+        "Speech-to-speech",
+        "Multimodal",
+        "70+ languages",
+        "2,000+ voices"
+      ],
+      "evidence": "Gemini Live 1: The next generation of our production-grade real-time dialogue model to power voice agents at global scale across 70+ languages and 2000+ voices",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+      "id": "2026-12-16-google-deepmind-gemini-live-duplex-1",
+      "date": "2026-12-16",
+      "added": "2026-12-18",
+      "name": "Gemini Live Duplex 1",
+      "provider": "Google DeepMind",
+      "kind": "model",
+      "status": "available",
+      "summary": "Google announced Gemini Live Duplex 1, a full-duplex conversational model capable of listening, seeing live video, and speaking at the same time.",
+      "features": [
+        "Full-duplex audio",
+        "Real-time video",
+        "Vision",
+        "Speech-to-speech"
+      ],
+      "evidence": "Gemini Live Duplex 1 debuts as our full-duplex model that can see, listen, and talk at once... You can try both models today in Google AI Studio",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+      "id": "2026-12-16-meta-muse-video-2-and-muse-image-2",
+      "date": "2026-12-16",
+      "added": "2026-12-18",
+      "name": "Muse Video 2 and Muse Image 2",
+      "provider": "Meta",
+      "kind": "model",
+      "status": "available",
+      "summary": "Meta launched Muse Video 2 and Muse Image 2, generating up to 30-second video clips with synchronized audio and multi-scene storytelling.",
+      "features": [
+        "Video generation",
+        "Image generation",
+        "Synced audio",
+        "30s clips"
+      ],
+      "evidence": "Our new models, Muse Video 2 and Muse Image 2, power media creation with audio and vivid images... Muse Video 2 can generate individual clips up to 30 seconds long, with audio synchronized",
+      "source_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+    },
     {
       "id": "2026-12-16-anthropic-sign-in-with-claude",
       "date": "2026-12-16",
