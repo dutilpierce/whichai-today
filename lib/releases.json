@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-18T01:30:22Z",
+  "last_checked": "2026-12-18T16:18:15Z",
   "entries": [
     {
       "id": "2026-12-17-mistral-ai-mistral-5-flash-preview",
@@ -36,6 +36,23 @@
       ],
       "evidence": "Mistral 5 Nano delivers frontier-class intelligence at about 1/10th the size of the average frontier model at 95B parameters (7B active)... available for you to run on a single NVIDIA Hopper GPU",
       "source_url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "id": "2026-12-17-openai-chatgpt-on-apple-watch",
+      "date": "2026-12-17",
+      "added": "2026-12-18",
+      "name": "ChatGPT on Apple Watch",
+      "provider": "OpenAI",
+      "kind": "feature",
+      "status": "available",
+      "summary": "OpenAI launched a ChatGPT Apple Watch app allowing subscribers to view dot messages, dictate responses, and place voice calls directly.",
+      "features": [
+        "Apple Watch",
+        "Voice calls",
+        "Dictation"
+      ],
+      "evidence": "You can now see messages from your dot, type or dictate a reply, or start an in-app voice call with your dot in the new ChatGPT app on Apple Watch.",
+      "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
     },
     {
       "id": "2026-12-17-raycast-raycast-agents",
@@ -108,6 +125,24 @@
       ],
       "evidence": "Our new models, Muse Video 2 and Muse Image 2, power media creation with audio and vivid images... Muse Video 2 can generate individual clips up to 30 seconds long, with audio synchronized",
       "source_url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+    },
+    {
+      "id": "2026-12-16-perplexity-hydra-1-flash",
+      "date": "2026-12-16",
+      "added": "2026-12-18",
+      "name": "Hydra 1 Flash",
+      "provider": "Perplexity",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Perplexity released Hydra 1 Flash, an open-weights 321B mixture-of-experts model trained via reinforcement learning for multi-agent web research.",
+      "features": [
+        "Open weights",
+        "321B parameters",
+        "Multi-agent",
+        "Research"
+      ],
+      "evidence": "Perplexity Hydra 1 Flash is a 321B-parameter MoE model (8 of 288 experts active per token) post-trained from GLM-5.3-Flash with large-scale asynchronous reinforcement learning for single-agent and multi-agent web research.",
+      "source_url": "https://huggingface.co/perplexity-ai/hydra-1-flash"
     },
     {
       "id": "2026-12-16-anthropic-sign-in-with-claude",
@@ -195,6 +230,41 @@
       ],
       "evidence": "We introduce 1, an action-native multi-modal model that unifies perception, embodied reasoning, and continuous action and video generation.",
       "source_url": "https://www.pi.website/blog/pi1"
+    },
+    {
+      "id": "2026-12-15-nvidia-nemotron-3-5-decision-8b",
+      "date": "2026-12-15",
+      "added": "2026-12-18",
+      "name": "Nemotron 3.5 Decision 8B",
+      "provider": "NVIDIA",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "NVIDIA launched Nemotron 3.5 Decision 8B, an open 8-billion-parameter model that scores options in a single forward pass for fast agent decisions.",
+      "features": [
+        "Open weights",
+        "8B parameters",
+        "Decision model",
+        "Agent routing"
+      ],
+      "evidence": "NVIDIA Nemotron 3.5 Decision is a new open, post-trainable 8-billion-parameter model that scores candidate outcomes in a single forward pass.",
+      "source_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+    },
+    {
+      "id": "2026-12-15-openai-email-your-dot-on-chatgpt-plus",
+      "date": "2026-12-15",
+      "added": "2026-12-18",
+      "name": "Email your dot on ChatGPT Plus",
+      "provider": "OpenAI",
+      "kind": "feature",
+      "status": "available",
+      "summary": "OpenAI rolled out dedicated email addresses for dots on ChatGPT Plus, enabling users to assign tasks directly from their inbox.",
+      "features": [
+        "Email tasks",
+        "ChatGPT Plus",
+        "Autonomous agents"
+      ],
+      "evidence": "We're rolling out email for dots on ChatGPT Plus. Once you have access, you can claim an email address for your dot and send it tasks from your inbox",
+      "source_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
     },
     {
       "id": "2026-12-15-google-deepmind-lyria-4",
@@ -352,6 +422,23 @@
       ],
       "evidence": "Bienenelfe-Mini is an English–German MoE transformer with 11.9B total and 0.65B active parameters per token... Context length, 262,144 tokens native... Licence, Apache 2.0.",
       "source_url": "https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini"
+    },
+    {
+      "id": "2026-12-11-google-deepmind-canos-pst-and-canos-switch",
+      "date": "2026-12-11",
+      "added": "2026-12-18",
+      "name": "CANOS-PST and CANOS-Switch",
+      "provider": "Google DeepMind",
+      "kind": "model",
+      "status": "announced",
+      "summary": "Google DeepMind introduced CANOS-PST and CANOS-Switch, two physics-constrained machine learning models that relieve power grid congestion in milliseconds.",
+      "features": [
+        "Physics-constrained",
+        "Power grid",
+        "Optimization"
+      ],
+      "evidence": "CANOS-PST and CANOS-Switch are physics-constrained machine learning models that help grid operators relieve power grid congestion in milliseconds.",
+      "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
     },
     {
       "id": "2026-12-11-github-gpt-6-3-astra-in-github-copilot",

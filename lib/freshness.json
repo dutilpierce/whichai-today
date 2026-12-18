@@ -2,15 +2,15 @@
   "pages": {
     "/": {
       "changed": "2026-12-18",
-      "hash": "94b3e3f71b953e76"
+      "hash": "5790992ef735b97d"
     },
     "/releases": {
       "changed": "2026-12-18",
-      "hash": "31253fd694b88350"
+      "hash": "d6a728e0bc629392"
     },
     "/blog/ai-news-week-50-2026": {
-      "changed": "2026-12-16",
-      "hash": "2e7311e8dc9a558f"
+      "changed": "2026-12-18",
+      "hash": "dcab54a5e2b33524"
     },
     "/blog/ai-news-week-49-2026": {
       "changed": "2026-12-11",
@@ -276,6 +276,10 @@
       "changed": "2026-12-18",
       "hash": "e75d4f1130d48503"
     },
+    "/releases/2026-12-16-perplexity-hydra-1-flash": {
+      "changed": "2026-12-18",
+      "hash": "e5000c103cf6ee96"
+    },
     "/releases/2026-12-16-google-gemini-titanium": {
       "changed": "2026-12-17",
       "hash": "44c0802547dce97a"
@@ -287,6 +291,10 @@
     "/releases/2026-12-16-physical-intelligence-1": {
       "changed": "2026-12-17",
       "hash": "0d46fce71b1a6a08"
+    },
+    "/releases/2026-12-15-nvidia-nemotron-3-5-decision-8b": {
+      "changed": "2026-12-18",
+      "hash": "3ca61e23bf366769"
     },
     "/releases/2026-12-15-google-deepmind-lyria-4": {
       "changed": "2026-12-16",
@@ -311,6 +319,10 @@
     "/releases/2026-12-12-aleph-alpha-bienenelfe-mini": {
       "changed": "2026-12-16",
       "hash": "cba0268ef61edd3a"
+    },
+    "/releases/2026-12-11-google-deepmind-canos-pst-and-canos-switch": {
+      "changed": "2026-12-18",
+      "hash": "3e4e6b815cceec82"
     },
     "/releases/2026-12-11-ace-music-ace-music-v1-flash": {
       "changed": "2026-12-14",
