@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ArenaMatchupLink } from "@/components/arena/HostLinks";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
@@ -216,6 +217,7 @@ export default async function ComparePage({
           {a.name} vs {b.name}
         </h1>
         <Freshness path={`/compare/${pair}`} />
+        <ArenaMatchupLink a={a.name} b={b.name} />
 
         <section className="mt-6 rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-5">
           <p className={label}>The short answer</p>

@@ -43,3 +43,10 @@ next-env.d.ts
 # written by the refresh job for the social post step
 /changes-this-run.json
 /indexnow-urls.json
+
+# Arena Tactical League: real spend ledger and live-run checkpoints stay local
+lib/arena/league/ledger.json
+lib/arena/league/checkpoints/
+
+# Arena asset generation state and raw downloads (task ids, unoptimized GLBs)
+.arena-assets/
