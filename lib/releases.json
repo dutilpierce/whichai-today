@@ -1,6 +1,78 @@
 {
-  "last_checked": "2026-12-18T16:18:15Z",
+  "last_checked": "2026-12-19T01:22:04Z",
   "entries": [
+    {
+      "id": "2026-12-18-google-gemini-helium",
+      "date": "2026-12-18",
+      "added": "2026-12-19",
+      "name": "Gemini Helium",
+      "provider": "Google",
+      "kind": "model",
+      "status": "available",
+      "summary": "Google released Gemini Helium, a fast multimodal AI model built for high-volume workflows and parallel subagents.",
+      "features": [
+        "1M context",
+        "Multimodal",
+        "Subagent workflows",
+        "Low latency"
+      ],
+      "evidence": "We're introducing Gemini Helium, our new model built for fast, cost-effective, and complex everyday tasks... Helium costs $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window.",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+      "id": "2026-12-18-meta-muse-glimmer-1-5",
+      "date": "2026-12-18",
+      "added": "2026-12-19",
+      "name": "Muse Glimmer 1.5",
+      "provider": "Meta",
+      "kind": "open_weights",
+      "status": "available",
+      "summary": "Meta released Muse Glimmer 1.5, an open-weights 30B parameter vision-language model with a 1M token context for local agentic workflows.",
+      "features": [
+        "Open weights",
+        "30B parameters",
+        "1M+ context",
+        "Vision & Video"
+      ],
+      "evidence": "Muse Glimmer 1.5 is a 30-billion-parameter causal language model with a dedicated perception encoder, designed for agentic workflows and coding, with an emphasis on efficient local deployment... Support for 1M+ tokens",
+      "source_url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+    },
+    {
+      "id": "2026-12-18-openai-chatgpt-for-marketing",
+      "date": "2026-12-18",
+      "added": "2026-12-19",
+      "name": "ChatGPT for Marketing",
+      "provider": "OpenAI",
+      "kind": "feature",
+      "status": "available",
+      "summary": "OpenAI launched ChatGPT for Marketing, adding a Marketing plugin that connects brand guidelines, research, and tools for campaign creation.",
+      "features": [
+        "Marketing plugin",
+        "Campaign planning",
+        "Brand guidelines",
+        "Workflows"
+      ],
+      "evidence": "Today we're introducing ChatGPT for Marketing to help teams take on more ambitious work with the resources they have. The new Marketing plugin connects ChatGPT to the tools you already use and draws on your customer research, brand guidelines, and past campaigns",
+      "source_url": "https://openai.com/index/market-beyond-your-means/"
+    },
+    {
+      "id": "2026-12-18-openai-gpt-live-1-2",
+      "date": "2026-12-18",
+      "added": "2026-12-19",
+      "name": "GPT-Live-1.2",
+      "provider": "OpenAI",
+      "kind": "update",
+      "status": "available",
+      "summary": "OpenAI launched GPT-Live-1.2, adding real-time full-duplex video and screen sharing to ChatGPT Voice and the API.",
+      "features": [
+        "Full-duplex video",
+        "Real-time voice",
+        "Screen sharing",
+        "Multimodal"
+      ],
+      "evidence": "We're introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.",
+      "source_url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    },
     {
       "id": "2026-12-17-mistral-ai-mistral-5-flash-preview",
       "date": "2026-12-17",
@@ -71,6 +143,24 @@
       ],
       "evidence": "Today we're introducing Raycast Agents, a new Mac app to code and get work done with AI, on your own or with your team... now it's available for everyone.",
       "source_url": "https://www.raycast.com/blog/introducing-raycast-agents"
+    },
+    {
+      "id": "2026-12-16-perplexity-guardian-1-decider",
+      "date": "2026-12-16",
+      "added": "2026-12-19",
+      "name": "Guardian 1 Decider",
+      "provider": "Perplexity",
+      "kind": "model",
+      "status": "available",
+      "summary": "Perplexity released Guardian 1 Decider, a specialized cybersecurity decision model for evaluating logs and monitoring AI agent sessions.",
+      "features": [
+        "Cybersecurity",
+        "Decision model",
+        "Log monitoring",
+        "Threat detection"
+      ],
+      "evidence": "We are releasing Perplexity Guardian 1 Decider, a decision model for cybersecurity. We built it to help security teams detect threats quickly, accurately, and at low cost, especially across large volumes of logs.",
+      "source_url": "https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity"
     },
     {
       "id": "2026-12-16-google-deepmind-gemini-live-1",

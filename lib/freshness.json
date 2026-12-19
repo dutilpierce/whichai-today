@@ -1,12 +1,12 @@
 {
   "pages": {
     "/": {
-      "changed": "2026-12-18",
-      "hash": "5790992ef735b97d"
+      "changed": "2026-12-19",
+      "hash": "51fe4a96f02bd7e3"
     },
     "/releases": {
-      "changed": "2026-12-18",
-      "hash": "d6a728e0bc629392"
+      "changed": "2026-12-19",
+      "hash": "ec49e82cb3ad42be"
     },
     "/blog/ai-news-week-50-2026": {
       "changed": "2026-12-18",
@@ -256,6 +256,18 @@
       "changed": "2026-12-15",
       "hash": "ec229a62eb50d7ae"
     },
+    "/releases/2026-12-18-google-gemini-helium": {
+      "changed": "2026-12-19",
+      "hash": "629ee7b11b827d2e"
+    },
+    "/releases/2026-12-18-meta-muse-glimmer-1-5": {
+      "changed": "2026-12-19",
+      "hash": "394cd377311d3569"
+    },
+    "/releases/2026-12-18-openai-gpt-live-1-2": {
+      "changed": "2026-12-19",
+      "hash": "8e7c8d46cf43c7f7"
+    },
     "/releases/2026-12-17-mistral-ai-mistral-5-flash-preview": {
       "changed": "2026-12-18",
       "hash": "786d36f9b6b45226"
@@ -263,6 +275,10 @@
     "/releases/2026-12-17-mistral-ai-mistral-5-nano-preview": {
       "changed": "2026-12-18",
       "hash": "ec86b2ebf49f76b5"
+    },
+    "/releases/2026-12-16-perplexity-guardian-1-decider": {
+      "changed": "2026-12-19",
+      "hash": "e091474dd6122740"
     },
     "/releases/2026-12-16-google-deepmind-gemini-live-1": {
       "changed": "2026-12-18",
